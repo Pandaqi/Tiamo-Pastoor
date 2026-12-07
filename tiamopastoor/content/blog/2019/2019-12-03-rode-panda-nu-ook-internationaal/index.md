@@ -35,4 +35,4 @@ Als laatste, als ik toch bezig was, heb ik de website hier en daar geoptimalisee
 
 Dat was de update! Hopelijk kunnen al die internationale bezoekers nu hun weg vinden op mijn portfolio.
 
-En voor wie het nog niet doorhad, de website is nog steeds: [https://rodepanda.com](https://rodepanda.com)
+En voor wie het nog niet doorhad, de website is nog steeds: [https://portfolio.tiamopastoor.com](https://portfolio.tiamopastoor.com)

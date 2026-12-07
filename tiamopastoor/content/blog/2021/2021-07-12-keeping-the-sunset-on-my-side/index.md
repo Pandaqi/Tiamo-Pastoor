@@ -45,8 +45,8 @@ En even geleden schreef ik het artikel ["Je spullen verdienen"](/blog/2021/2021-
 En de voorkant? Dat is gewoon een foto van mij met de gitaar, op een heuvel hier in Waalre, tijdens de zonsondergang. Mijn zus en moeder waren zo aardig om even mee te gaan en allerlei foto's te maken. We hadden ook foto's waar je daadwerkelijk de zon zag, bijvoorbeeld, maar gek genoeg zag dat er juist nep/gephotoshopt uit. Dus dan kies ik eigenlijk altijd voor het natuurlijke.
 
 {{% remark %}}
-Eigenlijk gaat al mijn muziekwerk, en dus ook dit soort aankondigingen, nu via mijn [officiële muziekwebsite](https://eltroubadour.com). Maar aangezien dit best wel een mijlpaal is voor mij, en mijn muziekwebsite nog niet zo makkelijk gevonden wordt, blijf ik op dit blog ook het een en ander delen.
+Eigenlijk gaat al mijn muziekwerk, en dus ook dit soort aankondigingen, nu via mijn [officiële muziekwebsite](https://music.tiamopastoor.com). Maar aangezien dit best wel een mijlpaal is voor mij, en mijn muziekwebsite nog niet zo makkelijk gevonden wordt, blijf ik op dit blog ook het een en ander delen.
 {{% /remark %}}
 
  [1]: https://distrokid.com/hyperfollow/tiamoeltroubadour/keeping-the-sunset-on-my-side
- [2]: https://eltroubadour.com/albums/keeping-the-sunset-on-my-side/
+ [2]: https://music.tiamopastoor.com/albums/keeping-the-sunset-on-my-side/

@@ -207,5 +207,5 @@ Als je iets moois hebt gemaakt aan de hand van deze handleiding, laat het maar z
 Veel plezier met je zojuist verweven status van _WordPress Wizard,_ vaarwel.
 
  [1]: https://developer.wordpress.org/reference/functions/wp_nav_menu/
- [2]: https://rodepanda.com
+ [2]: https://portfolio.tiamopastoor.com
  [3]: /blog/2021/2021-03-01-niet-dat-het-uitmaakt-een-grote-update/

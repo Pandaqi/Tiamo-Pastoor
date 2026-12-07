@@ -15,4 +15,4 @@ Het album (plus aanvullende informatie) is te vinden op deze pagina: [[Album] Du
 
 Als je het album gewoon snel wilt luisteren, staat hieronder een BandCamp widget.
 
- [1]: https://eltroubadour.com/albums/dusk/
+ [1]: https://music.tiamopastoor.com/albums/dusk/

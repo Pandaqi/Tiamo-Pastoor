@@ -99,7 +99,7 @@ Dus dat wordt de volgende grote update:
 Waaraan ik in ieder geval op dit moment werk, is een gigantische update voor dit blog. Want ik gebruik nog steeds het eerste de beste standaardthema dat ik 4 jaar geleden tegenkwam ... en dat kan natuurlijk niet. Een website ontwerper moet zijn eigen website ontwerpen. Bovendien heeft dit thema enkele grote problemen, vind ik het een beetje somber, en is het blog uitgegroeid tot iets groters (en anders) dan hoe het begon.
 {{% /remark %}}
 
- [1]: https://rodepanda.com
+ [1]: https://portfolio.tiamopastoor.com
  [2]: /uploads/2021/09/rode-panda-update-1_result.webp
  [3]: /uploads/2021/09/rode-panda-update-2_result.webp
  [4]: https://pandaqi.com

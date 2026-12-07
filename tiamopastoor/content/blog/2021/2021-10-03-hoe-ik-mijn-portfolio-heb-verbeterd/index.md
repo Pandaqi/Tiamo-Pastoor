@@ -43,7 +43,7 @@ Dit is een plaatje van mijn oude artikel (over het maken van de eerste versie) d
 
 Het was dus niet allemaal slecht, natuurlijk. 
 
-De website zag er behoorlijk mooi uit en ik ben wel degelijk een stuk of 10 keer benaderd door iemand die via mijn portfolio kwam. (Want ze stuurden het naar mijn emailadres die daar staat, tiamo@rodepanda.com, en die staat nergens anders. En ze spraken met aan met Rode Panda. En meestal was hun eerste opmerking over de leuke speelse vormgeving van de website.) 
+De website zag er behoorlijk mooi uit en ik ben wel degelijk een stuk of 10 keer benaderd door iemand die via mijn portfolio kwam. (Want ze stuurden het naar mijn emailadres die daar staat, tiamo@rodepanda.com, en die staat nergens anders. Inmiddels is dat hele emailadres weg, trouwens. En ze spraken met aan met Rode Panda. En meestal was hun eerste opmerking over de leuke speelse vormgeving van de website.) 
 
 Het "contact" gedeelte, het werk zelf, de algehele opmaak, daar lag het probleem niet. Dit was gewoon een probleem van _user experience_.
 

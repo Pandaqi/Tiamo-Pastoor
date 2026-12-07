@@ -62,7 +62,7 @@ In plaats daarvan heb ik de financiën op een andere manier geregeld:
 
   * Mijn tutorial website ([https://pandaqi.com](https://pandaqi.com)) heeft **donatieknoppen**.
   * Mijn blog is een soort van mijn eigen **social media** platform. (Ik haat die term, en hij past ook niet helemaal, maar het is de beste manier om het te begrijpen. Mijn blog zorgt dat ik een netwerk opbouw. Bezoekers leren mij en mijn werk kennen. Als ik iets nieuws doe, zal het via het blog door veel mensen worden gezien of bekeken. Dit zijn eigenlijk indirecte inkomsten.
-  * Mijn portfolio ([https://rodepanda.com](https://rodepanda.com)) is voor mijn **eigen bedrijfje**. De opdrachten die ik zo ontvang leveren natuurlijk direct inkomsten op.
+  * Mijn portfolio ([https://portfolio.tiamopastoor.com](https://portfolio.tiamopastoor.com)) is voor mijn **eigen bedrijfje**. De opdrachten die ik zo ontvang leveren natuurlijk direct inkomsten op.
 
 Werkt dit? Ja! Ik heb zo'n 10 euro aan donaties ontvangen, geheel vrijwillig. (Maar dat had veel meer kunnen zijn, wat ik aan het einde zal uitleggen.) Ik heb twee projecten gekregen dankzij mijn blog, waaraan ik nu iets van 1000 euro heb verdiend. En mijn portfolio website staat pas net online, maar wordt nu al druk bezocht, hoogstwaarschijnlijk vanwege mijn aanwezigheid op het internet.
 

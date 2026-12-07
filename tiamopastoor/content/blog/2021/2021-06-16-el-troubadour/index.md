@@ -11,7 +11,7 @@ Jaja, de tijd is gekomen, het nieuwe tijdperk is aangebroken, het klinkt je als 
 
 **Ik heb eindelijk een website gemaakt voor al mijn muziekwerk!**
 
-Bezoek de website op deze link: [https://eltroubadour.com](https://eltroubadour.com)
+Bezoek de website op deze link: [https://music.tiamopastoor.com](https://music.tiamopastoor.com)
 
 Vanaf nu staat al mijn muziek onder de naam "El Troubadour", of volledig "Tiamo, El Troubadour". Ik had de afgelopen jaren al enkele instrumentale albums onder die naam gepubliceerd, en ondanks een lange zoektocht naar iets beters ... vond ik niks beters.
 

@@ -26,7 +26,7 @@ Over the years, I've been stunned by how _many_ people lie because they're afrai
 
 ## Collaboration / Hiring
 
-I am licensed as a freelance artist (based in the Netherlands). If you want to hire me for a project, or collaborate on something, visit my [portfolio](https://rodepanda.com)
+I am licensed as a freelance artist (based in the Netherlands). If you want to hire me for a project, or collaborate on something, visit my [portfolio](https://portfolio.tiamopastoor.com)
 
 My other areas of expertise are **programming** (mostly games and websites), **music** (mostly composing and writing), and **design** (mostly graphics and stylized).
 

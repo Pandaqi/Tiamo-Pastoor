@@ -86,4 +86,4 @@ Maar goed, ik ben altijd negatief over mijn werk en heb er nooit zin in, dus nee
 
 Weer een album af. Weer nieuwe dingen geprobeerd en veel geleerd. Door naar het volgende! (Als je dit blog leest weet je inmiddels dat de teksten en akkoorden van de volgende drie albums al helemaal klaar liggen :p Maken is makkelijk. Opnemen en afmaken is lastig.)
 
- [1]: https://eltroubadour.com/albums/a-ship-to-something/
+ [1]: https://music.tiamopastoor.com/albums/a-ship-to-something/

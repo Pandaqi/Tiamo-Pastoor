@@ -205,4 +205,4 @@ Ik ben blij met het eindresultaat! Er zal over tijd vast nog wat veranderen en v
 
 Hopelijk heb je uit dit artikel wat interessante lessen geleerd over (websites) ontwerpen. Je kunt natuurlijk altijd mijn website bezoeken en de broncode zelf bestuderen. (Deze kun je bestuderen en zelfs veranderen als je op F12 drukt. Als dat niet werkt, klik je ergens op de pagina met de rechtermuisknop, en kies je de optie "element inspecteren".)
 
- [1]: https://rodepanda.com
+ [1]: https://portfolio.tiamopastoor.com

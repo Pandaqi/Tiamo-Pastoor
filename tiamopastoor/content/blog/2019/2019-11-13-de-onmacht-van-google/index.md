@@ -12,7 +12,7 @@ Ik beheer al jarenlang enkele websites:
   * Dit blog (wat veruit de grootste is, maar niet de meest bezochte)
   * Een grote tutorial website ([https://pandaqi.com/tutorials](https://pandaqi.com/tutorials)---tot voor kort de meest bezochte)
   * Mijn spellenwebsite met allerlei gratis computer- en bordspellen ([https://pandaqi.com][1])
-  * Mijn professionele portfolio website voor mijn eigen bedrijfje ([https://rodepanda.com][2])
+  * Mijn professionele portfolio website voor mijn eigen bedrijfje ([https://portfolio.tiamopastoor.com][2])
 
 Veel van mijn werk is daarmee afhankelijk van Google: zij sturen personen naar mijn websites, zij zorgen dat mensen mijn werk kunnen vinden. De laatste jaren heb ik mijn bezoekersaantallen almaar zien stijgen en stijgen, en zag dus geen reden tot bezorgdheid ... totdat ik onlangs de Google-omgeving voor ontwikkelaars opende (de "_Google Search Console_")
 
@@ -44,7 +44,7 @@ Toen ging ik kijken bij mijn andere website (rodepanda.com):
 
 Wel potverdriedubbeltjes! Het overgrote deel van de website opnieuw genegeerd!
 
-Ook deze keer was de reden die "duplicate content". Sommige van de URLs op mijn portfolio bevatten spaties. Bijvoorbeeld: [https://rodepanda.com/Over Mij/Algemene voorwaarden][3]
+Ook deze keer was de reden die "duplicate content". Sommige van de URLs op mijn portfolio bevatten spaties. Bijvoorbeeld: [https://portfolio.tiamopastoor.com/Over Mij/Algemene voorwaarden][3]
 
 Spaties zijn eigenlijk verboden, net zoals enkele andere speciale tekens. Als ze in een URL zitten, worden ze vervangen door "%20".
 
@@ -83,5 +83,5 @@ Oftewel, wat hebben we geleerd? Als je Google gebruikt, wees ietsje kritischer o
 En als je websites beheert, check dan _zeer regelmatig_ even de statitistieken in de _search console_ :p Echt zeer, zeer regelmatig.
 
  [1]: https://pandaqi.com
- [2]: https://rodepanda.com
- [3]: https://rodepanda.com/Over%20Mij/Algemene%20voorwaarden
+ [2]: https://portfolio.tiamopastoor.com
+ [3]: https://portfolio.tiamopastoor.com/Over%20Mij/Algemene%20voorwaarden

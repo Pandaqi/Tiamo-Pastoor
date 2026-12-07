@@ -99,4 +99,4 @@ Achja, ik heb er weer veel van geleerd, en ik hoop dat jij ook iets van dit arti
 
  
 
- [1]: https://eltroubadour.com/albums/dusk/
+ [1]: https://music.tiamopastoor.com/albums/dusk/

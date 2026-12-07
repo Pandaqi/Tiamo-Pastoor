@@ -130,7 +130,7 @@ Deze reeks gaat verder in deel 2: [Hoe maak ik mijn website sneller (deel 2)][7]
  [1]: https://pandaqi.com
  [2]: https://pandaqi.com/blog
  [3]: https://pandaqi.com/tutorials
- [4]: https://eltroubadour.com
- [5]: https://rodepanda.com
+ [4]: https://music.tiamopastoor.com
+ [5]: https://portfolio.tiamopastoor.com
  [6]: https://developers.google.com/speed/pagespeed/insights/
  [7]: /blog/2021/2021-10-14-hoe-maak-ik-mijn-website-sneller-deel-2

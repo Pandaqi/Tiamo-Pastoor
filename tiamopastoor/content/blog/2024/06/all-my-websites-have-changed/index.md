@@ -13,8 +13,8 @@ As a reminder, these are all my websites:
 * [Tiamo Pastoor](https://tiamopastoor.com/) => this one, of course
 * [The Saga of Life](https://thesagaoflife.com/) => free short story reading website
 * [Pandaqi Studio](https://pandaqi.com/) => game studio, including blog and tutorials, board games and video games
-* [ElTroubadour](https://eltroubadour.com) => musician website
-* [Rode Panda](https://rodepanda.com) => my official portfolio (or just a crossroads that connects all my work and shows you where to find each)
+* [ElTroubadour](https://music.tiamopastoor.com) => musician website
+* [Rode Panda](https://portfolio.tiamopastoor.com) => my official portfolio (or just a crossroads that connects all my work and shows you where to find each)
 
 Most of them are pretty huge and important. (To be honest, only my musician website is very small and at risk of being removed altogether, because health issues prevent me from making any more music.)
 

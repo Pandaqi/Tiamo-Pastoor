@@ -11,7 +11,7 @@ Hi! My name is **Tiamo Pastoor**. On this page, I will explain a bit about mysel
 But first ...
 
 * Want to get in touch? Visit the [contact](/info/contact/) page instead.
-* Want to see everything (else) I do? Visit my [portfolio](https://rodepanda.com) instead.
+* Want to see everything (else) I do? Visit my [portfolio](https://portfolio.tiamopastoor.com) instead.
 * Want to support or follow me? Visit the [support](/info/support/) page instead.
 
 ## It all started ...

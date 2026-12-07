@@ -58,7 +58,7 @@ Maar ik wist, van vorige albums, dat wat ik had gedaan toch echt de beste aanpak
 
 Zo, dat was kort mijn verhaal over dit album. Luister het, geniet er (hopelijk) van, laat me weten wat je vindt. Weer een stap vooruit, op naar het volgende!
 
-(Op mijn officiële muziekwebsite schrijf ik véél langere verhalen over de ontwikkeling, in het Engels. Als je daarin geïnteresseerd bent: [https://eltroubadour.com](https://eltroubadour.com))
+(Op mijn officiële muziekwebsite schrijf ik véél langere verhalen over de ontwikkeling, in het Engels. Als je daarin geïnteresseerd bent: [https://music.tiamopastoor.com](https://music.tiamopastoor.com))
 
 ## Waar komt de voorkant vandaan? 
 

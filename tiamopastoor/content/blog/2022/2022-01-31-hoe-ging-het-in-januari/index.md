@@ -139,5 +139,5 @@ Tot zover de terugblik. Tot eind Februari!
 
  [1]: https://pandaqi.com/rolling-in-the-sheepe
  [2]: https://pandaqi.com/carving-pumpkins-and-dwarfing-dumplings
- [3]: https://eltroubadour.com/albums/is-it-too-much-to-ask
- [4]: https://eltroubadour.com/albums/feast-your-eyes-on-me/
+ [3]: https://music.tiamopastoor.com/albums/is-it-too-much-to-ask
+ [4]: https://music.tiamopastoor.com/albums/feast-your-eyes-on-me/

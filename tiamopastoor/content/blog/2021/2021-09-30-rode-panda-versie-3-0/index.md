@@ -28,4 +28,4 @@ Maar verder is het af, en ik ben er blij mee, en het is een grote stap vooruit. 
 
 Laten we hopen dat ik de komende vijf jaar niet meer een artikel begin met "Rode Panda: Versie 4.0" :p
 
- [1]: https://rodepanda.com
+ [1]: https://portfolio.tiamopastoor.com
