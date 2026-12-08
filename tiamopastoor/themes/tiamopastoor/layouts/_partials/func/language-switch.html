@@ -1,0 +1,23 @@
+{{- $current := .Language.Lang -}}
+{{- $target_page := false -}}
+{{- range .AllTranslations -}}
+  {{- if ne .Language.Lang $current -}}{{- $target_page = . -}}{{- end -}}
+{{- end -}}
+
+{{- $url := "" -}}
+{{- $code := "" -}}
+{{- if $target_page -}}
+  {{- $url = $target_page.RelPermalink -}}
+  {{- $code = $target_page.Language.Lang -}}
+{{- else -}}
+  {{- range site.Sites -}}
+    {{- if ne .Language.Lang $current -}}
+      {{- $url = .Home.RelPermalink -}}
+      {{- $code = .Language.Lang -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $url $code -}}
+  {{- return (dict "url" $url "code" $code "name" (i18n (printf "lang.%s" $code))) -}}
+{{- end -}}

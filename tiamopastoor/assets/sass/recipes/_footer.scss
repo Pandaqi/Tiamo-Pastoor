@@ -44,10 +44,11 @@ footer {
 		font-size: 1.66em;
 		padding-bottom: $s-16;
 		padding-top: $s-12;
+		color: var(--def-footer-color);
 	}
 
 	.taxonomy-count {
-		opacity: $opacity-muted;
+		opacity: 1;
 	}
 
 	aside {

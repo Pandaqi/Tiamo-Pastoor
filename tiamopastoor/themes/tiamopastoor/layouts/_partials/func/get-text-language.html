@@ -1,3 +1,9 @@
-{{ $language := or .Params.language "en" }}
-{{ if (reflect.IsSlice $language) }}{{ $language = "en" }}{{ end }}
+{{ $language := .Site.Language.Lang | default "en" }}
+{{ with .Params.language }}
+  {{ if reflect.IsSlice . }}
+    {{ $language = index . 0 }}
+  {{ else }}
+    {{ $language = . }}
+  {{ end }}
+{{ end }}
 {{ return $language }}

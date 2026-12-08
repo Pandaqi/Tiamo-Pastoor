@@ -32,8 +32,7 @@
 }
 
 @mixin card-hover() {
-    filter: drop-shadow($shadow-card-hover) brightness($brightness-card-hover);
-    transform: scale($scale-card-hover);
+    transform: translateY(-0.2em);
     z-index: 10000;
 }
 

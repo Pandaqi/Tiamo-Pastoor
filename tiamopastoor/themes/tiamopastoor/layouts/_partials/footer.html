@@ -1,8 +1,9 @@
-{{- $t := partial "func/translations.html" . -}}
 {{- $features := site.Params.features -}}
 {{- $layout := site.Params.layout -}}
 {{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
-{{- $language := partial "func/get-text-language.html" . -}}
+{{- $content_site := partial "func/get-content-site.html" . -}}
+{{- $language_switch := partial "func/language-switch.html" . -}}
+{{- $current_language := i18n (printf "lang.%s" .Language.Lang) -}}
 
 <div class="footer-transition"></div>
 
@@ -10,7 +11,7 @@
 	<div class="footer-content">
 		{{- if ne $features.footerProject false }}
 		<aside>
-			<h3 data-i18n="footer.latestProject">{{ index $t "footer.latestProject" }}</h3>
+			<h3>{{ i18n "footer.latestProject" }}</h3>
 			<!-- We filter out ongoing projects, unless this leaves us with nothing -->
 			{{ $upcoming_projects := partial "func/get-upcoming-projects.html" . }}
 			{{ $latest_book := "" }}
@@ -26,15 +27,15 @@
 				{{ $content := partial "func/get-summary.html" . }}
 
 				<div>{{ $content}}</div>
-				<a class="striped-link" href="{{ .RelPermalink }}"><span data-i18n="footer.readMore">{{ index $t "footer.readMore" }}</span></a>
+				<a class="striped-link" href="{{ .RelPermalink }}"><span>{{ i18n "footer.readMore" }}</span></a>
 			{{ end }}
 		</aside>
 		{{- end }}
 		<aside>
-			<h3 data-i18n="footer.latestPosts">{{ index $t "footer.latestPosts" }}</h3>
+			<h3>{{ i18n "footer.latestPosts" }}</h3>
 			<nav>
 				<ul class="no-bullets flex-list">
-					{{ $latest_posts := (where .Site.RegularPages "Type" "==" "blog") | first ($layout.footerLatestPosts | default 5) }}
+					{{ $latest_posts := (where $content_site.RegularPages "Type" "==" "blog") | first ($layout.footerLatestPosts | default 5) }}
 					{{ range $latest_posts }}
 						<li>
 							<a href="{{ .RelPermalink }}" class="striped-link">
@@ -46,8 +47,8 @@
 			</nav>
 		</aside>
 		<aside>
-			{{ $all_books := (where .Site.RegularPages "Type" "eq" "books") }}
-			<h3 data-i18n="footer.latestBooks">{{ index $t "footer.latestBooks" }}</h3>
+			{{ $all_books := (where $content_site.RegularPages "Type" "eq" "books") }}
+			<h3>{{ i18n "footer.latestBooks" }}</h3>
 			<nav>
 				<ul class="no-bullets flex-list">
 					{{ $latest_books := $all_books | first ($layout.footerLatestBooks | default 5) }}
@@ -63,57 +64,59 @@
 		</aside>
 		{{- if ne $features.footerSupport false }}
 		<aside>
-			<h3 data-i18n="footer.support">{{ index $t "footer.support" }}</h3>
-			<p data-i18n="footer.supportIntro">{{ index $t "footer.supportIntro" }}</p>
+			<h3>{{ i18n "footer.support" }}</h3>
+			<p>{{ i18n "footer.supportIntro" }}</p>
 			{{ range site.Data.support.links }}
 				{{ with .intro }}
-					<p data-i18n-html="{{ . }}">{{ index $t . }}</p>
+					{{ i18n . | markdownify }}
 				{{ end }}
 				<p>
 					<a href="{{ .url }}" class="striped-link" rel="noopener">
 						<img decoding="async" class="support-icon{{ if (index . "icon-small") }} support-icon-small{{ end }}" src="{{ .icon | relURL }}" loading="lazy" alt="{{ .alt }}" width="36" height="36">
-						<span data-i18n="{{ .label }}">{{ index $t .label }}</span>
+						<span>{{ i18n .label }}</span>
 					</a>
 				</p>
 			{{ end }}
 		</aside>
 		{{- end }}
 		<aside>
-			<h3 data-i18n="footer.misc">{{ index $t "footer.misc" }}</h3>
+			<h3>{{ i18n "footer.misc" }}</h3>
 			<ul class="no-bullets flex-list">
-				<li><a href="/info/about/" class="striped-link"><span data-i18n="footer.aboutMe">{{ index $t "footer.aboutMe" }}</span></a></li>
+				<li><a href="{{ "/info/about/" | relLangURL }}" class="striped-link"><span>{{ i18n "footer.aboutMe" }}</span></a></li>
 				{{- if $search_enabled }}
-				<li><a href="/search/" class="striped-link"><span data-i18n="nav.search">{{ index $t "nav.search" }}</span></a></li>
+				<li><a href="{{ "/search/" | relLangURL }}" class="striped-link"><span>{{ i18n "nav.search" }}</span></a></li>
 				{{- end }}
 				{{- if ne $features.themeSwitcher false }}
-				<li><button id="darkModeButton" class="striped-link" data-theme-toggle><span data-theme-label data-i18n="footer.themeLight">{{ index $t "footer.themeLight" }}</span></button></li>
+				<li>{{ partial "theme-toggle.html" (dict "class" "striped-link") }}</li>
 				{{- end }}
 				{{- if ne $features.randomPage false }}
-				<li><button id="randomProjectButton" class="striped-link"><span data-i18n="footer.randomPage">{{ index $t "footer.randomPage" }}</span></button></li>
+				<li><button id="randomProjectButton" class="striped-link"><span>{{ i18n "footer.randomPage" }}</span></button></li>
 				{{- end }}
-				<li><button class="gotoTopButton striped-link"><span data-i18n="footer.goToTop">{{ index $t "footer.goToTop" }}</span></button></li>
+				<li><button class="gotoTopButton striped-link"><span>{{ i18n "footer.goToTop" }}</span></button></li>
 				{{- if ne $features.languageSwitcher false }}
-				<li><button type="button" class="striped-link" data-language-cycle><span data-language-label>{{ index $t "footer.language" }}: {{ index $t (printf "lang.%s" $language) }}</span></button></li>
+				{{- with $language_switch }}
+				<li><a href="{{ .url }}" class="striped-link" hreflang="{{ .code }}" lang="{{ .code }}" title="{{ i18n "footer.switchLanguage" }} {{ .name }}" aria-label="{{ i18n "footer.language" }}: {{ $current_language }} ({{ i18n "footer.switchLanguage" }} {{ .name }})"><span>{{ i18n "footer.language" }}: {{ $current_language }}</span></a></li>
+				{{- end }}
 				{{- end }}
 			</ul>
 		</aside>
 		{{- if ne $features.footerTaxonomies false }}
 		<aside>
-			<h3 data-i18n="footer.categories">{{ index $t "footer.categories" }}</h3>
-			{{ partial "taxonomy-list.html" (dict "context" . "label" "categories" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
+			<h3>{{ i18n "footer.categories" }}</h3>
+			{{ partial "taxonomy-list.html" (dict "context" $content_site.Home "label" "categories" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
 		</aside>
 		<aside>
-			<h3 data-i18n="footer.tags">{{ index $t "footer.tags" }}</h3>
-			{{ partial "taxonomy-list.html" (dict "context" . "label" "tags" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
+			<h3>{{ i18n "footer.tags" }}</h3>
+			{{ partial "taxonomy-list.html" (dict "context" $content_site.Home "label" "tags" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
 		</aside>
 		{{- end }}
 		{{- if ne $features.footerWebsites false }}
 		<aside>
-			<h3 data-i18n="footer.websites">{{ index $t "footer.websites" }}</h3>
-			<p data-i18n="footer.websitesIntro">{{ index $t "footer.websitesIntro" }}</p>
+			<h3>{{ i18n "footer.websites" }}</h3>
+			<p>{{ i18n "footer.websitesIntro" }}</p>
 			<ul class="no-bullets flex-list">
 				{{ range site.Data.support.sites }}
-					<li><a href="{{ .url }}" class="striped-link" rel="noopener"><span data-i18n="{{ .label }}">{{ index $t .label }}</span></a></li>
+					<li><a href="{{ .url }}" class="striped-link" rel="noopener"><span>{{ i18n .label }}</span></a></li>
 				{{ end }}
 			</ul>
 		</aside>
@@ -122,11 +125,11 @@
 
 	<div class="credits">
 		{{ site.Params.author | default site.Title }} {{ site.Params.startYear | default 2016 }}&mdash;{{ now.Year }} · 
-		<span data-i18n="footer.credits">{{ index $t "footer.credits" }}</span>&copy; · 
-		<span data-i18n="footer.madeWith">{{ index $t "footer.madeWith" }}</span> <a href="https://gohugo.io">Hugo</a> · 
-		<a href="/info/about/" data-i18n="footer.aboutMe">{{ index $t "footer.aboutMe" }}</a> · 
-		<a href="https://portfolio.tiamopastoor.com" data-i18n="footer.creditsPortfolio">{{ index $t "footer.creditsPortfolio" }}</a> · 
-		<a href="https://pandaqi.com" data-i18n="footer.creditsGames">{{ index $t "footer.creditsGames" }}</a> · 
-		<button class="gotoTopButton" data-i18n="footer.goToTop">{{ index $t "footer.goToTop" }}</button>
+		<span>{{ i18n "footer.credits" }}</span>&copy; ·
+		<span>{{ i18n "footer.madeWith" }}</span> <a href="https://gohugo.io">Hugo</a> ·
+		<a href="{{ "/info/about/" | relLangURL }}">{{ i18n "footer.aboutMe" }}</a> ·
+		<a href="https://portfolio.tiamopastoor.com">{{ i18n "footer.creditsPortfolio" }}</a> ·
+		<a href="https://pandaqi.com">{{ i18n "footer.creditsGames" }}</a> ·
+		<button class="gotoTopButton">{{ i18n "footer.goToTop" }}</button>
 	</div>
 </footer>

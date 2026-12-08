@@ -17,7 +17,7 @@
 	font-style: italic;
 	line-height: 0.9em;
 
-	a, span {
+	> a, > span {
 		opacity: $opacity-metadata;
 	}
 

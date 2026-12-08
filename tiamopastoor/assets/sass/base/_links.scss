@@ -21,10 +21,6 @@ a {
 
 .header-link {
 	display: block;
-	transition: filter $duration-base;
-	&:hover {
-		filter: hue-rotate(180deg);
-	}
 }
 
 .standalone-element p {

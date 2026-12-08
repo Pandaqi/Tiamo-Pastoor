@@ -3,12 +3,11 @@
 {{ $is_book := eq .context.Type "books" }}
 {{ $tag_string := "categories" }}
 {{ if $is_book }}{{ $tag_string = "tags" }}{{ end }}
-{{ $t := partial "func/translations.html" .context }}
 
 <div class="entry-metadata">
     <span class="entry-icon entry-icon-date"></span>
     {{ $date := or .context.Params.dateReleased .context.Date }}
-    <span>{{ partial "func/format-date.html" (dict "date" $date "context" .context "translations" $t) }}</span>
+    <span>{{ partial "func/format-date.html" (dict "date" $date "context" .context) }}</span>
 
     <span class="entry-icon entry-icon-comments"></span>
     <span>
@@ -20,7 +19,7 @@
         {{ $word_count := countwords .context.Content }}
         {{ $words_per_minute := 250 }}
         {{ $reading_time := math.Ceil (div $word_count $words_per_minute) }}
-        <span>{{ $reading_time }} <span class="reading-time-label" data-i18n="meta.readingTime">{{ index $t "meta.readingTime" }}</span></span>
+        <span>{{ $reading_time }} <span class="reading-time-label">{{ i18n "meta.readingTime" }}</span></span>
     {{ end }}
 
     {{ $show_tags := not $no_tags }}

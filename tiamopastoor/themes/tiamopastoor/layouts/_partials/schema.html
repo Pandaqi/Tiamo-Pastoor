@@ -1,5 +1,5 @@
 {{- $language := partial "func/get-text-language.html" . -}}
-{{- $base := site.BaseURL -}}
+{{- $base := site.Home.Permalink -}}
 {{- $image := "" -}}
 {{- if or .Params.thumb (and .IsPage (in (slice "blog" "books") .Type)) -}}
   {{- $image = partial "func/get-thumbnail-url.html" . -}}
@@ -23,7 +23,7 @@
     "@type" "WebSite"
     "name" site.Title
     "url" $base
-    "description" site.Params.description
+    "description" (partial "func/get-description.html" .)
     "inLanguage" $language
     "publisher" $person
   -}}

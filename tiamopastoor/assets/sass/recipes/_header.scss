@@ -21,7 +21,6 @@ header {
 	// extend below the bar without being clipped by it.
 	.menu-container {
 		position: relative;
-		isolation: isolate;
 		padding-bottom: $s-18;
 
 		&::before {

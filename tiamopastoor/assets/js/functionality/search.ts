@@ -1,4 +1,12 @@
-import type I18n from "./i18n";
+type SearchLabels = {
+  loading: string;
+  result: string;
+  results: string;
+  none: string;
+  unavailable: string;
+  languageEn: string;
+  languageNl: string;
+};
 
 type PagefindData = {
   url: string;
@@ -39,13 +47,32 @@ export default class Search {
   private query = "";
   private timer: number | undefined;
   private requestId = 0;
+  private labels: SearchLabels = {
+    loading: "Loading…",
+    result: "result for",
+    results: "results for",
+    none: "No results found.",
+    unavailable: "Search is unavailable right now.",
+    languageEn: "English",
+    languageNl: "Nederlands",
+  };
 
-  constructor(private i18n: I18n) {
+  constructor() {
     this.root = document.querySelector<HTMLElement>("[data-search-page]");
 
     if (!this.root) {
       return;
     }
+
+    this.labels = {
+      loading: this.root.dataset.labelLoading || this.labels.loading,
+      result: this.root.dataset.labelResult || this.labels.result,
+      results: this.root.dataset.labelResults || this.labels.results,
+      none: this.root.dataset.labelNone || this.labels.none,
+      unavailable: this.root.dataset.labelUnavailable || this.labels.unavailable,
+      languageEn: this.root.dataset.labelLanguageEn || this.labels.languageEn,
+      languageNl: this.root.dataset.labelLanguageNl || this.labels.languageNl,
+    };
 
     this.form = this.root.querySelector<HTMLFormElement>("[data-search-form]");
     this.input = this.root.querySelector<HTMLInputElement>("[data-search-input]");
@@ -60,7 +87,10 @@ export default class Search {
 
     this.bind();
     this.restoreFromQuery();
-    window.addEventListener("ui-language-changed", () => this.refreshStatus());
+  }
+
+  private t(key: keyof SearchLabels): string {
+    return this.labels[key];
   }
 
   private bind(): void {
@@ -145,7 +175,7 @@ export default class Search {
       await module.options({ excerptLength: this.excerptLength });
       this.pagefind = module;
     } catch (error) {
-      this.setStatus(this.i18n.t("search.unavailable"));
+      this.setStatus(this.t("unavailable"));
 
       if (this.input) {
         this.input.disabled = true;
@@ -176,7 +206,7 @@ export default class Search {
       return;
     }
 
-    this.setStatus(this.i18n.t("search.loading"));
+    this.setStatus(this.t("loading"));
     const pagefind = await this.load();
 
     if (!pagefind || requestId !== this.requestId) {
@@ -199,14 +229,14 @@ export default class Search {
       this.updateUrl(term);
 
       if (!this.results.length) {
-        this.setStatus(this.i18n.t("search.none"));
+        this.setStatus(this.t("none"));
         return;
       }
 
       this.refreshStatus();
       await this.renderNext(requestId);
     } catch (error) {
-      this.setStatus(this.i18n.t("search.unavailable"));
+      this.setStatus(this.t("unavailable"));
     }
   }
 
@@ -304,8 +334,8 @@ export default class Search {
   }
 
   private languageLabel(code: string): string {
-    if (code === "en") { return this.i18n.t("search.languageEnglish"); }
-    if (code === "nl") { return this.i18n.t("search.languageDutch"); }
+    if (code === "en") { return this.t("languageEn"); }
+    if (code === "nl") { return this.t("languageNl"); }
     return "";
   }
 
@@ -322,8 +352,8 @@ export default class Search {
       return;
     }
 
-    const key = this.results.length === 1 ? "search.result" : "search.results";
-    this.setStatus(`${this.results.length} ${this.i18n.t(key)} “${this.query}”`);
+    const key = this.results.length === 1 ? "result" : "results";
+    this.setStatus(`${this.results.length} ${this.t(key)} “${this.query}”`);
   }
 
   private setStatus(text: string): void {

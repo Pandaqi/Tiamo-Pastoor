@@ -1,0 +1,6 @@
+{{- $default := index site.Sites 0 -}}
+{{- $content_site := .Site -}}
+{{- if ne .Site.Language.Lang $default.Language.Lang -}}
+  {{- $content_site = $default -}}
+{{- end -}}
+{{- return $content_site -}}

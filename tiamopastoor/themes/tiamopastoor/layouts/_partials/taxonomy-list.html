@@ -1,5 +1,6 @@
 {{ $context := .context }}
 {{ $label := or .label "categories" }}
+{{ $label_name := i18n (printf "footer.%s" $label) }}
 {{ $all := index $context.Site.Taxonomies $label }}
 {{ $limit := or .limit 8 }}
 {{ $as_list := slice }}
@@ -17,7 +18,7 @@
 <ul class="no-bullets flex-list">
     {{ range $as_list }} 
         <li>
-            <a href="{{ .url }}" class="striped-link" title="All pages with {{$label}} <em>{{.name}}</em>">
+            <a href="{{ .url }}" class="striped-link" title="{{ i18n "footer.taxonomyTitle" }} {{ $label_name }} <em>{{ .name }}</em>">
                 <span>{{ .name | humanize }} <sup class="taxonomy-count">({{.count}})</sup></span>
             </a>
         </li>

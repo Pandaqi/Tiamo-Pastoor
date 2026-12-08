@@ -1,17 +1,13 @@
-/* Light / Dark / High Contrast — cycles on click, remembers the choice */
+/* Light / Dark / High Contrast / Auto — cycles on click, remembers the choice */
 export default class ThemeSwitcher
 {
     localStorageKey: string;
     currentTheme: string;
     buttons: HTMLElement[];
     themes: string[];
+    mediaQuery: MediaQueryList | null;
 
-    static readonly allThemes = ["light", "dark", "high-contrast"];
-    static readonly labelKeys: Record<string, string> = {
-        "light": "footer.themeLight",
-        "dark": "footer.themeDark",
-        "high-contrast": "footer.themeHighContrast",
-    };
+    static readonly allThemes = ["light", "dark", "high-contrast", "auto"];
 
     constructor()
     {
@@ -21,11 +17,24 @@ export default class ThemeSwitcher
         );
         this.currentTheme = this.readTheme();
         this.buttons = Array.from(document.querySelectorAll<HTMLElement>("[data-theme-toggle]"));
+        this.mediaQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
         this.apply();
 
         for (const button of this.buttons) {
             button.addEventListener("click", () => this.cycle());
+        }
+
+        if (this.mediaQuery) {
+            const onSchemeChange = () => {
+                if (this.currentTheme === "auto") { this.apply(); }
+            };
+
+            if (this.mediaQuery.addEventListener) {
+                this.mediaQuery.addEventListener("change", onSchemeChange);
+            } else {
+                this.mediaQuery.addListener(onSchemeChange);
+            }
         }
     }
 
@@ -40,12 +49,7 @@ export default class ThemeSwitcher
 
         if (this.themes.indexOf(saved) !== -1) { return saved; }
 
-        let fallback = document.documentElement.dataset.defaultTheme || "light";
-        if (fallback === "auto") {
-            const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-            fallback = prefersDark ? "dark" : "light";
-        }
-
+        const fallback = document.documentElement.dataset.defaultTheme || "light";
         return this.themes.indexOf(fallback) === -1 ? this.themes[0] : fallback;
     }
 
@@ -66,18 +70,27 @@ export default class ThemeSwitcher
         this.apply();
     }
 
+    resolvedTheme()
+    {
+        if (this.currentTheme !== "auto") { return this.currentTheme; }
+        return this.mediaQuery?.matches ? "dark" : "light";
+    }
+
     apply()
     {
         const root = document.documentElement;
         for (const theme of ThemeSwitcher.allThemes) {
             root.classList.remove("theme-" + theme);
         }
-        root.classList.add("theme-" + this.currentTheme);
+        root.classList.add("theme-" + this.resolvedTheme());
+        root.dataset.themeChoice = this.currentTheme;
 
-        const labelKey = ThemeSwitcher.labelKeys[this.currentTheme];
         for (const button of this.buttons) {
             const label = button.querySelector("[data-theme-label]");
-            if (label) { label.setAttribute("data-i18n", labelKey); }
+            if (!label) { continue; }
+
+            const text = button.getAttribute("data-label-" + this.currentTheme);
+            if (text) { label.textContent = text; }
         }
 
         document.dispatchEvent(new CustomEvent("ui-theme-changed"));

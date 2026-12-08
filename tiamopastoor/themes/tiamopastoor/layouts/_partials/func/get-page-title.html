@@ -11,14 +11,6 @@
   {{- end -}}
   {{- $parts = $parts | append $site -}}
   {{- $title = delimit $parts " | " -}}
-
-  {{- if .IsNode -}}
-    {{- with .Paginator -}}
-      {{- if gt .PageNumber 1 -}}
-        {{- $title = printf "%s (Page %d)" $title .PageNumber -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
 {{- end -}}
 
 {{- return $title -}}

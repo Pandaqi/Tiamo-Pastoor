@@ -155,3 +155,9 @@ date.month.9: "september"
 date.month.10: "oktober"
 date.month.11: "november"
 date.month.12: "december"
+
+footer.themeAuto: "Thema: automatisch"
+footer.switchLanguage: "Wissel naar"
+
+meta.thumbnailAlt: "Omslagafbeelding voor '%s'"
+footer.taxonomyTitle: "Alle pagina's met"

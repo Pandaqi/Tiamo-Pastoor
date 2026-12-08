@@ -6,9 +6,11 @@
 	{{ $content := .Content }}
 	<main id="main">
 		<div class="center-container">
-			<div class="double-view {{ $layout_type }} layout-reversed single-post">
-				<!-- Thumbnail -->
-				{{ partial "thumbnail.html" (dict "context" . "class" "left-side hide-caption" "addbox" true) }}
+			<div class="double-view {{ $layout_type }} layout-reversed single-post{{ if not .Params.thumb }} no-thumbnail{{ end }}">
+				<!-- Thumbnail: only when the article author supplied one. -->
+				{{ with .Params.thumb }}
+					{{ partial "thumbnail.html" (dict "context" $ "class" "left-side hide-caption" "addbox" true) }}
+				{{ end }}
 
 				<div class="right-side">
 					<article class="sketchy-box" lang="{{ $language }}">

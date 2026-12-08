@@ -23,19 +23,18 @@
 <script>
 	(function () {
 		var root = document.documentElement;
-		var themes = ["light", "dark"];
+		var themes = ["light", "dark", "auto"];
 		if (root.dataset.highContrast !== "false") { themes.push("high-contrast"); }
 		var theme = "";
 		try { theme = localStorage.getItem("tiamo-pastoor-theme") || ""; } catch (error) { theme = ""; }
 		if (themes.indexOf(theme) === -1) {
 			theme = root.dataset.defaultTheme || "light";
-			if (theme === "auto") {
-				theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-			}
 			if (themes.indexOf(theme) === -1) { theme = "light"; }
 		}
+		var applied = theme === "auto" ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : theme;
+		root.dataset.themeChoice = theme;
 		root.classList.remove("theme-light", "theme-dark", "theme-high-contrast");
-		root.classList.add("theme-" + theme);
+		root.classList.add("theme-" + applied);
 	})();
 </script>
 
@@ -46,6 +45,15 @@
 <meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large{{ end }}">
 
 <link rel="canonical" href="{{ .Permalink }}" />
+{{- $default_lang := (index site.Sites 0).Language.Lang }}
+{{- range .Translations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{- end }}
+{{- $default_url := .Permalink }}
+{{- range .AllTranslations }}
+  {{- if eq .Language.Lang $default_lang }}{{ $default_url = .Permalink }}{{ end }}
+{{- end }}
+<link rel="alternate" hreflang="x-default" href="{{ $default_url }}">
 {{- with site.Params.theme.browserColor }}
 <meta name="theme-color" content="{{ . }}">
 {{- end }}
@@ -53,7 +61,12 @@
 {{- with $favicon }}
 <link rel="icon" type="image/webp" href="{{ .RelPermalink }}" />
 <link rel="preload" href="{{ "css/fonts/alegreya-regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/alegreya-black.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/alegreya-italic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ "css/fonts/truculenta-medium.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- end }}
+{{- if .IsHome }}
+<link rel="preload" href="{{ "/my-face.webp" | relURL }}" as="image" fetchpriority="high">
 {{- end }}
 
 <meta property="og:type" content="{{ if $is_article }}article{{ else }}website{{ end }}">
@@ -62,6 +75,9 @@
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ $locale }}">
+{{- range .Translations }}
+<meta property="og:locale:alternate" content="{{ if eq .Language.Lang "nl" }}nl_NL{{ else }}en_US{{ end }}">
+{{- end }}
 {{- with $image }}
 <meta property="og:image" content="{{ . }}">
 <meta property="og:image:alt" content="{{ $.Title }}">
@@ -85,8 +101,9 @@
 {{- end }}
 
 {{ $options := (dict "targetPath" "css/critical.css" "outputStyle" "compressed" "transpiler" "dartsass") }}
-{{ $style := resources.Get "sass/critical.scss" | css.Sass $options | minify }}
-<link rel="stylesheet" type="text/css" href="{{ $style.RelPermalink }}">
+{{ $style := resources.Get "sass/critical.scss" | css.Sass $options | minify | fingerprint }}
+{{ $critical_css := $style.Content | replaceRE `url\(([^/])` "url(/css/$1" }}
+<style>{{ $critical_css | safeCSS }}</style>
 
 <noscript>
     {{ $style := partialCached "func/get-stylesheet.html" . }}

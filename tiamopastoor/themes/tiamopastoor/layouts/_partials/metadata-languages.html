@@ -1,11 +1,10 @@
 {{ $context := .context }}
 {{ $no_links := .nolink }}
 
-{{ $language_dict := dict "nl" "Dutch" "en" "English" }}
-{{ $language := or $context.Params.language "en" }}
+{{ $language := or $context.Params.language $context.Site.Language.Lang }}
 {{ if not (reflect.IsSlice $language) }}{{ $language = slice $language }}{{ end }}
 {{ range $language }}
-    {{ $language_full := index $language_dict . }}
+    {{ $language_full := i18n (printf "lang.%s" .) }}
     {{ if $no_links }}
         <span>{{ $language_full }}</span>
     {{ else }}

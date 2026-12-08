@@ -1,9 +1,8 @@
-{{- $t := partial "func/translations.html" . -}}
 {{ $related := .Site.RegularPages.Related . | first (site.Params.layout.relatedPosts | default 3) }}
 {{ if eq site.Params.features.relatedPosts false }}{{ $related = slice }}{{ end }}
 {{ with $related }}
 <div class="related-posts">
-    <h3 data-i18n="related.title">{{ index $t "related.title" }}</h3>
+    <h3>{{ i18n "related.title" }}</h3>
     <ul class="no-bullets related-posts-list">
         {{ range . }}
             {{ partial "minimal-summary.html" . }}

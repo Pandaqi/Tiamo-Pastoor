@@ -1,8 +1,0 @@
-{{- $language := partial "func/get-text-language.html" . -}}
-{{- $fallback := index site.Data.i18n "en" -}}
-{{- $dictionary := index site.Data.i18n $language -}}
-{{- $result := $fallback -}}
-{{- if and $dictionary (ne $language "en") -}}
-  {{- $result = merge $fallback $dictionary -}}
-{{- end -}}
-{{- return $result -}}

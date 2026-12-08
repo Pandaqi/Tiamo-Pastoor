@@ -1,20 +1,19 @@
-{{- $t := partial "func/translations.html" . -}}
 <div class="word-counts-container">
-    <div class="word-count-heading" data-i18n="wordCounts.title">{{ index $t "wordCounts.title" }}</div>
+    <div class="word-count-heading">{{ i18n "wordCounts.title" }}</div>
     <div>
         <span class="word-count-number">{{ partial "func/aggregate-word-count.html" (dict "context" . "lookback" 7) }}</span>
-        <span class="word-count-label" data-i18n="wordCounts.week">{{ index $t "wordCounts.week" }}</span>
+        <span class="word-count-label">{{ i18n "wordCounts.week" }}</span>
     </div>
     <div>
         <span class="word-count-number">{{ partial "func/aggregate-word-count.html" (dict "context" . "lookback" 31) }}</span>
-        <span class="word-count-label" data-i18n="wordCounts.month">{{ index $t "wordCounts.month" }}</span>
+        <span class="word-count-label">{{ i18n "wordCounts.month" }}</span>
     </div>
     <div>
         <span class="word-count-number">{{ partial "func/aggregate-word-count.html" (dict "context" . "lookback" 90) }}</span>
-        <span class="word-count-label" data-i18n="wordCounts.season">{{ index $t "wordCounts.season" }}</span>
+        <span class="word-count-label">{{ i18n "wordCounts.season" }}</span>
     </div>
     <div>
         <span class="word-count-number">{{ partial "func/aggregate-word-count.html" (dict "context" . "lookback" 365) }}</span>
-        <span class="word-count-label" data-i18n="wordCounts.year">{{ index $t "wordCounts.year" }}</span>
+        <span class="word-count-label">{{ i18n "wordCounts.year" }}</span>
     </div>
 </div>

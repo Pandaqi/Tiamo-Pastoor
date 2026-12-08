@@ -1,11 +1,25 @@
 baseURL = 'https://tiamopastoor.com/'
 languageCode = 'en'
 defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 title = 'Tiamo Pastoor'
 theme = 'tiamopastoor'
 summaryLength = 30
 enableRobotsTXT = true
 timeZone = 'Europe/Amsterdam'
+
+[languages]
+  [languages.en]
+    languageName = 'English'
+    languageCode = 'en'
+    weight = 1
+  [languages.nl]
+    languageName = 'Nederlands'
+    languageCode = 'nl'
+    weight = 2
+    [languages.nl.params]
+      description = 'De auteurswebsite van Tiamo Pastoor: boeken, schrijfdagboeken en een persoonlijke blog over verhalen, games en het leven.'
+      homeTitle = 'Tiamo Pastoor | Auteurswebsite | Boeken & Meer'
 
 [pagination]
   pagerSize = 10
@@ -61,7 +75,7 @@ phase = "phase"
 
   # Theme defaults. Palettes live in assets/sass/tokens/_themes.scss.
   [params.theme]
-    default = 'auto'            # auto | light | dark | high-contrast
+    default = 'light'           # auto | light | dark | high-contrast
     enableHighContrast = true
     browserColor = '#c0c681'
 

@@ -1,5 +1,6 @@
 ---
 title: "Homepage"
+description: "The author website of Tiamo Pastoor: books, writing diaries, and a personal blog about stories, games, and life."
 ---
 
 Hi, I'm **Tiamo Pastoor**! Welcome to my author website. Explore everything related to my [books](/books/) and work as a [writer](/info/about/). 

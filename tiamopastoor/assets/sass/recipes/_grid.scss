@@ -42,7 +42,7 @@
 }
 
 .entry-grid-item, .minimal-grid-item {
-	transition: filter $duration-base, transform $duration-base, rotate $duration-base;
+	transition: transform $duration-base;
 	position: relative;
 
 	&:hover {

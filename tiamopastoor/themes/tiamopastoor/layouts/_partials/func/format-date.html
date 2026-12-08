@@ -1,13 +1,7 @@
 {{- $context := .context -}}
 {{- $date := or .date $context.Params.dateReleased $context.Date -}}
-{{- $t := .translations -}}
 {{- $formatted := "" -}}
 {{- if $date -}}
-  {{- $value := time.AsTime $date -}}
-  {{- $month := index $t (printf "date.month.%d" (int $value.Month)) -}}
-  {{- $pattern := index $t "date.pattern" -}}
-  {{- $formatted = replace $pattern "{day}" (string $value.Day) -}}
-  {{- $formatted = replace $formatted "{month}" $month -}}
-  {{- $formatted = replace $formatted "{year}" (string $value.Year) -}}
+  {{- $formatted = time.Format ":date_long" (time.AsTime $date) -}}
 {{- end -}}
 {{- return $formatted -}}

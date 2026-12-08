@@ -14,7 +14,7 @@
 {{ with $thumb }}
 <div class="{{ $class }}">
     {{ if $add_box }}<section class="sketchy-box">{{ end }}
-    {{ $alt := printf "Header / Cover Image for '%s'" $context.Title }}
+    {{ $alt := printf (i18n "meta.thumbnailAlt") $context.Title }}
     {{ partial "show-image.html" (dict "context" $context "src" . "alt" $alt "noclick" $no_click "layout" $layout) }}
     {{ if $add_box}}</section>{{ end }}
 </div>

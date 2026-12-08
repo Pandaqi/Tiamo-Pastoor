@@ -1,15 +1,13 @@
-{{- $t := partial "func/translations.html" . -}}
 <!DOCTYPE html>
-<html lang="{{ partial "func/get-text-language.html" . }}" class="theme-light" data-ui-lang="{{ partial "func/get-text-language.html" . }}" data-default-theme="{{ site.Params.theme.default | default "light" }}" data-high-contrast="{{ ne site.Params.theme.enableHighContrast false }}">
+<html lang="{{ partial "func/get-text-language.html" . }}" class="theme-light" data-default-theme="{{ site.Params.theme.default | default "light" }}" data-high-contrast="{{ ne site.Params.theme.enableHighContrast false }}">
 <head>
 	{{ block "head" . }}{{ partial "head" . }}{{ end }}
 </head>
 <body>
-	<a class="skip-link" href="#main">{{ index $t "skip.toContent" }}</a>
+	<a class="skip-link" href="#main">{{ i18n "skip.toContent" }}</a>
 	{{ block "header" . }} {{ partial "header" . }}{{ end }} 
 	{{ block "main" . }}{{ end }}
 	{{ block "footer" . }}{{ partial "footer" . }}{{ end }}
 	{{ block "lazy-load" . }}{{ partial "lazy-load" . }}{{ end }}
-	<script type="application/json" id="ui-translations">{{ dict "en" (index site.Data.i18n "en") "nl" (index site.Data.i18n "nl") | jsonify | safeJS }}</script>
 </body>
 </html>

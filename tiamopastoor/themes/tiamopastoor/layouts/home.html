@@ -1,18 +1,18 @@
 {{ define "main" }}
-	{{- $t := partial "func/translations.html" . -}}
 	{{- $layout := site.Params.layout -}}
 	{{- $features := site.Params.features -}}
 	{{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
+	{{- $content_site := partial "func/get-content-site.html" . -}}
 	<main id="main">
-		<a class="header-link mt-20" href="/info/about/"><h2 class="standalone-element" data-i18n="home.welcome">{{ index $t "home.welcome" }}</h2></a>
+		<a class="header-link mt-20" href="{{ "/info/about/" | relLangURL }}"><h2 class="standalone-element">{{ i18n "home.welcome" }}</h2></a>
 		<div class="standalone-element front-page-double-view flex-center">
-			<div class="left-side hide-caption">{{ partial "show-image.html" (dict "context" . "src" "/my-face" "alt" (index $t "home.portraitAlt") "priority" "high") }}</div>
+			<div class="left-side hide-caption">{{ partial "show-image.html" (dict "context" . "src" "/my-face" "alt" (i18n "home.portraitAlt") "priority" "high") }}</div>
 			<div class="right-side">{{ .Content }}</div>
 		</div>
 
-		<h2 class="standalone-element mt-20" data-i18n="home.status">{{ index $t "home.status" }}</h2>
+		<h2 class="standalone-element mt-20">{{ i18n "home.status" }}</h2>
 		<div class="standalone-element">
-			<p data-i18n-html="home.statusIntro">{{ index $t "home.statusIntro" }}</p>
+			{{ i18n "home.statusIntro" | markdownify }}
 			{{- if ne $features.wordCounts false }}
 			<div class="sketchy-box">
 				{{ partial "word-counts.html" . }}
@@ -34,34 +34,34 @@
 		</div>
 
 		{{- if $search_enabled }}
-		<a class="header-link mt-20" href="{{ "/search/" | relURL }}"><h2 class="standalone-element" data-i18n="search.title">{{ index $t "search.title" }}</h2></a>
-		<form class="standalone-element home-search" action="{{ "/search/" | relURL }}" method="get" role="search">
-			<label class="visually-hidden" for="home-search-input" data-i18n="search.placeholder">{{ index $t "search.placeholder" }}</label>
-			<input class="search-input width-full" id="home-search-input" name="q" type="search" placeholder="{{ index $t "search.placeholder" }}" data-i18n-placeholder="search.placeholder" autocomplete="off" spellcheck="false">
-			<button class="visually-hidden" type="submit" data-i18n="search.submit">{{ index $t "search.submit" }}</button>
+		<a class="header-link mt-20" href="{{ "/search/" | relLangURL }}"><h2 class="standalone-element">{{ i18n "search.title" }}</h2></a>
+		<form class="standalone-element home-search" action="{{ "/search/" | relLangURL }}" method="get" role="search">
+			<label class="visually-hidden" for="home-search-input">{{ i18n "search.placeholder" }}</label>
+			<input class="search-input width-full" id="home-search-input" name="q" type="search" placeholder="{{ i18n "search.placeholder" }}" autocomplete="off" spellcheck="false">
+			<button class="visually-hidden" type="submit">{{ i18n "search.submit" }}</button>
 		</form>
 		{{- end }}
 
-		<a class="header-link mt-20" href="/books/"><h2 class="standalone-element" data-i18n="home.latestBooks">{{ index $t "home.latestBooks" }}</h2></a>
+		<a class="header-link mt-20" href="{{ "/books/" | relLangURL }}"><h2 class="standalone-element">{{ i18n "home.latestBooks" }}</h2></a>
 		<nav class="entry-grid">	
-			{{ $pages := (where .Site.RegularPages "Type" "==" "books") | first ($layout.homeLatestBooks | default 4) }}
+			{{ $pages := (where $content_site.RegularPages "Type" "==" "books") | first ($layout.homeLatestBooks | default 4) }}
 			{{ range $pages }}
 				{{ partial "grid-summary.html" . }}
 			{{ end }}
 		</nav>
 		<div class="standalone-element">
-			<a class="striped-link" href="/books/"><span data-i18n="home.viewAllBooks">{{ index $t "home.viewAllBooks" }}</span></a>
+			<a class="striped-link" href="{{ "/books/" | relLangURL }}"><span>{{ i18n "home.viewAllBooks" }}</span></a>
 		</div>
 
-		<a class="header-link mt-20" href="/blog/"><h2 class="standalone-element" data-i18n="home.latestPosts">{{ index $t "home.latestPosts" }}</h2></a>
+		<a class="header-link mt-20" href="{{ "/blog/" | relLangURL }}"><h2 class="standalone-element">{{ i18n "home.latestPosts" }}</h2></a>
 		<nav class="entry-grid">	
-			{{ $pages := (where .Site.RegularPages "Type" "==" "blog") | first ($layout.homeLatestPosts | default 10) }}
+			{{ $pages := (where $content_site.RegularPages "Type" "==" "blog") | first ($layout.homeLatestPosts | default 10) }}
 			{{ range $pages }}
 				{{ partial "grid-summary.html" . }}
 			{{ end }}
 		</nav>
 		<div class="standalone-element">
-			<a class="striped-link" href="/blog/page/2/"><span data-i18n="home.viewMorePosts">{{ index $t "home.viewMorePosts" }}</span></a>
+			<a class="striped-link" href="{{ "/blog/page/2/" | relLangURL }}"><span>{{ i18n "home.viewMorePosts" }}</span></a>
 		</div>
 	</main>
 {{ end }}

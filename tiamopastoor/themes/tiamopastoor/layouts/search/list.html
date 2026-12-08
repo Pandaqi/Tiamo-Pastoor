@@ -1,28 +1,34 @@
 {{ define "main" }}
-  {{- $t := partial "func/translations.html" . -}}
   <main id="main">
-    <div class="search-page reading-width padding-14" data-search-page data-page-size="{{ site.Params.search.resultsPerPage | default 8 }}" data-excerpt-length="{{ site.Params.search.excerptLength | default 28 }}">
-      <h1 data-i18n="search.title">{{ index $t "search.title" }}</h1>
-      <p class="text-center" data-i18n="search.intro">{{ index $t "search.intro" }}</p>
+    <div class="search-page reading-width padding-14" data-search-page data-page-size="{{ site.Params.search.resultsPerPage | default 8 }}" data-excerpt-length="{{ site.Params.search.excerptLength | default 28 }}"
+      data-label-loading="{{ i18n "search.loading" }}"
+      data-label-result="{{ i18n "search.result" }}"
+      data-label-results="{{ i18n "search.results" }}"
+      data-label-none="{{ i18n "search.none" }}"
+      data-label-unavailable="{{ i18n "search.unavailable" }}"
+      data-label-language-en="{{ i18n "search.languageEnglish" }}"
+      data-label-language-nl="{{ i18n "search.languageDutch" }}">
+      <h1>{{ i18n "search.title" }}</h1>
+      <p class="text-center">{{ i18n "search.intro" }}</p>
 
       <form class="search-form" role="search" data-search-form>
-        <label class="visually-hidden" for="search-input" data-i18n="search.placeholder">{{ index $t "search.placeholder" }}</label>
-        <input class="search-input width-full" id="search-input" name="q" type="search" placeholder="{{ index $t "search.placeholder" }}" data-i18n-placeholder="search.placeholder" autocomplete="off" spellcheck="false" data-search-input>
+        <label class="visually-hidden" for="search-input">{{ i18n "search.placeholder" }}</label>
+        <input class="search-input width-full" id="search-input" name="q" type="search" placeholder="{{ i18n "search.placeholder" }}" autocomplete="off" spellcheck="false" data-search-input>
 
-        <div class="search-filters" role="group" aria-label="{{ index $t "search.filterLabel" }}" data-i18n-aria-label="search.filterLabel">
-          <button class="striped-link search-filter" type="submit"><span data-i18n="search.submit">{{ index $t "search.submit" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="all" aria-pressed="true"><span data-i18n="search.all">{{ index $t "search.all" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="en" aria-pressed="false"><span data-i18n="search.languageEnglish">{{ index $t "search.languageEnglish" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="nl" aria-pressed="false"><span data-i18n="search.languageDutch">{{ index $t "search.languageDutch" }}</span></button>
+        <div class="search-filters" role="group" aria-label="{{ i18n "search.filterLabel" }}">
+          <button class="striped-link search-filter" type="submit"><span>{{ i18n "search.submit" }}</span></button>
+          <button type="button" class="striped-link search-filter" data-search-language="all" aria-pressed="true"><span>{{ i18n "search.all" }}</span></button>
+          <button type="button" class="striped-link search-filter" data-search-language="en" aria-pressed="false"><span>{{ i18n "search.languageEnglish" }}</span></button>
+          <button type="button" class="striped-link search-filter" data-search-language="nl" aria-pressed="false"><span>{{ i18n "search.languageDutch" }}</span></button>
         </div>
       </form>
 
       <p class="search-status" role="status" aria-live="polite" data-search-status></p>
       <ol class="search-results" data-search-results></ol>
-      <button type="button" class="striped-link search-more" data-search-more hidden><span data-i18n="search.loadMore">{{ index $t "search.loadMore" }}</span></button>
+      <button type="button" class="striped-link search-more" data-search-more hidden><span>{{ i18n "search.loadMore" }}</span></button>
 
       <noscript>
-        <p class="text-center">{{ index $t "search.unavailable" }}</p>
+        <p class="text-center">{{ i18n "search.unavailable" }}</p>
       </noscript>
     </div>
   </main>

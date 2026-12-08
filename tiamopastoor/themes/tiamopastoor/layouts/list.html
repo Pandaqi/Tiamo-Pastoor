@@ -1,19 +1,32 @@
 {{ define "main" }}
-	{{- $t := partial "func/translations.html" . -}}
 	<main id="main">
 		{{ $search_term := .Title | humanize }}
 		<h1 class="standalone-element">{{ $search_term }}</h1>
 		{{ $content := .Content }}
 		{{ if not $content }}
-			{{ $content = printf "<p>%s (<em>%s</em>).</p>" (index $t "list.overview") $search_term }}
+			{{ $content = printf "<p>%s (<em>%s</em>).</p>" (i18n "list.overview") $search_term }}
 		{{ end }}
 		<section class="standalone-element">{{ $content | safeHTML }}</section>
-			
-		<nav class="entry-grid">	
-			{{ range .Paginator.Pages }}
-				{{ partial "grid-summary.html" . }}
+
+		{{ if eq .Kind "section" }}
+			{{ $content_site := partial "func/get-content-site.html" . }}
+			{{ $pages := .Pages }}
+			{{ if ne $content_site .Site }}
+				{{ $pages = where $content_site.RegularPages "Type" "==" .Section }}
 			{{ end }}
-		</nav>
+			{{ $paginator := .Paginate $pages }}
+			<nav class="entry-grid">
+				{{ range $paginator.Pages }}
+					{{ partial "grid-summary.html" . }}
+				{{ end }}
+			</nav>
+		{{ else }}
+			<nav class="entry-grid">
+				{{ range .Paginator.Pages }}
+					{{ partial "grid-summary.html" . }}
+				{{ end }}
+			</nav>
+		{{ end }}
 
 		{{ partial "pagination.html" . }}
 	</main>

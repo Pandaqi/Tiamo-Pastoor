@@ -1,28 +1,27 @@
 {{ $has_prev := .Paginator.HasPrev }}
 {{ $has_next := .Paginator.HasNext }}
 {{ $something_to_show := or $has_prev $has_next }}
-{{ $t := partial "func/translations.html" . }}
 
 {{ if $something_to_show }}
 <nav class="pagination">
-	<h3 data-i18n="pagination.title">{{ index $t "pagination.title" }}</h3>
+	<h3>{{ i18n "pagination.title" }}</h3>
 	<ul class="no-bullets flex-list flex-nowrap flex-center flex-inline">
 		{{ if $has_prev }}
-			<li><a class="striped-link" href="{{ .Paginator.First.URL }}"><span data-i18n="pagination.first">{{ index $t "pagination.first" }}</span></a></li>
-			<li><a class="striped-link" href="{{ .Paginator.Prev.URL }}"><span data-i18n="pagination.previous">{{ index $t "pagination.previous" }}</span></a></li>
+			<li><a class="striped-link" href="{{ .Paginator.First.URL }}"><span>{{ i18n "pagination.first" }}</span></a></li>
+			<li><a class="striped-link" href="{{ .Paginator.Prev.URL }}"><span>{{ i18n "pagination.previous" }}</span></a></li>
 		{{ else }}
-			<li><span data-i18n="pagination.noPrevious">{{ index $t "pagination.noPrevious" }}</span></li>
+			<li><span>{{ i18n "pagination.noPrevious" }}</span></li>
 		{{ end }}
 
 		<li>
-			<span>{{ .Paginator.PageNumber }}</span>&nbsp;<span data-i18n="pagination.of">{{ index $t "pagination.of" }}</span>&nbsp;<span>{{ .Paginator.TotalPages }}</span>
+			<span>{{ .Paginator.PageNumber }}</span>&nbsp;<span>{{ i18n "pagination.of" }}</span>&nbsp;<span>{{ .Paginator.TotalPages }}</span>
 		</li>
 		
 		{{ if $has_next }}
-			<li><a class="striped-link" href="{{ .Paginator.Next.URL }}"><span data-i18n="pagination.next">{{ index $t "pagination.next" }}</span></a></li>
-			<li><a class="striped-link" href="{{ .Paginator.Last.URL }}"><span data-i18n="pagination.last">{{ index $t "pagination.last" }}</span></a></li>
+			<li><a class="striped-link" href="{{ .Paginator.Next.URL }}"><span>{{ i18n "pagination.next" }}</span></a></li>
+			<li><a class="striped-link" href="{{ .Paginator.Last.URL }}"><span>{{ i18n "pagination.last" }}</span></a></li>
 		{{ else }}
-			<li><span data-i18n="pagination.noNext">{{ index $t "pagination.noNext" }}</span></li>
+			<li><span>{{ i18n "pagination.noNext" }}</span></li>
 		{{ end }}
 	</ul>
 </nav>

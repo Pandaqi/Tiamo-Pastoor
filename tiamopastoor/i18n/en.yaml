@@ -155,3 +155,9 @@ date.month.9: "September"
 date.month.10: "October"
 date.month.11: "November"
 date.month.12: "December"
+
+footer.themeAuto: "Theme: Auto"
+footer.switchLanguage: "Switch to"
+
+meta.thumbnailAlt: "Header / Cover Image for '%s'"
+footer.taxonomyTitle: "All pages with"
