@@ -142,7 +142,7 @@ Ik bouw zelf al een tijdje aan een eigen "curriculum" waarbij elk onderwerp een 
 
 Tijdens dit proces was ik dus op zoek naar manieren om boeken toegankelijker te maken voor kinderen. Om die stapjes naar leesvaardigheid nóg iets kleiner te maken. 
 
-En gaandeweg vond ik manieren! Ik heb boeken waar een soort bingokaarten bij zitten, zodat kinderen dingen kunnen afstrepen die ze tegenkomen in het verhaal. Ik heb een volledig interactief boek gemaakt met [Vierkante Ogre](@TODO): je speelt letterlijk puzzels terwijl je leest.
+En gaandeweg vond ik manieren! Ik heb boeken waar een soort bingokaarten bij zitten, zodat kinderen dingen kunnen afstrepen die ze tegenkomen in het verhaal. Ik heb een volledig interactief boek gemaakt met [Vierkante Ogre](/nl/books/vierkante-ogre/): je speelt letterlijk puzzels terwijl je leest.
 
 En nu heb ik al een tijdje het idee om een boek te maken waarbij elk hoofdstuk één pagina tekst is (linkerpagina) en één pagina puzzel (rechterpagina). Een soort mix tussen lezen en puzzelen/escape room/begrip van de tekst. Ik heb zowel veel ervaring met schrijven als met puzzels/spellen ontwerpen, dus dat leek me eigenlijk een ideaal idee. 
 

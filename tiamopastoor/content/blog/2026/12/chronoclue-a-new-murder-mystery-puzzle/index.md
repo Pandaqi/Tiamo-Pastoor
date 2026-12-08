@@ -12,7 +12,7 @@ These past few months I've invented several "cozy crime puzzles" that I think ar
 
 But my brain wasn't done imagining exciting new murder mystery puzzles. And so I complete the trilogy with **ChronoClue**!
 
-You can buy it on Amazon (and other places): [ChronoClue (Volume 1)](@TODO)!
+You can buy it on Amazon (and other places): [ChronoClue (Volume 1)](/books/puzzle-books/chronoclue-volume-1/)!
 
 ## What is ChronoClue?
 
