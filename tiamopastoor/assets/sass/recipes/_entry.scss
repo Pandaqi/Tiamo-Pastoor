@@ -110,6 +110,13 @@ a.banner-link, button.banner-link {
 	padding-right: $s-19;
 }
 
+// Buy buttons stay almost straight: alternate a very small clockwise and
+// counter-clockwise tilt so the stack looks hand-placed rather than rigid.
+.single-book .banner-link-wide-container {
+	li:nth-child(odd) .banner-link-wide { --tag-tilt: 0.22deg; }
+	li:nth-child(even) .banner-link-wide { --tag-tilt: -0.22deg; }
+}
+
 .banner-link-small-container {
 	font-size: $s-11;
 }

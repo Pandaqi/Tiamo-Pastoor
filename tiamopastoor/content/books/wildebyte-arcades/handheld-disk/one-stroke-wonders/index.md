@@ -12,7 +12,6 @@ booktype: "fiction"
 series: "Wildebyte Arcades"
 age: ["kids", "young adult"] 
 genre: "science-fiction"
-diary: "/blog/diaries/wildebyte-arcades/handheld-disk/diary-one-stroke-wonders/"
 tags: ["game", "computer", "coding", "fantastical", "mystery", "technology", "adventure"]
 language: en
 pages: 200

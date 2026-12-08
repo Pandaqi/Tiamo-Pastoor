@@ -10,7 +10,7 @@ layout: horizontal
 ---
 Welkom bij het dagboek over het schrijven van **de eerste cyclus** van de levenssaga.
 
-Het was een heel avontuur om überhaupt op deze plek te komen. Dus als je al het werk _voor dit moment_ wilt lezen (zoals de originele verhalen die ik schreef, het originele idee van de levenssaga, etcetera), stel ik voor dat je eerst het pre-dagboek leest: [Dagboek Cyclus 0 (Levenssaga)](/blog/diaries/dagboek-levenssaga-cyclus-0/)
+Het was een heel avontuur om überhaupt op deze plek te komen. Dus als je al het werk _voor dit moment_ wilt lezen (zoals de originele verhalen die ik schreef, het originele idee van de levenssaga, etcetera), stel ik voor dat je eerst het pre-dagboek leest: [Dagboek Cyclus 0 (Levenssaga)](/blog/diaries/the-saga-of-life/diary-cycle-0/)
 
 (Hoewel het een beetje raar is, waarschijnlijk, omdat de helft van de genoemde verhalen dus nog niet is verschenen. Het is geen vereiste om die te lezen, dit dagboek staat redelijk op zichzelf.)
 

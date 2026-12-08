@@ -67,5 +67,5 @@ Mijn enige twijfelpunt zijn de tegels. Vanwege de willekeurigheid kan het té la
 
 Dat waren al mijn spin-offs voor Photomone.
 
- [1]: /gewoon-een-gedachte/photomone
+ [1]: /blog/2023/2023-07-21-photomone/
  [2]: https://pandaqi.com/photomone-games/draw/photomone-antsassins/

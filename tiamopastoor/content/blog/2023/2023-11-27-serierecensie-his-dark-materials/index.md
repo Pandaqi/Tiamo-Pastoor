@@ -10,7 +10,7 @@ categories:
 
 ---
 
-Een paar jaar geleden las ik de boekentrilogie van _His Dark Materials_ (lees [de recensie hier](/blog/2021-02-09-boekrecensie-his-dark-materials-philip-pullman-1996-2002/)). 
+Een paar jaar geleden las ik de boekentrilogie van _His Dark Materials_ (lees [de recensie hier](/blog/2021/2021-02-09-boekrecensie-his-dark-materials-philip-pullman-1996-2002/)). 
 
 Hij stond al lang op mijn lijstje, maar de doorslag kwam juist doordat een serie ervan uitkwam. Inmiddels is die serie (al een tijdje) helemaal afgerond en had ik eindelijk de kans om hem te kijken.
 

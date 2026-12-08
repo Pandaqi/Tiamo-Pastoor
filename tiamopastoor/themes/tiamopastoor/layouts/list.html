@@ -1,3 +1,15 @@
+{{ define "head" }}
+	{{ $pages := .Pages }}
+	{{ if eq .Kind "section" }}
+		{{ $content_site := partial "func/get-content-site.html" . }}
+		{{ if and (ne $content_site .Site) (eq .Section "blog") }}
+			{{ $pages = where $content_site.RegularPages "Type" "==" .Section }}
+		{{ end }}
+	{{ end }}
+	{{ .Scratch.Set "paginator" (.Paginate $pages) }}
+	{{ partial "head.html" . }}
+{{ end }}
+
 {{ define "main" }}
 	<main id="main">
 		{{ $search_term := .Title | humanize }}
@@ -8,25 +20,12 @@
 		{{ end }}
 		<section class="standalone-element">{{ $content | safeHTML }}</section>
 
-		{{ if eq .Kind "section" }}
-			{{ $content_site := partial "func/get-content-site.html" . }}
-			{{ $pages := .Pages }}
-			{{ if ne $content_site .Site }}
-				{{ $pages = where $content_site.RegularPages "Type" "==" .Section }}
+		{{ $paginator := .Scratch.Get "paginator" }}
+		<nav class="entry-grid">
+			{{ range $paginator.Pages }}
+				{{ partial "grid-summary.html" . }}
 			{{ end }}
-			{{ $paginator := .Paginate $pages }}
-			<nav class="entry-grid">
-				{{ range $paginator.Pages }}
-					{{ partial "grid-summary.html" . }}
-				{{ end }}
-			</nav>
-		{{ else }}
-			<nav class="entry-grid">
-				{{ range .Paginator.Pages }}
-					{{ partial "grid-summary.html" . }}
-				{{ end }}
-			</nav>
-		{{ end }}
+		</nav>
 
 		{{ partial "pagination.html" . }}
 	</main>

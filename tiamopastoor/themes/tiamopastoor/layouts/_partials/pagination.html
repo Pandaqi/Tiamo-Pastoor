@@ -1,5 +1,7 @@
-{{ $has_prev := .Paginator.HasPrev }}
-{{ $has_next := .Paginator.HasNext }}
+{{ $paginator := .Scratch.Get "paginator" }}
+{{ if not $paginator }}{{ $paginator = .Paginator }}{{ end }}
+{{ $has_prev := $paginator.HasPrev }}
+{{ $has_next := $paginator.HasNext }}
 {{ $something_to_show := or $has_prev $has_next }}
 
 {{ if $something_to_show }}
@@ -7,19 +9,19 @@
 	<h3>{{ i18n "pagination.title" }}</h3>
 	<ul class="no-bullets flex-list flex-nowrap flex-center flex-inline">
 		{{ if $has_prev }}
-			<li><a class="striped-link" href="{{ .Paginator.First.URL }}"><span>{{ i18n "pagination.first" }}</span></a></li>
-			<li><a class="striped-link" href="{{ .Paginator.Prev.URL }}"><span>{{ i18n "pagination.previous" }}</span></a></li>
+			<li><a class="striped-link" href="{{ $paginator.First.URL }}"><span>{{ i18n "pagination.first" }}</span></a></li>
+			<li><a class="striped-link" href="{{ $paginator.Prev.URL }}"><span>{{ i18n "pagination.previous" }}</span></a></li>
 		{{ else }}
 			<li><span>{{ i18n "pagination.noPrevious" }}</span></li>
 		{{ end }}
 
 		<li>
-			<span>{{ .Paginator.PageNumber }}</span>&nbsp;<span>{{ i18n "pagination.of" }}</span>&nbsp;<span>{{ .Paginator.TotalPages }}</span>
+			<span>{{ $paginator.PageNumber }}</span>&nbsp;<span>{{ i18n "pagination.of" }}</span>&nbsp;<span>{{ $paginator.TotalPages }}</span>
 		</li>
 		
 		{{ if $has_next }}
-			<li><a class="striped-link" href="{{ .Paginator.Next.URL }}"><span>{{ i18n "pagination.next" }}</span></a></li>
-			<li><a class="striped-link" href="{{ .Paginator.Last.URL }}"><span>{{ i18n "pagination.last" }}</span></a></li>
+			<li><a class="striped-link" href="{{ $paginator.Next.URL }}"><span>{{ i18n "pagination.next" }}</span></a></li>
+			<li><a class="striped-link" href="{{ $paginator.Last.URL }}"><span>{{ i18n "pagination.last" }}</span></a></li>
 		{{ else }}
 			<li><span>{{ i18n "pagination.noNext" }}</span></li>
 		{{ end }}

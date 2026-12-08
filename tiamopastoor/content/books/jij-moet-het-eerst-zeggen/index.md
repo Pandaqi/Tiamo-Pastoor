@@ -1,5 +1,6 @@
 ---
-title: Jij moet het eerst zeggen
+title: You Have to Say It First
+textLanguage: en
 author: tiamopastoor
 date: 2023-03-06T19:46:42+00:00
 dateReleased: 2023-06-06
@@ -10,7 +11,7 @@ phase: "finished" # preparation, first draft, revisions, finished
 
 booktype: "fiction"
 series: "standalone"
-age: "young adult" 
+age: "young adult"
 genre: "novel"
 diary: "/blog/diaries/dagboek-jij-moet-het-eerst-zeggen"
 tags: ["mystery", "technology", "death", "friendship", "love", "forgiveness", "true story"]
@@ -23,47 +24,47 @@ price:
     value: 11.99
 
 links:
-  - key: Ebook + Originele Bestanden (The Wayward Melody)
+  - key: Ebook + Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/jij-moet-het-eerst-zeggen/
-  - key: Overzichtspagina van uitgeverij (alles)
+  - key: Publisher overview page (everything)
     value: https://books2read.com/u/4AAaEe
-  - key: Amazon; Kindle
+  - key: Amazon Kindle
     value: https://www.amazon.nl/dp/B0C75PX2HM/
   - key: Bol.com
     value: https://www.bol.com/nl/nl/p/jij-moet-het-eerst-zeggen/9300000151985814/
 
 logline: |
-  Een jongen en een meisje---vreemdelingen---ontmoeten elkaar na school. Een half uur later zijn ze samen weggelopen. Slechts één van hen komt drie dagen later thuis.
+  A boy and a girl, strangers, meet after school. Half an hour later they have run away together. Only one of them comes home three days later.
 
 blurb: |
-  Een jongen en een meisje---vreemdelingen---komen elkaar tegen. Een half uur later zijn ze samen weggelopen. Weg van huis, weg van hun leven. Drie dagen later komt maar één van hen thuis.
-  
-  Een **jongerenroman** over dood, spijt, twijfel, en vooral de grote vraag: _wat gebeurde er in die drie dagen dat James en Ginty samen wegliepen?_ 
-  
-  Gebaseerd op een waargebeurd verhaal uit mijn eigen leven. Het plotse overlijden van mijn broer liet in het echt net zoveel vraagtekens achter als het begin van dit boek.
+  A boy and a girl, strangers, run into each other. Half an hour later they have run away together. Away from home, away from their lives. Three days later, only one of them comes home.
+
+  A **young adult novel** about death, regret, doubt, and above all the big question: _what happened during those three days when James and Ginty ran away together?_
+
+  Based on a true story from my own life. The sudden death of my brother left just as many questions in real life as the opening of this book.
 
 ---
 
 
-### Waargebeurd?
+### Based on a true story?
 
-Natuurlijk is dit verhaal niet 100% waargebeurd. Grotendeels niet, zelfs. Maar het is gebaseerd op wat ik meemaakte toen mijn broer plots overleed.
+Of course this story is not 100% true. Most of it is not, actually. But it is based on what I went through when my brother died suddenly.
 
-Hij ging een tochtje fietsen, zoals zo vaak. Een uur later stond de politie aan de deur om te vertellen dat hij er niet meer was. Waaraan stierf hij? Wat was het laatste dat hij meemaakte? Waarom fietste hij een andere route dan normaal? Kunnen we zijn mobiel kraken en daarop antwoorden vinden?
+He went for a bike ride, like he often did. An hour later the police were at the door to tell us he was gone. What did he die from? What was the last thing he experienced? Why did he take a different route than usual? Could we unlock his phone and find answers there?
 
-Dit boek vertelt dat verhaal zo goed als ik kan. Met extra personages en spannende verhaallijnen om de titel kracht bij te zetten: "Jij moet het eerst zeggen"
+This book tells that story as well as I can. With extra characters and tense storylines to give the title more weight: "You Have to Say It First"
 
-### Nog meer bijzonderheden?
+### Anything else special?
 
-Ik schreef dit verhaal eerst als _musical_. Ik ben een veel betere muzikant dan schrijver. Maar ja, musicals zijn al helemáál niet te verkopen! Hoe krijg je dat op de planken? Hoe verdien je er geld aan? Hoe neem je de muziek professioneel op? Meer vragen dan antwoorden. Dus schreef ik het om tot boek.
+I first wrote this story as a _musical_. I am a much better musician than writer. But musicals are even harder to sell! How do you get one on stage? How do you make money from it? How do you record the music professionally? More questions than answers. So I rewrote it as a book.
 
-Elk hoofdstuk begint met een plaatje. Waarom dat is ... zal je snel merken wanneer je leest.
+Every chapter starts with an image. Why that is ... you will find out soon enough when you read.
 
-En ten derde is dit boek uitgegeven bij een nieuwe uitgever. Dus mocht er iets mis gaan in de levering, of iets anders aan de hand zijn, laat het weten!
+And third, this book was published by a new publisher. So if something goes wrong with delivery, or anything else is wrong, please let me know!
 
-Voor meer informatie, lees het (gedetailleerde) [dagboek over het hele schrijfproces][1]
+For more information, read the (detailed) [diary about the whole writing process][1]
 
-Ik heb ook een leuk artikel over [hoe ik de voorkant van het boek ontwierp][2].
+I also wrote a fun article about [how I designed the cover of the book][2].
 
  [1]: /blog/diaries/dagboek-jij-moet-het-eerst-zeggen/
  [2]: /blog/2023/2023-06-13-over-de-voorkant-van-jmhez/

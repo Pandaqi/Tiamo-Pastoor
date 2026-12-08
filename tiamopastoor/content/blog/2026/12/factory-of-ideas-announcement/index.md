@@ -6,7 +6,7 @@ language: en
 categories: ["Updates"]
 ---
 
-I just released a new platform called [Factory of Ideas](https://factoryofideas.com)! 
+I just released a new platform called [Factory of Ideas](https://ideas.tiamopastoor.com)! 
 
 No, this is _not_ some new project. I'm fully committed to the online store and educational games. 
 

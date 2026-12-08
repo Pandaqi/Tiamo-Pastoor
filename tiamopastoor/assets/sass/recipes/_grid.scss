@@ -41,6 +41,11 @@
 	}
 }
 
+.entry-grid-item {
+	content-visibility: auto;
+	contain-intrinsic-size: auto 30em;
+}
+
 .entry-grid-item, .minimal-grid-item {
 	transition: transform $duration-base;
 	position: relative;

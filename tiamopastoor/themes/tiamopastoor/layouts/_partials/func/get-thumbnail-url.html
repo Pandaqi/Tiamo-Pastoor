@@ -10,9 +10,10 @@
   {{- if or (hasPrefix $src "http") (hasPrefix $src "/") -}}
     {{- $url = $src -}}
   {{- else -}}
-    {{- $candidate := printf "content%s%s" .RelPermalink $src -}}
+    {{- $base := partial "func/get-resource-base.html" . -}}
+    {{- $candidate := printf "content%s%s" $base $src -}}
     {{- if fileExists $candidate -}}
-      {{- $url = printf "%s%s" .RelPermalink $src -}}
+      {{- $url = printf "%s%s" $base $src -}}
     {{- else if fileExists (printf "static%s" $src) -}}
       {{- $url = printf "/%s" $src -}}
     {{- end -}}

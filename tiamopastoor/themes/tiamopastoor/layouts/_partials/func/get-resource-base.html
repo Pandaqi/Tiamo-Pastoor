@@ -1,0 +1,8 @@
+{{- $base := .RelPermalink -}}
+{{- $default_lang := (index site.Sites 0).Language.Lang -}}
+{{- range .AllTranslations -}}
+  {{- if eq .Language.Lang $default_lang -}}
+    {{- $base = .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- return $base -}}

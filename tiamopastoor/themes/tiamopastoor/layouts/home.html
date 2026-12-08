@@ -44,7 +44,7 @@
 
 		<a class="header-link mt-20" href="{{ "/books/" | relLangURL }}"><h2 class="standalone-element">{{ i18n "home.latestBooks" }}</h2></a>
 		<nav class="entry-grid">	
-			{{ $pages := (where $content_site.RegularPages "Type" "==" "books") | first ($layout.homeLatestBooks | default 4) }}
+			{{ $pages := (where site.RegularPages "Type" "==" "books") | first ($layout.homeLatestBooks | default 4) }}
 			{{ range $pages }}
 				{{ partial "grid-summary.html" . }}
 			{{ end }}

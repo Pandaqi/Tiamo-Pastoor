@@ -3,7 +3,7 @@
 {{- $content_site := partial "func/get-content-site.html" . -}}
 {{- $language_switch := partial "func/language-switch.html" . -}}
 {{- $latest_book := "" -}}
-{{- with where $content_site.RegularPages "Type" "==" "books" -}}
+{{- with where site.RegularPages "Type" "==" "books" -}}
 	{{- $latest_book = index . 0 -}}
 {{- end -}}
 {{- $latest_article := "" -}}

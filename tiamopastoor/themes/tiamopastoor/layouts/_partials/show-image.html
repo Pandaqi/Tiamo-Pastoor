@@ -9,7 +9,8 @@
 	{{- if $no_extension -}}{{- $src = printf "%s.webp" $src -}}{{- end -}}
 	{{- $abs_url := $src -}}
 	{{- $abs_url_checkable := printf "static%s" $abs_url -}}
-	{{- $rel_url := printf "%s%s" .context.Page.RelPermalink $src -}}
+	{{- $page_base := partial "func/get-resource-base.html" .context.Page -}}
+	{{- $rel_url := printf "%s%s" $page_base $src -}}
 	{{- $rel_url_checkable := printf "content%s" $rel_url -}}
 	{{- $final_url := $rel_url -}}
 	{{- $checkable_url := $rel_url_checkable -}}

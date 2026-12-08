@@ -1,5 +1,5 @@
 ---
-title: De Kat van Sinterklaas
+title: The Cat of Sinterklaas
 author: tiamopastoor
 date: 2018-10-04T13:14:11+00:00
 dateReleased: 2018-10-14
@@ -15,13 +15,14 @@ genre: "picture book"
 diary: ""
 tags: ["illustration", "stylized", "colorful", "journey", "interactive", "choose your own adventure"]
 language: nl
+textLanguage: en
 pages: 50
 price:
   - key: paperback
     value: 20.56
 
 links:
-  - key: The Wayward Melody (ebook + originele bestanden)
+  - key: The Wayward Melody (ebook + original files)
     value: https://thewaywardmelody.com/sneakpeeks/books/de-kat-van-sinterklaas/
   - key: Brave New Books
     value: https://www.bravenewbooks.nl/books/144364
@@ -29,25 +30,25 @@ links:
     value: https://www.bol.com/nl/nl/p/de-kat-van-sinterklaas/9200000100616996/
 
 logline: |
-  Een keuzeverhaal over een kat die door Europa reist en haar vader probeert terug te vinden. Mijn allereerste prentenboek!
+  A choose-your-own-adventure story about a cat who travels through Europe trying to find her father. My very first picture book!
 
 blurb: |
-  Sisi leeft vreedzaam in het bos, samen met haar vader, maar op een donkere nacht gebeurt het ondenkbare: rare geluiden vullen het bos en plotsklaps wordt haar vader weggetrokken! 
+  Sisi lives peacefully in the forest with her father, but on a dark night the unthinkable happens. Strange sounds fill the forest and suddenly her father is pulled away!
   
-  Volg haar reis door heel Europa, op zoek naar haar vader. Wat is er met hem gebeurd? Hoe komt Sisi weer bij hem? En wat heeft Sinterklaas hiermee te maken?
+  Follow her journey through all of Europe, searching for her father. What happened to him? How will Sisi get back to him? And what does Sinterklaas have to do with any of this?
   
-  Een geïllustreerd, rijmend keuzeverhaal leesbaar voor ieder kind met een basiskennis Nederlands.
+  An illustrated, rhyming choose-your-own-adventure story that any child with a basic knowledge of Dutch can read.
 ---
 
-### Waarom dit boek?
+### Why this book?
 
-Ik heb dit boek oorspronkelijk getekend voor mijn zusje, voor de surprises tijdens Sinterklaas. Ik gebruik die traditie eigenlijk elk jaar om mezelf uit te dagen met een bijzonder, persoonlijk project voor degene wiens lootje ik heb getrokken.
+I originally drew this book for my little sister, for the surprises during Sinterklaas. I use that tradition almost every year to challenge myself with a special, personal project for the person whose name I drew.
 
-Dit boek werd dermate goed dat iedereen mij aanspoorde om het uit te brengen. Zo werd het mijn eerste prentenboek én mijn eerste boek uitgegeven in eigen beheer.
+This book turned out so well that everyone urged me to publish it. That is how it became my first picture book and my first book published independently.
 
-### Voorbeeldprenten 
+### Sample illustrations
 
-Hieronder laat ik vier willekeurig gekozen pagina's zien uit het boek. (Online laat hij namelijk alleen de eerste pagina's zien in het inkijkexemplaar, maar die bevatten vooral uitleg over hoe het keuzeverhaal werkt. Dus dat helpt niemand echt.)
+Below I show four randomly chosen pages from the book. The online preview only shows the first pages, but those mostly explain how the choose-your-own-adventure story works. That does not really help anyone.
 
 {{% image-gallery %}}
 ![](kat-van-sint-1.webp) 
@@ -56,17 +57,17 @@ Hieronder laat ik vier willekeurig gekozen pagina's zien uit het boek. (Online l
 ![](kat-van-sint-4.webp)
 {{% /image-gallery %}}
 
-### Veelgestelde vragen 
+### Frequently asked questions
 
-**Wat is een _keuzeverhaal_?** Dat betekent dat de lezer aan het eind van elk hoofdstuk zelf mag kiezen hoe het verhaal verder gaat. (Als je optie A kiest, lees je verder vanaf een andere pagina dan als je optie B kiest.) Op die manier is het boek meerdere keren te lezen.
+**What is a _choose-your-own-adventure story_?** That means the reader can choose at the end of every chapter how the story continues. If you choose option A, you continue from a different page than if you choose option B. That way the book can be read several times.
 
-**Hoe heb je het zelf uitgegeven?** De "zelf-uitgever" die ik gebruik is Brave New Books. Mijn uitgave bij hen was een experiment, en ik moet zeggen dat er zeker voordelen zitten aan zelf uitgeven, maar ook vele nadelen. Mijn complete artikel hierover is hier te lezen: [Brave New Books](/blog/2018/2018-10-14-brave-new-books/)
+**How did you publish it yourself?** The self-publisher I used is Brave New Books. My release with them was an experiment, and I have to say there are certainly advantages to self-publishing, but also many disadvantages. You can read my complete article about it here: [Brave New Books](/blog/2018/2018-10-14-brave-new-books/)
 
-**Is de (druk)kwaliteit wel goed?** Daarover maakte ik me inderdaad zorgen, maar nadat ik een proefdruk heb besteld en bestudeerd ben ik wel tevreden. De kleuren zien er mooi uit, alles zit goed op zijn plek, het boek voelt goed en professioneel. (Hieronder staan enkele snelle foto's van mijn proefexemplaar in het wild :p)
+**Is the print quality good?** I was worried about that, but after ordering and studying a proof copy I am satisfied. The colors look beautiful, everything is in the right place, and the book feels good and professional. Below are a few quick photos of my proof copy in the wild :p
 
-De enige opmerking die ik heb is dat soms ietwat onnauwkeurig afgesneden wordt. Waarschijnlijk is dat voor lezers niet te merken, maar ik weet bijvoorbeeld bij sommige plaatjes dat ze eigenlijk iets meer ruimte aan de zijkant over hebben die nu ineens is weggesneden. 
+My only comment is that the trimming is sometimes a little imprecise. Readers probably will not notice, but I know that some illustrations actually had a little more space at the sides that has now been cut away.
 
-Ik heb alles dubbel gecheckt, maar aan mijn aangeleverde manuscript ligt het niet. Dus ik heb het opgelost door zelf extra zorgvuldig zijn met plaatsing van belangrijke tekst en dergelijke.
+I checked everything twice, and the manuscript I supplied is not the cause. So I solved it by being extra careful with the placement of important text and similar elements.
 
 {{% image-gallery %}}
 ![](kat-van-sint-copy-1.webp) 

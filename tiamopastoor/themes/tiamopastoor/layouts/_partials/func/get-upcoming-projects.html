@@ -1,5 +1,4 @@
-{{ $content_site := partial "func/get-content-site.html" . }}
-{{ $all_projects := sort (where $content_site.RegularPages "Type" "==" "books") ".Params.dateReleased" "asc" }}
+{{ $all_projects := sort (where site.RegularPages "Type" "==" "books") ".Params.dateReleased" "asc" }}
 {{ $books := slice }}
 {{ $now := now.Unix }}
 

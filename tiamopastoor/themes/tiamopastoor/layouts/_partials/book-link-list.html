@@ -4,7 +4,7 @@
 {{ $val := $original_value }}
 {{ $is_list := reflect.IsSlice $val }}
 {{ if not $is_list }}
-    <a class="inline-link" href="{{ $val }}">Read the diary here!</a>
+    <a class="inline-link" href="{{ $val }}">{{ i18n "book.readDiary" }}</a>
 {{ else }}
     <ul>
     {{ range $k, $v := $val }}

@@ -1,5 +1,7 @@
 {{- $language := partial "func/get-text-language.html" . -}}
 {{- $base := site.Home.Permalink -}}
+{{- $page_url := .Permalink -}}
+{{- with .Scratch.Get "paginator" }}{{ $page_url = .URL | absURL }}{{ end -}}
 {{- $image := "" -}}
 {{- if or .Params.thumb (and .IsPage (in (slice "blog" "books") .Type)) -}}
   {{- $image = partial "func/get-thumbnail-url.html" . -}}
@@ -79,7 +81,7 @@
     "@context" "https://schema.org"
     "@type" "CollectionPage"
     "name" .Title
-    "url" .Permalink
+    "url" $page_url
     "description" (partial "func/get-description.html" .)
     "inLanguage" $language
   -}}
@@ -96,7 +98,7 @@
       {{- $position = add $position 1 -}}
     {{- end -}}
   {{- end -}}
-  {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" $page_url) -}}
   {{- $breadcrumbs := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
   <script type="application/ld+json">{{ $breadcrumbs | jsonify | safeJS }}</script>
 {{- end -}}

@@ -47,7 +47,7 @@
 			</nav>
 		</aside>
 		<aside>
-			{{ $all_books := (where $content_site.RegularPages "Type" "eq" "books") }}
+			{{ $all_books := (where site.RegularPages "Type" "eq" "books") }}
 			<h3>{{ i18n "footer.latestBooks" }}</h3>
 			<nav>
 				<ul class="no-bullets flex-list">

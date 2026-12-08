@@ -1,5 +1,6 @@
 ---
-title: Ronde Ogre
+title: Round Ogre
+textLanguage: en
 author: tiamopastoor
 date: 2021-04-02T14:32:15+00:00
 dateReleased: ""
@@ -12,75 +13,74 @@ booktype: "fiction"
 series: "Vierkante Ogre"
 age: "kids"
 genre: "picture book"
-diary: "/blog/diaries/puzzeldagboek-ronde-ogre/"
 tags: ["interactive", "puzzle", "brainteaser", "journey", "health", "escape", "game", "friendship"]
 language: "nl"
 pages: 100
-price: 
+price:
   - key: paperback
     value: 19.95
 
 links: ""
 
 logline: |
-  Dit boek is nog in ontwikkeling. Het is een (soort van) vervolg op Vierkante Ogre. Het bijbehorende (computer)spel is al wel beschikbaar!
+  This book is still in development. It is a (sort of) sequel to Square Ogre. The accompanying (computer) game is already available!
 
 blurb: |
-  Als Ronde Ogre hoort dat Vierkante Ogre zomaar is vertrokken---zonder haar nog wel!---gaat ze meteen achter hem aan. Maar omdat ze beter kan zien, en hulp krijgt van haar lieve huisdier _mol_, is ze veel sneller en neemt een andere route.
+  When Round Ogre hears that Square Ogre has left without her, she immediately goes after him. But because she can see better, and gets help from her sweet pet _mole_, she is much faster and takes a different route.
 
-  Ze ontmoet rare wezens en leert nieuwe puzzelregels. Maar ze werkt zó hard, en rent zó snel, dat ze haarzelf uitput en op de meest onhandige momenten ... in slaap valt.
+  She meets strange creatures and learns new puzzle rules. But she works so hard, and runs so fast, that she exhausts herself and falls asleep at the most inconvenient moments ...
 
-  Kan jij haar helpen om heelhuids de uitgang te bereiken?
+  Can you help her reach the exit safe and sound?
 
 ---
 
-### Wat is een interactief prentenboek?
+### What is an interactive picture book?
 
-Als je Vierkante Ogre hebt gelezen, wat dus sterk aan te raden is, weet je al wat dit betekent: het boek bevat **puzzels**!
+If you have read Square Ogre, which I strongly recommend, you already know what this means: the book contains **puzzles**!
 
-De puzzels zijn in de kern hetzelfde als in het origineel: je hebt een aantal beurten om Ronde Ogre naar de uitgang te verplaatsen, en elke beurt mag je naar boven/onder/rechts/links verplaatsen.
+At their core, the puzzles are the same as in the original. You have a number of turns to move Round Ogre to the exit, and each turn you may move up, down, right or left.
 
-Maar ... Ronde Ogre heeft al een perfect zicht. Ze wil altijd bewegen, altijd sneller zijn, altijd actief zijn! Dus als zij beweegt _schiet ze door totdat ze ergens tegenaan botst_. En als ze te veel vakjes heeft bewogen ... is ze moe en valt ze in slaap.
+But ... Round Ogre already has perfect vision. She always wants to move, always be faster, always be active! So when she moves _she keeps sliding until she hits something_. And if she has moved too many squares ... she is tired and falls asleep.
 
-Een hele nieuwe uitdaging in **90 puzzels** (boek).
+A whole new challenge in **90 puzzles** (book).
 
-@TODO: Plaatjes van de puzzels hier.
+@TODO: Pictures of the puzzles here.
 
-### Bijlages
+### Attachments
 
-Wil je de bijlages los hebben? Om bijvoorbeeld te printen, zodat je niet in het boek hoeft te knippen? Bezoek dan deze link: @TODO
+Do you want the attachments separately? For example to print them, so you do not have to cut up the book? Visit this link: @TODO
 
-### Ronde Ogre: het computerspel
+### Round Ogre: the computer game
 
-Wil je nóg meer puzzels? Of juist een voorproefje? Probeer dan het bijbehorende **computerspel**: [Round Ogre](https://pandaqi.com/round-ogre)
+Do you want even more puzzles? Or just a preview? Try the accompanying **computer game**: [Round Ogre](https://pandaqi.com/round-ogre)
 
-Deze heeft maar liefst **1000 puzzels** verspreid over **50 werelden**! 
+It has no fewer than **1000 puzzles** spread across **50 worlds**!
 
-(Alle puzzels voor het prentenboek zijn speciaal daarvoor gemaakt en komen _niet_ voor in dit spelletje. Daarnaast heeft dit spelletje natuurlijk niet het verhaal en de prenten, en is het in het Engels.)
+(All the puzzles for the picture book were made especially for it and do _not_ appear in this game. The game also does not have the story or the pictures, and it is in English.)
 
-### Wat is er anders?
+### What is different?
 
-Dit boek speelt zich af in dezelfde wereld als Vierkante Ogre, maar is prima op zichzelf te lezen.
+This book takes place in the same world as Square Ogre, but it can be read perfectly well on its own.
 
-Natuurlijk is de hoofdpersoon, het thema, de prenten, en het hele verhaal _anders_ dan Vierkante Ogre. Het is allemaal opnieuw getekend en geschreven!
+Of course the main character, the theme, the pictures, and the whole story are _different_ from Square Ogre. It was all drawn and written from scratch!
 
-Maar ook de puzzels zijn anders. Hoewel de basis precies hetzelfde is, is alles daaromheen veranderd. Ronde Ogre heeft andere regels, systemen, speciale vakjes, met als gevolg hele andere puzzels.
+But the puzzles are different too. Although the basis is exactly the same, everything around it has changed. Round Ogre has different rules, systems, special squares, and as a result entirely different puzzles.
 
-Ook heb ik natuurlijk veel geleerd van Vierkante Ogre. Ik denk dat Ronde Ogre nóg beter is in het uitleggen van nieuwe regels. Het weet met minder vakjes juist betere puzzels weet te maken. Het maakt beter gebruik van het feit dat dit een _fysiek prentenboek_ is. Daardoor is het ook ietsje _makkelijker_ dan Vierkante Ogre.
+I also learned a lot from Square Ogre, of course. I think Round Ogre is even better at explaining new rules. It manages to make better puzzles with fewer squares. It makes better use of the fact that this is a _physical picture book_. That also makes it a little _easier_ than Square Ogre.
 
 {{% example %}}
-Om een idee te geven. De "moeilijkere puzzels" uit Vierkante Ogre zijn 4&#215;4 vakjes groot en hebben vaak 10-15 zetten. In Ronde Ogre zitten alleen 3&#215;3 puzzels en is het zéér zeldzaam dat er 10+ zetten nodig zijn. En toch blijft het altijd uitdagend 🙂
+To give an idea. The "harder puzzles" in Square Ogre are 4&#215;4 squares and often have 10 to 15 moves. Round Ogre only has 3&#215;3 puzzles, and it is very rare that 10 or more moves are needed. And yet it always stays challenging 🙂
 {{% /example %}}
 
 {{% remark %}}
-Als je wilt weten _welke wijsheden_ ik precies heb opgedaan, en wat ik heb verbeterd, raad ik aan om mijn _devlogs_ te lezen! Zie de sectie hieronder.
+If you want to know exactly _which lessons_ I learned, and what I improved, I recommend reading my _devlogs_! See the section below.
 {{% /remark %}}
 
-### Hoe heb je dit gemaakt?
+### How did you make this?
 
-Een groot deel van het werk is gedaan _tegelijkertijd_ met de ontwikkeling van Vierkante Ogre. Ik stel dus voor dat je eerst de _devlogs_ of _ontwikkelingsdagboeken_ leest voor dat project.
+A large part of the work was done _at the same time_ as the development of Square Ogre. So I suggest you first read the _devlogs_ or _development diaries_ for that project.
 
-Desondanks is dit een opzichzelfstaand project, met allemaal unieke uitdagingen en toevoegingen, dus ik heb nog een extra devlog geschreven:
+Nevertheless, this is a standalone project, with all sorts of unique challenges and additions, so I wrote an extra devlog:
 
-* **[Visueel dagboek] Ronde Ogre: @TODO** over het script ( = het verhaal) en de plaatjes van dit boek. Deze volgen grotendeels de stijl vastgelegd in Vierkante Ogre, maar ik vond enkele grote aanpassingen wel opz'n plaats.
-* [[Puzzeldagboek] Ronde Ogre](/blog/diaries/puzzeldagboek-ronde-ogre/) over het ontwikkelen van de puzzelregels en het maken van de uiteindelijke puzzels. (Wederom ligt de focus op het computerspelletje, want die helpt daarbij.)
+* **[Visual diary] Round Ogre: @TODO** about the script (the story) and the pictures of this book. These largely follow the style established in Square Ogre, but I thought a few big changes were in order.
+* **[Puzzle diary] Round Ogre** about developing the puzzle rules and making the final puzzles. (Again, the focus is on the computer game, because that helped with the process.)

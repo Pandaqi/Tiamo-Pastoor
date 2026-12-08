@@ -1,5 +1,6 @@
 ---
 title: The Saga of Life
+textLanguage: en
 author: tiamopastoor
 date: 2022-07-23
 dateReleased: 2022-11-01
@@ -14,7 +15,7 @@ series: "The Saga of Life"
 age: ["kids", "young adult", "adult"]
 genre: "fantasy"
 diary: 
-  - key: Cycle 0; project beginnings (Dutch)
+  - key: Cycle 0, project beginnings (Dutch)
     value: /blog/diaries/the-saga-of-life/diary-cycle-0/
   - key: Cycle 1 (Dutch)
     value: /blog/diaries/the-saga-of-life/diary-cycle-1/
@@ -22,8 +23,6 @@ diary:
     value: /blog/diaries/the-saga-of-life/diary-cycle-2/
   - key: Cycle 3 (English from now on)
     value: /blog/diaries/the-saga-of-life/diary-cycle-3/
-  - key: Cycle 4
-    value: /blog/diaries/the-saga-of-life/diary-cycle-4/
 
 tags: ["short story", "anthology", "education", "science", "history", "folklore", "ongoing", "digital"]
 language: ["nl", "en"]

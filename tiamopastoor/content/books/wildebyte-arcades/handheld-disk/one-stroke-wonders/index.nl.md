@@ -1,0 +1,35 @@
+---
+title: "Wonderen in één streek"
+author: tiamopastoor
+date: 2026-09-12
+dateReleased: 2027-03-12
+thumb: "wildebyte_one_stroke_wonders"
+
+progress: 10
+phase: "revisions" # preparation, first draft, revisions, finished
+
+booktype: "fiction"
+series: "Wildebyte Arcades"
+age: ["kids", "young adult"] 
+genre: "science-fiction"
+tags: ["game", "computer", "coding", "fantastical", "mystery", "technology", "adventure"]
+language: en
+textLanguage: nl
+pages: 200
+price:
+  - key: ebook
+    value: 3.99
+  - key: paperback
+    value: 11.99
+
+links: ""
+
+logline: |
+  Wildebyte komt Guns Drawn binnen en wordt meteen gearresteerd. Terwijl ze tegen de strenge Potloodpolitie vechten, ontdekken ze een magische manier om alle regels te omzeilen. Ze misbruiken die om eruit te komen. Maar alle moderatie uit een spel verwijderen zet de deur wagenwijd open voor nog ergere wezens.
+
+blurb: |
+  Wildebyte heeft nauwelijks een voet in _Guns Drawn_ gezet of ze worden gearresteerd. Een zeer strenge politie noemt honderden wetten die ze hebben overtreden en veroordeelt hen ter dood.
+  
+  Terwijl ze vechten om op tijd te ontsnappen, ontdekken ze een verborgen waarheid over het spel. Ze misbruiken die om de leiders omver te werpen, tot ze beseffen dat het verwijderen van alle moderatie en vangrails een nog ergere groep wezens heeft binnengelaten.
+
+---

@@ -65,6 +65,14 @@ All my **websites** were massively improved.
 * Even better, I was able to cleanly split all the parts of the Pandaqi website (Tutorials, Blog, etc) into their own self-contained modules. This means updating one doesn't require updating all. This means building is much faster and they all have nice subdomains now! (Example: You can visit tutorials through `tutorials.pandaqi.com`.)
 * Having learned some tricks from AI, I applied similar improvements to other websites, often by myself. It feels stupid to say this, but I never realized how stupid some of my earlier approaches to things were. I _don't_ have to buy a new domain name for each project. I _don't_ need to do X or Y, modern browsers support Z to make that much easier.
 
+This might sound like it was a breeze---just let AI loose on my website and go do something else---but it was most definitely _not_. I had to fight the AI to stop it from touching my work and doing things I didn't want. Even when I explicitly said "do not change the look or styles of the website" in five different ways, it would happily overhaul the look of the entire website (always making it MUCH worse, more boring "AI slop" layout). I would then have to throw away all those hours of AI work and try again, being even MORE explicit about all the things it was never ever allowed to touch. And hope and pray it listened this time.
+
+I can tell you I've rarely been this angry/frustrated before in certain moments :p I guess it's a good sign, because it shows that I care, and it shows that my content and design work is still leagues above what a random AI would generate today. But you can probably understand how baffling it is to see your work completely broken down and torn apart even though you explicitly told AI to merely "rename all files to the same convention, do not touch ANYTHING ELSE". 
+
+Fortunately, I keep very good backups/versioning for all my projects, and have done so for 10 years, so a "bad AI turn" can just be thrown away.
+
+AI agents (at the moment) are great at routine, mechanical, structural tasks. Renaming files. Checking for broken links on your website. Compressing all your images to be smaller, so the website loads faster. But anything beyond that is incredibly frustrating and I learned how to tell AI, in no uncertain terms, to NOT touch any of my work or try and be creative itself.
+
 ### Online Store
 
 The biggest change is my **webshop** at [The Wayward Melody](https://thewaywardmelody.com). My initial setup was terrible for marketing and "findability", because _I_ am terrible at marketing and forget about it entirely half the time. Its visual design used placeholders that I never got around to replacing, and more nagging issues like that. AI helped me restyle the design to my sketches and what I wanted it to be all along. 

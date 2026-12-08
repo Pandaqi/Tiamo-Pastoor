@@ -1,5 +1,5 @@
 ---
-title: "De laatste piet en diens veertig versintsels"
+title: "The Last Piet and His Forty Festive Verses"
 author: tiamopastoor
 date: 2024-09-30
 dateReleased: 2024-11-05
@@ -15,6 +15,7 @@ genre: "fantasy"
 diary: "/blog/diaries/de-laatste-piet-en-diens-veertig-versintsels/"
 tags: ["Sinterklaas", "Pieten", "fantasie", "korte-verhalen", "bundel", "feestdagen"]
 language: "nl"
+textLanguage: en
 pages: 350
 price: 
   - key: ebook
@@ -23,24 +24,24 @@ price:
     value: 16.99
 
 links:
-  - key: Ebook / Paperback (Bol.com; Nederlandse boekenwinkels)
+  - key: Ebook / Paperback (Bol.com, Dutch bookshops)
     value: https://www.bol.com/nl/nl/p/de-laatste-piet-en-diens-veertig-versintsels-ebook/9300000192237847/
-  - key: Ebook / PDF / Originele Bestanden (The Wayward Melody)
+  - key: Ebook / PDF / Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/de-laatste-piet-en-diens-veertig-versintsels/
   - key: Ebook / Paperback / Hardcover (Amazon)
     value: https://www.amazon.nl/dp/B0DJCJX5SH
-  - key: Ebook / Paperback (Andere boekwinkels)
+  - key: Ebook / Paperback (Other bookshops)
     value: https://books2read.com/u/3LB8Mw
 
-logline: Hoe kwam Sinterklaas op het idee om cadeaus te geven aan kinderen? En hoe is hij toch aan al die Pieten met bijzondere vaardigheden gekomen? _De Laatste Piet_ bundelt veertig korte Sinterklaasverhalen. Soms met een lach, soms met een traan, en vooral veel magie!
+logline: How did Sinterklaas get the idea to give presents to children? And how did he end up with all those Pieten with special skills? _The Last Piet_ collects forty short Sinterklaas stories. Sometimes with a laugh, sometimes with a tear, and above all with plenty of magic!
 
 blurb: |
-  Hoe kwam Sinterklaas op het idee om cadeaus te geven aan kinderen? Waarom zetten we onze schoentjes? Waarom gaat Sinterklaas terug naar Spanje met de stoomboot? Waarom mag Sinterklaas overal inbreken zonder dat hij in de gevangenis belandt? En hoe is hij toch aan al die Pieten met bijzondere vaardigheden gekomen?
+  How did Sinterklaas get the idea to give presents to children? Why do we put out our shoes? Why does Sinterklaas return to Spain on the steamboat? Why can Sinterklaas break into every house without ending up in prison? And how did he end up with all those Pieten with special skills?
 
-  _De Laatste Piet_ is een bundel van 40 korte Sinterklaasverhaaltjes. Het vertelt hoe alle onderdelen van het bekende feest werden uitgevonden. Soms met een lach, soms met een traan! Lees een willekeurig verhaaltje voor het slapengaan; of lees ze allemaal op volgorde en ontdek het hele leven van Nikolaas.
+  _The Last Piet_ is a collection of 40 short Sinterklaas stories. It tells how every part of the familiar celebration was invented. Sometimes with a laugh, sometimes with a tear! Read a random story before bed, or read them all in order and discover the whole life of Nikolaas.
 
 ---
 
 {{% update %}}
-Dit boek heeft twee jaar later een update gekregen met een nieuwe cover. Mijn perfectionistische ik was zeer ontevreden over de vorige voorkant. Aan de inhoud van het boek is weinig veranderd, behalve dat de letters iets groter zijn gemaakt en het boek derhalve langer is dan eerst.
+Two years later this book received an update with a new cover. My perfectionist self was very unhappy with the previous front cover. Little has changed in the content of the book, except that the letters are slightly larger and the book is therefore longer than before.
 {{% /update %}}

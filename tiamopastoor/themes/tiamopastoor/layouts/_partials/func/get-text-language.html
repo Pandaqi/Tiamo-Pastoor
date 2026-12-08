@@ -1,9 +1,13 @@
 {{ $language := .Site.Language.Lang | default "en" }}
-{{ with .Params.language }}
-  {{ if reflect.IsSlice . }}
-    {{ $language = index . 0 }}
-  {{ else }}
-    {{ $language = . }}
+{{ with .Params.textLanguage }}
+  {{ $language = . }}
+{{ else }}
+  {{ with .Params.language }}
+    {{ if reflect.IsSlice . }}
+      {{ $language = index . 0 }}
+    {{ else }}
+      {{ $language = . }}
+    {{ end }}
   {{ end }}
 {{ end }}
 {{ return $language }}

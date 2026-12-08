@@ -210,7 +210,7 @@ Ik heb die oude verhalen zo lang geleden geschreven, dat ik verder geen details 
 
 Dus ik kan alleen wat vertellen over hoe ik ze heb _geüpdatet_ en hoe ik de _nieuwe verhalen_ heb geschreven. 
 
-Als je écht een gedetailleerd dagboek wil van dit proces (en niet de hippe samenvatting): [[Dagboek] Levenssaga Cyclus 1](/blog/diaries/dagboek-levenssaga-cyclus-1/)
+Als je écht een gedetailleerd dagboek wil van dit proces (en niet de hippe samenvatting): [[Dagboek] Levenssaga Cyclus 1](/blog/diaries/the-saga-of-life/diary-cycle-1/)
 
 ### Eerste update 
 

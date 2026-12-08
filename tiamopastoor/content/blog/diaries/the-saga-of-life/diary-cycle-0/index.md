@@ -23,7 +23,7 @@ En ik kan iedereen aanraden om een harde woordenlimiet te zetten voor hun werk, 
 {{% update %}}
 Uiteindelijk is dit _niet_ de eerste cyclus geworden. In plaats daarvan heb ik veel nieuwe verhalen geschreven en een deel van deze "originele verhalen" naar een later moment verschoven. Daarom is dit "dagboek 0", want het legt uit over al het _voorwerk_ dat ging zitten in de levenssaga en de eerste cyclus. 
 
-Als je dus vooral wilt lezen over hoe de uiteindelijke eerste cyclus tot stand kwam, raad ik aan om het volgende dagboek te lezen: [Dagboek Cyclus 1 (Levenssaga)](/blog/diaries/dagboek-levenssaga-cyclus-1/)
+Als je dus vooral wilt lezen over hoe de uiteindelijke eerste cyclus tot stand kwam, raad ik aan om het volgende dagboek te lezen: [Dagboek Cyclus 1 (Levenssaga)](/blog/diaries/the-saga-of-life/diary-cycle-1/)
 {{% /update %}}
 
 ## 1. De Verbannen Familie 

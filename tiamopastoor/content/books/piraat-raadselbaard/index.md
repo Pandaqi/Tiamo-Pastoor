@@ -1,5 +1,6 @@
 ---
-title: Piraat Raadselbaard
+title: Pirate Riddlebeard
+textLanguage: en
 author: tiamopastoor
 date: 2022-08-10T10:39:00+00:00
 dateReleased: 2023-05-12
@@ -16,12 +17,12 @@ diary: "/blog/diaries/dagboek-piraat-raadselbaard/"
 tags: ["mystery", "treasure", "pirates", "sea", "islands", "battle", "magic", "curse", "interactive", "map"]
 language: "nl"
 pages: 250
-price: 
+price:
   - key: paperback
     value: 17.95
 
 links:
-  - key: Ebook + Originele Bestanden (The Wayward Melody)
+  - key: Ebook + Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/piraat-raadselbaard/
   - key: Bruna
     value: https://www.bruna.nl/boeken/piraat-raadselbaard-9789403674223
@@ -31,66 +32,66 @@ links:
     value: https://www.bol.com/nl/nl/p/piraat-raadselbaard/9300000147575684/
 
 logline: |
-  Een interactief kinderboek over piraten, avonturen, magie, en een strijd tussen goed en kwaad. Temata’s ouders komen thuis met hun schat. Eindelijk, nadat ze haar jaren alleen hebben gelaten. En dan ... blijkt de schat leeg.
+  An interactive children's book about pirates, adventures, magic, and a battle between good and evil. Temata's parents come home with their treasure. Finally, after leaving her alone for years. And then ... the treasure turns out to be empty.
 
 blurb: |
-  Temata's ouders komen thuis met hun schat. Eindelijk, nadat ze haar jaren alleen hebben gelaten. En dan ... blijkt de schat leeg.
+  Temata's parents come home with their treasure. Finally, after leaving her alone for years. And then ... the treasure turns out to be empty.
 
-  Een interactief kinderboek over piraten, avonturen, magie, en een strijd tussen goed en kwaad. Wie heeft haar schat verwisseld? En waarom lachen de andere piratenkoningen haar ouders uit?
-  
-  Ook krijg je tijdens het lezen hints naar locaties op een prachtige piratenkaart. Wie goed oplet, kan de mysteries misschien wel eerder oplossen dan Temata ...
+  An interactive children's book about pirates, adventures, magic, and a battle between good and evil. Who swapped her treasure? And why are the other pirate kings laughing at her parents?
+
+  While reading, you also get hints about locations on a beautiful pirate map. If you pay close attention, you might solve the mysteries before Temata does ...
 
 ---
 
-### Interactief? 
+### Interactive?
 
-Dit boek is een roman. Het vertelt een verhaal van begin tot eind, met unieke personages, spannende scènes, magie en mysteries.
+This book is a novel. It tells a story from beginning to end, with unique characters, exciting scenes, magic and mysteries.
 
-Maar daar _bovenop_ is het interactief. Aan het begin van het boek krijg je een grote kaart van de wereld, opgedeeld in gebieden. 
+But _on top of that_, it is interactive. At the start of the book you get a large map of the world, divided into areas.
 
-Gedurende het boek verschijnen hints die sommige gebieden laten afvallen. Sommige zijn makkelijk ("de schat ligt niet in een bosgebied"), andere zijn lastiger of moet je beter naar zoeken.
+Throughout the book, hints appear that rule out some areas. Some are easy ("the treasure is not in a forest area"), others are harder or require closer reading.
 
-Als je goed oplet en goed nadenkt, kan je dus zelf de plek van de schat vinden terwijl je leest, voordat de hoofdpersoon erachter komt!
-
-{{% remark %}}
-De voorkant van het boek is een voorproefje van hoe zo'n puzzel werkt!
-{{% /remark %}}
-
-### Wil je de kaarten los downloaden?
-
-Ze zijn [hier](https://drive.google.com/drive/folders/1Oj2Rf24PV0ZjEhm5d4SScvUt7JjUjKMA) gratis te vinden. Deze kaarten zijn volledig in _kleur_! In het boek zijn de kaarten in grijstinten (om de prijs laag te houden).
-
-### Over dit boek 
-
-Dit boek is ontstaan door een bundel _bordspellen_ die ik zelf ontwikkelde ([Pirate Drawingbeard](/blog/2022/2022-07-28-pirate-drawingbeard/)). In die spellen is een schat verstopt op één vakje van de kaart. Iedereen krijgt andere _hints_ over waar de schat wel of niet kan zijn. De persoon die als eerste de hints van de rest kan raden, weet als eerste precies waar de schat is en wint!
-
-Tijdens het maken dacht ik: zou het niet leuk zijn om dit element te verbinden aan een verhaal? Een avontuurlijk boek over piraten en schatzoeken waarbij je daadwerkelijk meespeelt en meedenkt? (Aan de hand van een kaart en hints.)
-
-Voor ik het wist had ik al de eerste paar hoofdstukken, de eerste hints, een deel van de kaart.
-
-Het feit dat elk hoofdstuk iets van een logische hint moest bevatten, hielp hierbij juist enorm. Het gaf richting en maakte het verhaal zelf _beter_. Je wilt constant blijven lezen, want om de paar pagina's gebeurt weer iets belangrijks!
-
-En zo ontstond dit bijzondere boek.
-
-**Wil je meer weten (met véél spoilers)?** Lees het uitgebreide [dagboek](/blog/diaries/dagboek-piraat-raadselbaard/) over het schrijfproces.
-
-**Wil je meer weten over het tekenen van de wereldkaart?** Lees mijn artikel die uitlegt [hoe ik de kaart ontwierp](/blog/2023/2023-05-15-piraat-raadselbaard-mijn-eerste-poging-tot-fantasy-kaarten/). Het was mijn eerste poging tot een wereldkaart bij een boek stoppen.
-
-**Onzeker of het iets is voor je kind?** De meeste winkels hebben de mogelijkheid om de eerste 10-20 pagina's te bekijken. Het verhaal is te lezen (en spelen) vanaf ongeveer acht jaar.
-
-### Muziek 
-
-Mijn hoofd bedenkt constant muziek, zeker als ik schrijf of creatief bezig ben. Dus ook Piraat Raadselbaard heeft een eigen _theme song_ en melodieën die horen bij belangrijke onderdelen (zoals een personage of een plek). 
-
-Ik zie niet helemaal hoe ik de muziek anders kan delen, dus ik heb het maar als conceptalbum op Spotify gezet: [Piraat Raadselbaard (op Spotify)](https://open.spotify.com/album/3gi7DfgDJXM1E2cqZu2aal)
+If you pay attention and think carefully, you can find the location of the treasure yourself while reading, before the main character does!
 
 {{% remark %}}
-Het staat ook op zo'n beetje alle andere muziekstreamingsdiensten. Zoek op "Piraat Raadselbaard: Soundtrack".
+The cover of the book is a preview of how such a puzzle works!
 {{% /remark %}}
 
-### In het wild 
+### Want to download the maps separately?
 
-Hieronder staan plaatjes van een fysiek exemplaar (mijn eigen proefdruk). De pagina's in het boek zijn compleet willekeurig uitgezocht. Als je de kaarten wilt zien, raad ik dus de link bovenaan de pagina aan waar je de kleurenexemplaren kan downloaden.
+They are available for free [here](https://drive.google.com/drive/folders/1Oj2Rf24PV0ZjEhm5d4SScvUt7JjUjKMA). These maps are fully in _color_! In the book the maps are in grayscale, to keep the price low.
+
+### About this book
+
+This book grew out of a bundle of _board games_ I developed myself ([Pirate Drawingbeard](/blog/2022/2022-07-28-pirate-drawingbeard/)). In those games, a treasure is hidden on one square of the map. Everyone gets different _hints_ about where the treasure can or cannot be. The person who can guess everyone else's hints first knows exactly where the treasure is and wins!
+
+While making them, I thought: would it not be fun to connect this element to a story? An adventurous book about pirates and treasure hunting where you actually play along and think along? (Using a map and hints.)
+
+Before I knew it, I had the first few chapters, the first hints, and part of the map.
+
+The fact that every chapter had to contain something of a logical hint helped enormously. It gave direction and made the story itself _better_. You want to keep reading, because something important happens every few pages!
+
+And that is how this unusual book came to be.
+
+**Want to know more (with plenty of spoilers)?** Read the detailed [diary](/blog/diaries/dagboek-piraat-raadselbaard/) about the writing process.
+
+**Want to know more about drawing the world map?** Read my article that explains [how I designed the map](/blog/2023/2023-05-15-piraat-raadselbaard-mijn-eerste-poging-tot-fantasy-kaarten/). It was my first attempt at putting a world map in a book.
+
+**Not sure whether it is something for your child?** Most shops let you look at the first 10 to 20 pages. The story can be read (and played) from around eight years old.
+
+### Music
+
+My head constantly invents music, especially when I am writing or being creative. So Pirate Riddlebeard also has its own _theme song_ and melodies for important parts, such as a character or a place.
+
+I could not quite see how else to share the music, so I put it on Spotify as a concept album: [Pirate Riddlebeard (on Spotify)](https://open.spotify.com/album/3gi7DfgDJXM1E2cqZu2aal)
+
+{{% remark %}}
+It is also on just about every other music streaming service. Search for "Pirate Riddlebeard: Soundtrack".
+{{% /remark %}}
+
+### In the wild
+
+Below are pictures of a physical copy (my own proof print). The pages in the book were chosen completely at random. If you want to see the maps, I recommend the link at the top of the page where you can download the color versions.
 
 {{% image-gallery %}}
 ![](piraat-raadselbaard-cover.webp)

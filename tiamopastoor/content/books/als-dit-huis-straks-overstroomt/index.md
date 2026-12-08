@@ -1,5 +1,5 @@
 ---
-title: Als dit huis straks overstroomt
+title: If This House Floods
 author: tiamopastoor
 date: 2022-07-14T14:02:31+00:00
 dateReleased: 2022-07-20
@@ -15,6 +15,7 @@ genre: "novel"
 diary: ""
 tags: ["high school", "climate change", "natural disaster", "politics", "activism", "character"]
 language: nl
+textLanguage: en
 pages: 300 # rounded to nearest fifty
 price:
   - key: ebook
@@ -23,7 +24,7 @@ price:
     value: 21.45
 
 links:
-  - key: The Wayward Melody (ebook + originele bestanden)
+  - key: The Wayward Melody (ebook + original files)
     value: https://thewaywardmelody.com/sneakpeeks/books/als-dit-huis-straks-overstroomt/
   - key: MijnBestseller (paperback)
     value: https://www.mijnbestseller.nl/books/302216
@@ -35,45 +36,45 @@ links:
     value: https://www.bol.com/nl/nl/p/als-dit-huis-straks-overstroomt/9300000116750259/
 
 logline: |
-  Een roman over een groep jongeren die vecht om aandacht voor klimaatverandering. Ze zijn bang dat de dijken rondom hun dorp elk moment kunnen breken, maar worden niet gehoord. Semi-geïllustreerd.
+  A novel about a group of young people fighting for attention for climate change. They fear the dikes around their village could break at any moment, but nobody listens. Semi-illustrated.
 
 blurb: |
-  Maria woont langs het water. Hevige stormen en hittegolven dreigen de dijken te laten breken ... maar niemand luistert. 
+  Maria lives by the water. Severe storms and heat waves threaten to break the dikes ... but nobody listens.
   
-  Hoewel ze vanwege haar angsten en verleden in de schaduw wil blijven, dwingt de aanstaande ramp haar om uit de schulp te kruipen en op radicale wijze aandacht te vragen. Kan ze haar dorp redden? En ten koste van wat?
+  Although her fears and her past make her want to stay in the shadows, the approaching disaster forces her to come out of her shell and demand attention in a radical way. Can she save her village? And at what cost?
 
-  Een **jongerenroman** over klimaatverandering, angst, dromen, vechten voor je toekomst ... en misschien wel je heden.
+  A **young adult novel** about climate change, fear, dreams, fighting for your future ... and perhaps for your present.
 ---
 
-### Waarom dit boek?
+### Why this book?
 
-Op de verkooppagina is een inkijkexemplaar beschikbaar met de eerste paar hoofdstukken.
+The sales page has a preview with the first few chapters.
 
-Ik begon dit boek uit frustratie over klimaatverandering en het feit dat vrijwel niemand er iets om lijkt te geven, maar wij---jongeren---er wel mooi mee zullen zitten. Als we het al overleven.
+I started this book out of frustration about climate change and the fact that almost nobody seems to care, while we, young people, will have to deal with it. If we survive it at all.
 
-Ik schreef het af vanwege de vele grappen, emotionele verhaallijnen en spannende situaties die ik kon vinden met dit grote gevaar altijd op de achtergrond. (En omdat het op het moment van schrijven inderdaad veertig graden is in Nederland en veel meer dan mijn vingers langzaam bewegen over een toetsenbord zit er dan niet in.)
+I finished it because of the many jokes, emotional storylines, and exciting situations I could find with this huge danger always in the background. (And because at the time of writing it really was forty degrees in the Netherlands, and moving anything more than my fingers slowly across a keyboard was not an option.)
 
-Het is _zéker_ niet bedoeld als een saaie spreekbeurt of een vervelend activistisch boek. Het is vooral een jongerenroman over dromen, angsten, toekomst, leiderschap, en meer, allemaal in een dorpje dat wel erg vlakbij het water ligt. (Het dorpje bestaat niet echt. Ik zeg het er maar bij, want de naam _Midden-Roeringdam_ had bijna iedereen overtuigd dat het een plek was waarvan ze wel eens hadden gehoord.)
+It is _certainly_ not meant as a boring presentation or an annoying activist book. It is mainly a young adult novel about dreams, fears, the future, leadership, and more, all in a village that happens to lie very close to the water. (The village does not exist. I mention it because the name _Midden-Roeringdam_ had almost everyone convinced it was a place they had heard of.)
 
 ### Feedback
 
-Gek genoeg denk ik _niet_ dat ik perfect ben. Als je het boek leest, laat me dan weten wat je ervan vond!
+Strangely enough, I do _not_ think I am perfect. If you read the book, let me know what you thought of it!
 
-Het boek doet veel nieuwe dingen: 
+The book does many new things:
 
-* Hoofdstukken beginnen met plaatjes (die daadwerkelijk belangrijk zijn en veel inhoud hebben).
-* Praten tegen de lezer.
-* Een grootser verhaal dan de gemiddelde jongerenroman.
+* Chapters begin with pictures that actually matter and carry a lot of meaning.
+* Talking to the reader.
+* A larger story than the average young adult novel.
 
-Het is de eerste _roman_ die ik officieel afmaak en publiceer. Al mijn werk hiervoor was _non-fictie_ of _prentenboeken_.
+It is the first _novel_ I have officially finished and published. All my work before this was _non-fiction_ or _picture books_.
 
-Ik weet zeker dat ik het niet allemaal even goed heb uitgewerkt. Geef me feedback, en elk volgend boek wordt beter.
+I am sure I did not develop every part equally well. Give me feedback, and every next book will be better.
 
-**Waarom is de voorkant van het ebook zwart-wit?** Omdat ik dom ben en niet door had dat het systeem automatisch de zwart-wit foto van de eerste pagina binnenin het boek had gepakt (en mijn kleurenfoto daarmee vervangen). Dus toen heb ik het gepubliceerd met deze voorkant en ik kan het niet meer veranderen. Dit overkomt mij dus altijd de eerste keer dat ik iets nieuws probeer.
+**Why is the ebook cover black and white?** Because I was stupid and did not realize the system had automatically taken the black-and-white photo from the first page inside the book and replaced my color photo with it. So I published it with that cover and I cannot change it anymore. This happens to me every first time I try something new.
 
-### Het boek in het wild!
+### The book in the wild!
 
-Bij deze enkele foto's van een fysiek exemplaar. Ja, deze zijn genomen op een piano, want het was een héle warme en zonnige dag en elke andere plek had te veel licht, of lag juist te diep in schaduw. Ironisch eigenlijk.
+Here are a few photos of a physical copy. Yes, they were taken on a piano, because it was a very warm and sunny day and every other place had too much light or was too deep in shadow. Ironic, really.
 
 {{% image-gallery %}}
 ![](als-dit-huis-copy-1.webp)

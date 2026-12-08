@@ -1,5 +1,6 @@
 ---
-title: Vierkante Ogre
+title: Square Ogre
+textLanguage: en
 author: tiamopastoor
 date: 2021-02-13T12:35:16+00:00
 dateReleased: 2021-02-28
@@ -17,12 +18,12 @@ diary: "/blog/diaries/devlog-vierkante-ogre/"
 tags: ["interactive", "puzzle", "brainteaser", "journey", "health", "escape", "game", "friendship"]
 language: "nl"
 pages: 100
-price: 
+price:
   - key: paperback
     value: 19.95
 
 links:
-  - key: Ebook + Originele Bestanden (The Wayward Melody)
+  - key: Ebook + Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/vierkante-ogre/
   - key: "MijnBestseller"
     value: "https://www.mijnbestseller.nl/shop/index.php/catalog/product/view/id/553069/s/vierkante-ogre-wilde-de-wereld-zien-254475-www-mijnbestseller-nl/"
@@ -30,30 +31,30 @@ links:
     value: https://www.bol.com/nl/p/vierkante-ogre/9300000027828358/
 
 logline: |
-  Interactief prentenboek! Een vloek treft de Ogres: ze worden langzaam blind naarmate ze ouder worden! Als Vierkante Ogre wakker wordt en slecht kan zien, is hij bang dat het te laat is, en rent weg door de grotten op zoek naar een oplossing voor de vloek ...
+  Interactive picture book! A curse strikes the Ogres: they slowly go blind as they get older! When Square Ogre wakes up and can barely see, he is afraid it is too late, and runs away through the caves in search of a solution to the curse ...
 
 blurb: |
-  De Ogres leven al eeuwenlang in een grot. Ze willen niets liever dan de uitgang vinden, maar het lukt nooit, vanwege een bijzondere vloek: alle volwassen Ogres worden langzaam blind.
-  
-  Dan wordt Vierkante Ogre wakker ... met slecht zicht. De vloek heeft hem te pakken! Hij zoekt naar antwoorden. Waar komt de vloek vandaan? Waar is de uitgang van deze grot? Hoe kan hij zijn ogen nog redden?
-  
-  Wat volgt is een avontuur langs bijzondere plekken, unieke wezens, mysterieuze raadsels, en emotionele momenten. Een boek over het belang van zorgen voor je ogen en een genieten van al het moois in onze wereld.
+  The Ogres have lived in a cave for centuries. They want nothing more than to find the exit, but it never works, because of a special curse: all adult Ogres slowly go blind.
+
+  Then Square Ogre wakes up ... with poor eyesight. The curse has caught him! He searches for answers. Where does the curse come from? Where is the exit of this cave? How can he still save his eyes?
+
+  What follows is an adventure past special places, unique creatures, mysterious riddles, and emotional moments. A book about the importance of taking care of your eyes and enjoying all the beauty in our world.
 
 ---
 
-### Bijlages
+### Attachments
 
-Wil je bonusmateriaal? Of wil je niet in het boek knippen? [Download hier los de bijlages.](https://drive.google.com/drive/folders/1RpEI53_OBbuW8OEtW6Sz0741UjYhzTrc)
+Do you want bonus material? Or do you not want to cut up the book? [Download the separate attachments here.](https://drive.google.com/drive/folders/1RpEI53_OBbuW8OEtW6Sz0741UjYhzTrc)
 
-### Computerspel
+### Computer game
 
-Probeer het **gratis** spel [Square Ogre](https://pandaqi.com/square-ogre)! Dit spel werkt op alle apparaten en bevat honderden zeer uitdagende bonuspuzzels. 
+Try the **free** game [Square Ogre](https://pandaqi.com/square-ogre)! It works on every device and contains hundreds of very challenging bonus puzzles.
 
-Deze puzzels zijn niet exact dezelfde als in het boek. Tevens bevat het spel natuurlijk niet het verhaal of de prenten uit het boek.
+These puzzles are not exactly the same as in the book. The game also does not have the story or the pictures from the book, of course.
 
-### Voorbeeldplaatjes
+### Sample pictures
 
-Hieronder volgen enkele voorbeeldplaatjes uit het boek (waarbij ik probeer om geen _spoilers_ te geven):
+Below are a few sample pictures from the book (while trying not to give away _spoilers_):
 
 {{% image-gallery %}}
 ![](vierkante-ogre-1-result-1.webp)
@@ -62,21 +63,21 @@ Hieronder volgen enkele voorbeeldplaatjes uit het boek (waarbij ik probeer om ge
 ![](vierkante-ogre-4-result-scaled.webp)
 {{% /image-gallery %}}
 
-### Wat is een interactief prentenboek? 
+### What is an interactive picture book?
 
-Na elk hoofdstuk moet je enkele _puzzels_ oplossen om verder te gaan. Die puzzels beginnen simpel en klein ... maar elk hoofdstuk komt er een nieuw bijzonder element, of een nieuwe regel, of een twist, en voor je het weet is het een hele uitdaging om Vierkante Ogre nog de uitgang te laten vinden.
+After every chapter you have to solve a few _puzzles_ to continue. Those puzzles start simple and small ... but every chapter adds a new special element, or a new rule, or a twist, and before you know it, it is quite a challenge to get Square Ogre to the exit.
 
-Om de puzzels te spelen moet je zelf enkele figuren en fiches uit het prentenboek knippen. 
+To play the puzzles you have to cut out a few figures and tokens from the picture book yourself.
 
-Wil je niet in het boek knippen? Scroll naar boven om losse bijlages te downloaden die je zelf kan printen.
+Do you not want to cut up the book? Scroll up to download separate attachments that you can print yourself.
 
-Wil je een voorproefje van de puzzels? Of juist nóg meer puzzelplezier nadat je het boek uit hebt? Scroll naar boven om mijn gratis _computerspel_ te spelen!
+Do you want a preview of the puzzles? Or even more puzzle fun after you finish the book? Scroll up to play my free _computer game_!
 
-Het prentenboek telt 60 puzzels, het computerspel maar liefst 500. Echter, het spel heeft niet het verhaal of de tekeningen van het prentenboek, en de gratis versie wordt ondersteund met advertenties.
+The picture book has 60 puzzles, while the computer game has no fewer than 500. However, the game does not have the story or the drawings from the picture book, and the free version is supported by ads.
 
-### Plaatjes van puzzels
+### Pictures of puzzles
 
-Hieronder volgen enkele plaatjes van puzzels (zowel uit het boek als het computerspel)
+Below are a few pictures of puzzles (both from the book and the computer game)
 
 {{% image-gallery %}}
 ![](vierkante-ogre-5-result-scaled.webp)
@@ -85,31 +86,31 @@ Hieronder volgen enkele plaatjes van puzzels (zowel uit het boek als het compute
 ![](vierkante-ogre-8-result.webp)
 {{% /image-gallery %}}
 
-### Hoe heb je dit gemaakt? 
+### How did you make this?
 
-Dit is mijn derde prentenboek en veruit de grootste en meest ambitieuze. Daarom heb ik het ontwikkelproces opgeschreven in enkele gedetailleerde "dagboeken":
+This is my third picture book and by far the largest and most ambitious. That is why I wrote down the development process in a few detailed "diaries":
 
-* [Visueel Devlog](/blog/diaries/visueel-devlog-vierkante-ogre/): over het tot stand komen van het script en de plaatjes, die hand in hand gaan.
-* [Puzzel Devlog](/blog/diaries/devlog-vierkante-ogre): over het tot stand komen van de puzzels. (De focus ligt op het computerspel, want die hielp mij bij het snel testen en verbeteren van de puzzels. En ja, deze is _lang_, want dit was _niet_ _bepaald_ _makkelijk_.)
-* [Wat ik leerde van mijn derde prentenboek](/blog/2021/2021-03-03-wat-ik-leerde-van-mijn-derde-prentenboek): een kort artikel over de grootste fouten die ik maakte en de grootste wijsheden die ik heb meegekregen.
+* [Visual Devlog](/blog/diaries/visueel-devlog-vierkante-ogre/): about the creation of the script and the pictures, which went hand in hand.
+* [Puzzle Devlog](/blog/diaries/devlog-vierkante-ogre): about the creation of the puzzles. (The focus is on the computer game, because it helped me test and improve the puzzles quickly. And yes, this one is _long_, because this was _not_ exactly _easy_.)
+* [What I learned from my third picture book](/blog/2021/2021-03-03-wat-ik-leerde-van-mijn-derde-prentenboek): a short article about the biggest mistakes I made and the biggest lessons I learned.
 
-De voornaamste vraag die ik krijg is: _waarom is het in zwart-wit?_ Dat heeft enerzijds te maken met het thema en het verhaal in het boek, en daarvoor zal je het toch echt helemaal moeten lezen. Anderzijds kon ik daarmee de kosten van zo'n _gigantisch_ prentenboek tóch laag houden. En bovendien is misschien niet alles in zwart-wit ...
+The main question I get is: _why is it in black and white?_ On the one hand that has to do with the theme and the story in the book, and for that you will really have to read the whole thing. On the other hand, it allowed me to keep the cost of such a _gigantic_ picture book low. And besides, maybe not everything is in black and white ...
 
-Daarnaast is het boek _in eigen beheer uitgegeven_. Geen uitgeverijen willen zich wagen aan iets dat zo groots en innovatief is. Begrijpelijk, want het is ook een groot risico.
+The book was also _self-published_. No publishers wanted to take a chance on something so grand and innovative. Understandable, because it is a big risk.
 
-(In zekere zin ben _ik_ dom dat ik altijd zulke experimentele ideeën bedenk en ze dan perse perfect wil uitwerken. Toen ik begon met dit project, had ik géén idee of een interactief prentenboek überhaupt zou werken, want het was nog nooit eerder gedaan. Gelukkig heb ik uiteindelijk loon na werken gekregen en iets heel moois kunnen maken!)
+(In a sense _I_ am foolish for always coming up with such experimental ideas and then insisting on working them out perfectly. When I started this project, I had no idea whether an interactive picture book would work at all, because it had never been done before. Luckily I eventually got my reward for the work and was able to make something very beautiful!)
 
-### Ronde Ogre 
+### Round Ogre
 
-In dit boek komt óók het personage Ronde Ogre voor. Zij heeft uiteindelijk haar eigen boek én spel gekregen, want stiekem, achter de schermen, heeft ze heel veel te maken met het avontuur van Vierkante Ogre 😉
+The character Round Ogre also appears in this book. She eventually got her own book and game, because secretly, behind the scenes, she has a lot to do with Square Ogre's adventure 😉
 
-> Klik hier om meer te lezen: [Ronde Ogre](/books/ronde-ogre/)
+> Click here to read more: [Round Ogre](/books/ronde-ogre/)
 
-Dit werk kan je zien als een soort half vervolg/halve uitbreiding. In tegenstelling tot Vierkante Ogre, is haar zicht al geweldig, maar daardoor heeft ze weer _andere_ uitdagingen ...
+You can see this work as a sort of half sequel and half expansion. Unlike Square Ogre, her eyesight is already excellent, but that gives her _other_ challenges ...
 
-### Vierkante Ogre ... in het wild 
+### Square Ogre ... in the wild
 
-Ik vind het altijd fijn om een paar plaatjes te maken van het echte boek, in een echte situatie, met een matige camera. Dat geeft een realistischer idee van de inhoud en kwaliteit dan "perfecte" plaatjes die alleen op de computer bestaan. Dus bij deze:
+I always enjoy taking a few pictures of the real book, in a real situation, with a mediocre camera. That gives a more realistic idea of the content and quality than "perfect" pictures that only exist on a computer. So here you go:
 
 {{% image-gallery %}}
 ![](vierkante-ogre-9-result.webp)
