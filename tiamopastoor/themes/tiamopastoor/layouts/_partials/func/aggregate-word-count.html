@@ -9,7 +9,7 @@
     {{ $month := $now.Month | string | urlize }}
     {{ $year := $now.Year | string }}
 
-    {{ $year_data := index $context.Site.Data.wordcounts $year }}
+    {{ $year_data := index hugo.Data.wordcounts $year }}
     {{ $month_data := index $year_data $month }}
     {{ $day_data := index $month_data (sub $day 1) }}
     {{ if eq $day_data nil }}{{ $day_data = 0 }}{{ end }}

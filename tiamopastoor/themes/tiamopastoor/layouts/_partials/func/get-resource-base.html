@@ -1,7 +1,7 @@
 {{- $base := .RelPermalink -}}
-{{- $default_lang := (index site.Sites 0).Language.Lang -}}
+{{- $default_lang := (index hugo.Sites 0).Language.Name -}}
 {{- range .AllTranslations -}}
-  {{- if eq .Language.Lang $default_lang -}}
+  {{- if eq .Language.Name $default_lang -}}
     {{- $base = .RelPermalink -}}
   {{- end -}}
 {{- end -}}

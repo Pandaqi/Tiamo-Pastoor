@@ -1,5 +1,5 @@
 {{- $id := .Get 0 -}}
-{{- range site.Data.support.links -}}
+{{- range hugo.Data.support.links -}}
   {{- if eq .id $id -}}
     <p>
       <a href="{{ .url }}" class="striped-link support-link" rel="noopener">

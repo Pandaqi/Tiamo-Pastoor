@@ -1,19 +1,19 @@
-{{- $current := .Language.Lang -}}
+{{- $current := .Language.Name -}}
 {{- $target_page := false -}}
 {{- range .AllTranslations -}}
-  {{- if ne .Language.Lang $current -}}{{- $target_page = . -}}{{- end -}}
+  {{- if ne .Language.Name $current -}}{{- $target_page = . -}}{{- end -}}
 {{- end -}}
 
 {{- $url := "" -}}
 {{- $code := "" -}}
 {{- if $target_page -}}
   {{- $url = $target_page.RelPermalink -}}
-  {{- $code = $target_page.Language.Lang -}}
+  {{- $code = $target_page.Language.Name -}}
 {{- else -}}
-  {{- range site.Sites -}}
-    {{- if ne .Language.Lang $current -}}
+  {{- range hugo.Sites -}}
+    {{- if ne .Language.Name $current -}}
       {{- $url = .Home.RelPermalink -}}
-      {{- $code = .Language.Lang -}}
+      {{- $code = .Language.Name -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

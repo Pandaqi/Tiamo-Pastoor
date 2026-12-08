@@ -1,4 +1,4 @@
-{{ $language := .Site.Language.Lang | default "en" }}
+{{ $language := .Site.Language.Name | default "en" }}
 {{ with .Params.textLanguage }}
   {{ $language = . }}
 {{ else }}

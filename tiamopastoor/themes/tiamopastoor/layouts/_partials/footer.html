@@ -3,7 +3,7 @@
 {{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
 {{- $content_site := partial "func/get-content-site.html" . -}}
 {{- $language_switch := partial "func/language-switch.html" . -}}
-{{- $current_language := i18n (printf "lang.%s" .Language.Lang) -}}
+{{- $current_language := i18n (printf "lang.%s" .Language.Name) -}}
 
 <div class="footer-transition"></div>
 
@@ -66,7 +66,7 @@
 		<aside>
 			<h3>{{ i18n "footer.support" }}</h3>
 			<p>{{ i18n "footer.supportIntro" }}</p>
-			{{ range site.Data.support.links }}
+			{{ range hugo.Data.support.links }}
 				{{ with .intro }}
 					{{ i18n . | markdownify }}
 				{{ end }}
@@ -115,7 +115,7 @@
 			<h3>{{ i18n "footer.websites" }}</h3>
 			<p>{{ i18n "footer.websitesIntro" }}</p>
 			<ul class="no-bullets flex-list">
-				{{ range site.Data.support.sites }}
+				{{ range hugo.Data.support.sites }}
 					<li><a href="{{ .url }}" class="striped-link" rel="noopener"><span>{{ i18n .label }}</span></a></li>
 				{{ end }}
 			</ul>

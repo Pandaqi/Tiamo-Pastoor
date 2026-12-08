@@ -54,16 +54,16 @@
 <meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large{{ end }}">
 
 <link rel="canonical" href="{{ $canonical }}" />
-<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $canonical }}">
-{{- $default_lang := (index site.Sites 0).Language.Lang }}
+<link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ $canonical }}">
+{{- $default_lang := (index hugo.Sites 0).Language.Name }}
 {{- range .Translations }}
 {{- $alternate := .Permalink }}
 {{- if $archive_paginated }}{{ $alternate = printf "%spage/%d/" $alternate $page_number }}{{ end }}
-<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $alternate }}">
+<link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ $alternate }}">
 {{- end }}
 {{- $default_url := .Permalink }}
 {{- range .AllTranslations }}
-  {{- if eq .Language.Lang $default_lang }}{{ $default_url = .Permalink }}{{ end }}
+  {{- if eq .Language.Name $default_lang }}{{ $default_url = .Permalink }}{{ end }}
 {{- end }}
 {{- if $archive_paginated }}{{ $default_url = printf "%spage/%d/" $default_url $page_number }}{{ end }}
 <link rel="alternate" hreflang="x-default" href="{{ $default_url }}">
@@ -89,7 +89,7 @@
 <meta property="og:url" content="{{ $canonical }}">
 <meta property="og:locale" content="{{ $locale }}">
 {{- range .Translations }}
-<meta property="og:locale:alternate" content="{{ if eq .Language.Lang "nl" }}nl_NL{{ else }}en_US{{ end }}">
+<meta property="og:locale:alternate" content="{{ if eq .Language.Name "nl" }}nl_NL{{ else }}en_US{{ end }}">
 {{- end }}
 {{- with $image }}
 <meta property="og:image" content="{{ . }}">

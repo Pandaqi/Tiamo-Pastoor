@@ -1,6 +1,6 @@
-{{- $default := index site.Sites 0 -}}
+{{- $default := index hugo.Sites 0 -}}
 {{- $content_site := .Site -}}
-{{- if ne .Site.Language.Lang $default.Language.Lang -}}
+{{- if ne .Site.Language.Name $default.Language.Name -}}
   {{- $content_site = $default -}}
 {{- end -}}
 {{- return $content_site -}}

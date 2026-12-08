@@ -1,5 +1,5 @@
 baseURL = 'https://tiamopastoor.com/'
-languageCode = 'en'
+locale = 'en'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 title = 'Tiamo Pastoor'
@@ -10,12 +10,12 @@ timeZone = 'Europe/Amsterdam'
 
 [languages]
   [languages.en]
-    languageName = 'English'
-    languageCode = 'en'
+    label = 'English'
+    locale = 'en'
     weight = 1
   [languages.nl]
-    languageName = 'Nederlands'
-    languageCode = 'nl'
+    label = 'Nederlands'
+    locale = 'nl'
     weight = 2
     [languages.nl.params]
       description = 'De auteurswebsite van Tiamo Pastoor: boeken, schrijfdagboeken en een persoonlijke blog over verhalen, games en het leven.'

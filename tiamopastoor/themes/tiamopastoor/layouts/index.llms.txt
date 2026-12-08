@@ -2,36 +2,36 @@
 
 > {{ site.Params.description }}
 
-{{ if eq site.Language.Lang "nl" -}}
+{{ if eq site.Language.Name "nl" -}}
 Deze site is in het Engels en Nederlands geschreven. Elk artikel vermeldt zijn taal op de pagina zelf.
 {{- else -}}
 The site is written in English and Dutch. Each article declares its language on the page.
 {{- end }}
 
-## {{ if eq site.Language.Lang "nl" }}Hoofdpagina's{{ else }}Main pages{{ end }}
+## {{ if eq site.Language.Name "nl" }}Hoofdpagina's{{ else }}Main pages{{ end }}
 
-- [{{ if eq site.Language.Lang "nl" }}Home{{ else }}Home{{ end }}]({{ site.Home.Permalink }})
-- [{{ if eq site.Language.Lang "nl" }}Over mij{{ else }}About{{ end }}]({{ "/info/about/" | absLangURL }})
-- [{{ if eq site.Language.Lang "nl" }}Boeken{{ else }}Books{{ end }}]({{ "/books/" | absLangURL }})
-- [{{ if eq site.Language.Lang "nl" }}Blog{{ else }}Blog{{ end }}]({{ "/blog/" | absLangURL }})
+- [{{ if eq site.Language.Name "nl" }}Home{{ else }}Home{{ end }}]({{ site.Home.Permalink }})
+- [{{ if eq site.Language.Name "nl" }}Over mij{{ else }}About{{ end }}]({{ "/info/about/" | absLangURL }})
+- [{{ if eq site.Language.Name "nl" }}Boeken{{ else }}Books{{ end }}]({{ "/books/" | absLangURL }})
+- [{{ if eq site.Language.Name "nl" }}Blog{{ else }}Blog{{ end }}]({{ "/blog/" | absLangURL }})
 {{- if eq (partial "func/search-enabled.html" .) "true" }}
-- [{{ if eq site.Language.Lang "nl" }}Zoeken{{ else }}Search{{ end }}]({{ "/search/" | absLangURL }})
+- [{{ if eq site.Language.Name "nl" }}Zoeken{{ else }}Search{{ end }}]({{ "/search/" | absLangURL }})
 {{- end }}
 
-## {{ if eq site.Language.Lang "nl" }}Boeken{{ else }}Books{{ end }}
+## {{ if eq site.Language.Name "nl" }}Boeken{{ else }}Books{{ end }}
 
 {{ range where site.RegularPages "Type" "books" -}}
 {{- $summary := or .Params.blurb .Summary -}}
 - [{{ .Title }}]({{ .Permalink }}): {{ $summary | plainify | replaceRE "\\s+" " " | truncate 140 | strings.TrimSpace }}
 {{ end -}}
 
-## {{ if eq site.Language.Lang "nl" }}Recente artikelen{{ else }}Recent articles{{ end }}
+## {{ if eq site.Language.Name "nl" }}Recente artikelen{{ else }}Recent articles{{ end }}
 
 {{ $articles := where site.RegularPages "Type" "blog" -}}
-{{ if eq site.Language.Lang "nl" -}}
-  {{- $articles = where (index site.Sites 0).RegularPages "Type" "blog" -}}
+{{ if eq site.Language.Name "nl" -}}
+  {{- $articles = where (index hugo.Sites 0).RegularPages "Type" "blog" -}}
 {{- end -}}
 {{ range first 100 $articles -}}
 {{- $article_language := partial "func/get-text-language.html" . -}}
-- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}){{ if ne $article_language site.Language.Lang }} ({{ if eq $article_language "nl" }}Nederlands{{ else }}English{{ end }}){{ end }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}){{ if ne $article_language site.Language.Name }} ({{ if eq $article_language "nl" }}Nederlands{{ else }}English{{ end }}){{ end }}
 {{ end }}
