@@ -32,7 +32,7 @@
 
 	@media all and (max-width: $width-small)
 	{
-		grid-template-columns: auto;
+		grid-template-columns: minmax(0, 1fr);
 
 		section.vertical, section.horizontal { 
 			grid-column: span 1;
@@ -43,7 +43,11 @@
 
 .entry-grid-item {
 	content-visibility: auto;
-	contain-intrinsic-size: auto 30em;
+	// Reserve height only. The shorthand also sets a WIDTH placeholder, and on
+	// mobile that width (30em ≈ 496px) became the `auto` track width, pushing
+	// the cards wider than the screen until they rendered.
+	contain-intrinsic-width: none;
+	contain-intrinsic-height: auto 30em;
 }
 
 .entry-grid-item, .minimal-grid-item {

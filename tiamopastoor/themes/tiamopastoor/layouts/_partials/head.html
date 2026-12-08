@@ -73,10 +73,10 @@
 {{- $favicon := resources.Get "images/favicon.webp" }}
 {{- with $favicon }}
 <link rel="icon" type="image/webp" href="{{ .RelPermalink }}" />
-<link rel="preload" href="{{ "css/fonts/alegreya-regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ "css/fonts/alegreya-black.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ "css/fonts/alegreya-italic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ "css/fonts/truculenta-medium.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/Alegreya-Regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/Alegreya-Black.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/Alegreya-Italic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "css/fonts/Truculenta-Medium.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{- end }}
 {{- if .IsHome }}
 <link rel="preload" href="{{ "/my-face.webp" | relURL }}" as="image" fetchpriority="high">
