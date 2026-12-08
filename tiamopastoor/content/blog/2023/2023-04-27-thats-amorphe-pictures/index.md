@@ -30,8 +30,8 @@ De belangrijkste veranderingen:
 Hieronder wat plaatjes van onze testsessies. (Gemaakt 's avonds laat onder een gelige lamp, zie ik nu. En ik heb het tweede plaatje op de kop gemaakt. Het was laat en mijn ogen deden moeilijk, oké? :p)
 
 {{% image-gallery %}}
-![](amorphe-pictures-playtest-1.webp) 
-![](amorphe-pictures-playtest-2.webp) 
+![Foto van een testsessie van Amorphe Pictures](amorphe-pictures-playtest-1.webp) 
+![Tweede foto van de testsessie](amorphe-pictures-playtest-2.webp) 
 {{% /image-gallery %}} 
 
 Dat was het. Zoals altijd: als het je iets lijkt, probeer het! Als het je niks lijkt, laat het ook weten, want daar leer ik ook van. Toedeledoki.

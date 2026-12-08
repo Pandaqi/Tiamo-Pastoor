@@ -17,7 +17,7 @@ _Rocket League_ is een computerspel. Je bestuurt een auto, er is een gigantische
 
 _Dat is het._ 
 
-![](rocket-league-1.webp)
+![Screenshot van een potje Rocket League met auto's en een grote bal](rocket-league-1.webp)
 
 Natuurlijk zijn er nog wat details:
 
@@ -74,7 +74,7 @@ Ook hebben ze al lange tijd geen nieuwe modi toegevoegd.
 
 (Bijvoorbeeld, naast het standaard spel, kan je ook "Rumble" spelen, waarin spelers elke X seconden een powerup krijgen. Zoals eentje die de bal met een touw aan je vastmaakt, eentje die een orkaan loslaat, etcetera.)
 
-![](rocket-league-2.webp)
+![Screenshot van de Rumble-modus in Rocket League](rocket-league-2.webp)
 
 Natuurlijk, "_jammer! gemiste kans!_", en dat denken de meesten die het spel al langer spelen. Maar ook dat doen ze om deze reden: het zou de vloer verhogen, zonder direct het plafond ook te verhogen. 
 

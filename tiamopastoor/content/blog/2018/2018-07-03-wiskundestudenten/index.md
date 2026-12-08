@@ -8,7 +8,7 @@ categories:
 
 ---
 
-![](wiskundestudenten.webp)
+![Cartoon over wiskundestudenten en een aftrekker](wiskundestudenten.webp)
 
 Na lang beraad heb ik besloten "de aftrekker" toch maar niet mee te nemen.
 

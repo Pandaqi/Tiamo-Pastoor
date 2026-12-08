@@ -18,9 +18,9 @@ Ik had dit specifieke bordspel al meerdere keren door anderen gespeeld zien word
 Nou, ze waren niet bepaald plat. Over de hele plaat zaten bubbels, uitsteekseltjes, en stukjes verfrommeld/verschroeid plastic. Dit waren mijn beste drie foto's van het fenomeen:
 
 {{% image-gallery %}}
-![](img-20181127-133913-result.webp)
-![](img-20181127-133946-result.webp)
-![](img-20181127-133952-result.webp)
+![Foto van de plastic plaat met bobbels en oneffenheden](img-20181127-133913-result.webp)
+![Close-up van uitsteeksels en verfrommeld plastic op de plaat](img-20181127-133946-result.webp)
+![Foto van de beschadigde, doorschijnende plastic plaat](img-20181127-133952-result.webp)
 {{% /image-gallery %}}
 
 {{% remark %}}

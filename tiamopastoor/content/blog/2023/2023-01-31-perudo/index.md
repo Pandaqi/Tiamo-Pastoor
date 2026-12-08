@@ -101,7 +101,7 @@ Je kan zien dat ik ben gegroeid sinds de simulaties jaren geleden :p Ik heb daar
 
 Wat willen we zien? Als alle spelers exact dezelfde strategie volgen, moeten ze _ongeveer_ even vaak verliezen (als we even snel duizenden potjes simuleren). 
 
-![](sanity-check.webp)
+![Staafgrafiek met het aantal verloren potjes per strategie](sanity-check.webp)
 
 Ook zou je verwachten dat elke _willekeurige_ strategie slechter is dan (de meeste) andere strategieën. Bij dit spel is dat niet helemaal waar, omdat er veel geluk / toeval / onzekerheid meespeelt. Maar in het algemeen lijkt dit inderdaad het geval te zijn.
 
@@ -246,7 +246,7 @@ We testen dus wat _in alle gevallen_, _gemiddeld genomen, ongeacht tegenstander_
 We zoeken de _laagste_ grafiek: minste aantal potjes verloren. Klik op plaatjes om ze op volledige grootte te zien.
 
 {{% image-gallery %}}
- ![](final-bluff.webp) ![](final-chall-offset.webp) ![](final-guess.webp) ![](final-init.webp) ![](final-next-player.webp) ![](final-prev-player.webp) 
+ ![Grafiek: verliezen per blufstrategie](final-bluff.webp) ![Grafiek: verliezen per challenge-offset](final-chall-offset.webp) ![Grafiek: verliezen per gokstrategie](final-guess.webp) ![Grafiek: verliezen per startbod](final-init.webp) ![Grafiek: verliezen per strategie voor de volgende speler](final-next-player.webp) ![Grafiek: verliezen per strategie voor de vorige speler](final-prev-player.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we hier?
@@ -272,7 +272,7 @@ Hopelijk zien we dan dat deze speler het meeste wint.
 
 Is dat ook zo? Jazeker! Speler 0 verpulvert de rest met deze strategieën gecombineerd.
 
-![](per-player-per-player-check.webp)
+![Grafiek van gewonnen potjes per speler met de beste strategieen voor speler 0](per-player-per-player-check.webp)
 
 _Huh, maar waar komt dat verschil bij de andere spelers vandaan? Zouden ze niet gelijk moeten zijn?_ Hier zien we hoe ongelofelijk interactief dit spel is. Omdat 0 goed uitdaagt en ophoogt, hebben de spelers rondom die speler (1 en 3) daar enorm veel last of enorm veel profijt van.
 
@@ -285,7 +285,7 @@ Die optie was niet zo moeilijk om toe te voegen aan de simulatie. Verandert het 
 Dit maakte de simulatie tevens een stuk langzamer. (Want ja, je speelt nu door tot iedereen z'n dobbelstenen kwijt is, dus dat duurt al snel 4 tot 5 keer langer.)
 
 {{% image-gallery %}}
- ![](until-winner-bluff.webp) ![](until-winner-chall-offset.webp) ![](until-winner-guess.webp) ![](until-winner-init.webp) ![](until-winner-next-player.webp) ![](until-winner-prev-player.webp) 
+ ![Grafiek: gewonnen potjes per blufstrategie als je doorspeelt](until-winner-bluff.webp) ![Grafiek: gewonnen potjes per challenge-offset als je doorspeelt](until-winner-chall-offset.webp) ![Grafiek: gewonnen potjes per gokstrategie als je doorspeelt](until-winner-guess.webp) ![Grafiek: gewonnen potjes per startbod als je doorspeelt](until-winner-init.webp) ![Grafiek: gewonnen potjes per strategie voor de volgende speler](until-winner-next-player.webp) ![Grafiek: gewonnen potjes per strategie voor de vorige speler](until-winner-prev-player.webp) 
 {{% /image-gallery %}} 
 
 Veel blijft hetzelfde, vooral de gok- en blufstrategie. Toch enkele grote veranderingen:

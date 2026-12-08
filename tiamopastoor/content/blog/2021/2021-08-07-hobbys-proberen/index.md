@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h11-pestenuitproberen-result.webp) 
+![Cartoon over het uitproberen van allerlei rare hobby's](h11-pestenuitproberen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

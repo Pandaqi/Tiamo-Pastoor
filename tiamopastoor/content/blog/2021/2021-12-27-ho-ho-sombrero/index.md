@@ -30,7 +30,7 @@ Nou, leek mij een _geniaal_ idee, en ik besloot dus mee te doen aan de wedstrijd
 
 Dit werd uiteindelijk [Ho Ho Sombrero][1]. (Klik de link voor de officiële pagina.)
 
-![](screenshot-hohosombrero.webp) 
+![Screenshot van het spel Ho Ho Sombrero](screenshot-hohosombrero.webp) 
 
 ## Waar komen die sombrero's vandaan?
 

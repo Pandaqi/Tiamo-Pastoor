@@ -16,7 +16,7 @@ Het begon met een interesse in iets dat ik "logische puzzelspellen met unieke hi
 
 Je krijgt een gezamenlijke kaart. Je doel is om als eerste één speciaal vakje te vinden. In dit geval is het natuurlijk de **locatie van de schat.**
 
-![](ndhu-riddlebeard-map.webp) 
+![Voorbeeldkaart van het piraten-raadselspel](ndhu-riddlebeard-map.webp) 
 
 Hoe doe je dat? Elke speler krijgt ook een _geheim_ kaartje met _hints_. Bijvoorbeeld: 
 
@@ -101,7 +101,7 @@ Ja, dat lees je goed: de website genereert ter plekke een PDF met het _materiaal
 
 In dit geval is het heel simpel: het plaatst de achtergrond voor hintkaartjes ( = een plaatje dat ik met de hand heb getekend), plakt er de tekst overheen ( = de hints zelf), en zet het in een nieuwe pagina in de PDF.
 
-![](ndhu-riddlebeard-hints.webp) 
+![Voorbeeld van de automatisch gegenereerde hintkaartjes](ndhu-riddlebeard-hints.webp) 
 
 Maar zie je de potentie? Zie je wat je hiermee kunt? 
 

@@ -24,15 +24,15 @@ Dus, om dit probleem op te lossen, moest ik op zoek naar de optimale verdeling v
 
 Gelukkig ken ik hiervoor een simpele wiskundige aanpak, die ik nu ga proberen uit te leggen. Wiskunde doet veel met functies, en in dit geval gaan we dingen doen met _machtreeksen_. Een machtreeks is niets anders dan heel veel verschillende machten van een getal opgeteld:
 
-![](latex-image-6.webp)
+![Formule van een machtreeks A(x) = x^0 + x^1 + x^2 + x^3 + ...](latex-image-6.webp)
 
 Nou kunnen wij die machten gebruiken, om verschillende waardes van geldbriefjes weer te geven! Dus, bijvoorbeeld, voor het geldbriefje met waarde 5 wordt de machtreeks
 
-![](latex-image-7.webp)
+![Machtreeks voor briefjes van 5 euro](latex-image-7.webp)
 
 _Wat is blabla? Dat klinkt niet wiskundig!_ Klopt, het staat in dit geval voor "dit gaat oneindig lang door". En dat is vaak ook wat je wil, zij het niet dat ik geen oneindig aantal briefjes heb. Stel ik heb maar vier briefjes van vijf, dan moet ik de machtreeks na 4 termen afkappen:
 
-![](latex-image-8.webp)
+![Machtreeks afgekapt na vier briefjes](latex-image-8.webp)
 
 In dit geval heet het een _formele machtreeks_, just so you know. En, die 1 aan het begin van de machtreeks is wat er gebeurt als je 0 briefjes van 5 gebruikt, want elk getal tot de macht 0 is 1.
 
@@ -42,15 +42,15 @@ Nu we dit weten, kunnen we iets heel leuks gebruiken om ons probleem in één kl
 
 _Waarom zouden we dat doen?_ Oké, stel je hebt twee briefjes van één, en twee briefjes van twee. Als we hun machtreeksen vermenigvuldigen, krijgen we
 
-![](latex-image-9.webp)
+![Machtreeksen van twee briefjes van 1 en twee van 2 vermenigvuldigd](latex-image-9.webp)
 
 Versimpel:
 
-![](latex-image-10.webp)
+![Eerste versimpeling van de vermenigvuldigde machtreeksen](latex-image-10.webp)
 
 Versimpel nog een keer:
 
-![](latex-image-11.webp)
+![Uitkomst met per bedrag het aantal manieren om het te maken](latex-image-11.webp)
 
 Ofwel, we kunnen de waardes 0, 1, 2, 3, 4, 5 en 6 maken met deze briefjes. Bovendien kunnen we de waardes 2 en 4 op twee manieren maken, want er staat een 2 voor.
 

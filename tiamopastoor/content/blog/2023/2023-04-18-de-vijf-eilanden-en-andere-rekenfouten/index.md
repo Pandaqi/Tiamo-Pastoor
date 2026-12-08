@@ -49,7 +49,7 @@ Maar het komt héél dicht in de buurt.
 
 Ik vond de voorkant zo professioneel genoeg. Maar, zoals altijd, was ik alsnog niet tevreden.
 
-![](book-cover-v2-downsidzed-1.webp)
+![De eerste door AI gegenereerde boekvoorkant](book-cover-v2-downsidzed-1.webp)
 
 ### Tweede poging
 
@@ -77,7 +77,7 @@ Toen tekende ik een "ruwe versie" die zelf al wat detail toevoegde en alleen foc
 
 Dit is het simpele plaatje waarmee ik de generatie "begon". De kleuren, het lichte gradiënt, de ruwere lijnen---het bleek allemaal _cruciaal_ om de AI mij sneller te laten begrijpen.
 
-![](book-cover-v2-alternative-islands-1.webp)
+![Ruwe schets van de eilanden als startpunt voor de AI](book-cover-v2-alternative-islands-1.webp)
 
 Ik probeerde allerlei verschillende beschrijvingen en instellingen (iets van 20-30 generaties) totdat de computer precies begreep wat ik wilde. 
 
@@ -100,7 +100,7 @@ Dit was wederom ... tricky. Selecteer te weinig van het origineel, en het sluit 
 
 Maar het eindresultaat vond ik _unieker_, _passender_ en _mooier_ dan de eerste poging. (Meer open, minder donker, minder cliché.)
 
-![](book-cover-v2-alternative-downsized-1.webp)
+![De tweede, alternatieve boekvoorkant](book-cover-v2-alternative-downsized-1.webp)
 
 ### Conclusie
 

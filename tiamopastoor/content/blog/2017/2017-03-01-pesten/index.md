@@ -60,15 +60,15 @@ Het is _wasmachine_, niet _wasmachien_, en dan rijmt _tien wasmachine_ niet m
 Laten we de resultaten hier eens bekijken:
 
 {{% image-gallery %}}
-![](pesten-3speler.webp)
+![Aantal overwinningen per speler bij een potje met 3 spelers](pesten-3speler.webp)
 
-![](pesten-4speler.webp)
+![Aantal overwinningen per speler bij een potje met 4 spelers](pesten-4speler.webp)
 
 ![De originele situatie](pesten-5speler1.webp)
 
-![](pesten-6speler.webp)
+![Aantal overwinningen per speler bij een potje met 6 spelers](pesten-6speler.webp)
 
-![](pesten-7speler1.webp)
+![Aantal overwinningen per speler bij een potje met 7 spelers](pesten-7speler1.webp)
 {{% /image-gallery %}}
 
 Zie jij wat ik zie? Ik zie dat speler 2 eigenlijk behoorlijk vaak wint, en als speler 2 niet wint is het Speler 4 of 5 wel. Ofwel, gek genoeg, hebben de spelers die niet beginnen, niet precies in het midden zitten, en niet aan het eind zitten de meeste kans om te winnen. De persoon die begint zal wel de meeste pestkaarten over zich heen krijgen, de persoon die als laatste gaat heeft gewoon pech dat hij/zij de laatste is, en personen in het midden hebben een beetje van beide?
@@ -106,19 +106,19 @@ Opmerking: het probleem hier is natuurlijk ook dat je spelers geen halve kaart k
 Als we _strategie 3 _door iedereen laten spelen, zien we dat de winkansen ongeveer gelijk worden, maar dat potjes niet langer of korter worden. Je ziet wel leuk dat in de laatste twintig rondes, iedereen die onder de twee kaarten komt meteen een joker of twee over zich heen krijgt, en uiteindelijk dus de persoon wint die als eerste 1 kaart heeft terwijl alle pestkaarten al vergeven zijn :p
 
 {{% image-gallery %}}
-![](pesten-strategie3-iedereen.webp)
+![Winkansen als alle spelers strategie 3 toepassen](pesten-strategie3-iedereen.webp)
 
-![](pesten-strategie3-iedereenverloop.webp)
+![Kaartverloop per speler als iedereen strategie 3 speelt](pesten-strategie3-iedereenverloop.webp)
 {{% /image-gallery %}}
 
 Als alleen speler 1 deze strategie speelt, zien we dat speler 1 wel degelijk de meeste potjes wint. In de grafiek lijkt het misschien een klein verschil, maar merk op dat het toch een stuk of honderd à tweehonderd potjes meer is (die speler 1 wint).
 
 {{% image-gallery %}}
-![](pesten-strategie3-alleenspeler1.webp)
+![Winkansen als alleen speler 1 strategie 3 speelt](pesten-strategie3-alleenspeler1.webp)
 
-![](pesten-strategie3-alleenspeler1verloop.webp)
+![Kaartverloop als alleen speler 1 strategie 3 speelt](pesten-strategie3-alleenspeler1verloop.webp)
 
-![](pesten-strategie3-alleenspeler1verloop2.webp)
+![Tweede kaartverloop van de simulatie met strategie 3](pesten-strategie3-alleenspeler1verloop2.webp)
 {{% /image-gallery %}}
 
 Als we het spelverloop bekijken vind ik het toevallig dat speler 3 wéér door iedereen hard aangepakt wordt. En is het grappig dat speler 1, met deze geweldige strategie, steeds dichter en dichter bij die winst komt, om het uiteindelijk toch net weer te verliezen van speler 2. De potjes duren nu een stuk langer dan als iedereen de strategie toepast.
@@ -126,9 +126,9 @@ Als we het spelverloop bekijken vind ik het toevallig dat speler 3 wéér door i
 Als laatste, _strategie 4, _geeft eindelijk eens fatsoenlijke resultaten. Met 4 spelers lijkt er nog niet veel aan de hand; we kijken 3 spelers vooruit of er iemand uit gaat zijn, en gooien alvast pestkaarten op, en dit geeft
 
 {{% image-gallery %}}
-![](pesten-strategie4-verloop.webp)
+![Kaartverloop bij strategie 4 met 4 spelers](pesten-strategie4-verloop.webp)
 
-![](pesten-strategie4-winnaars.webp)
+![Aantal overwinningen per speler bij strategie 4](pesten-strategie4-winnaars.webp)
 {{% /image-gallery %}}
 
 Woah, speler 3 lijkt er ineens goed van af te zijn! En inderdaad, speler 3 wint ons testpotje ook, vooral ten koste van speler 1 in dit geval. (Hij nam waarschijnlijk wraak voor al die vorige potjes.) De verdeling is weer wat ongelijker, maar nog steeds niks heel erg bijzonders.
@@ -136,13 +136,13 @@ Woah, speler 3 lijkt er ineens goed van af te zijn! En inderdaad, speler 3 wint 
 7 spelers? Komt ie
 
 {{% image-gallery %}}
-![](pesten-strategie4-7spelers-winnaars.webp)
+![Aantal overwinningen per speler bij strategie 4 met 7 spelers](pesten-strategie4-7spelers-winnaars.webp)
 
-![](pesten-strategie4-verloop-7spelers.webp)
+![Kaartverloop bij strategie 4 met 7 spelers](pesten-strategie4-verloop-7spelers.webp)
 
-![](pesten-strategie4-verloop-7spelers2.webp)
+![Tweede kaartverloop bij strategie 4 met 7 spelers](pesten-strategie4-verloop-7spelers2.webp)
 
-![](pesten-strategie4-winnaars-7spelers2.webp)
+![Winkansen bij een tweede simulatie met strategie 4 en 7 spelers](pesten-strategie4-winnaars-7spelers2.webp)
 {{% /image-gallery %}}
 
 De beginspelers hebben een significant voordeel, waarschijnlijk omdat zij vaak de starter van een keten van pestkaarten kunnen zijn, maar er zelf weinig last van hebben. We zien in  de potjes wel dat ze langer duren, en dat de hoeveelheid kaarten veel harder schommelt. Maar, vooral het belangrijkst, als je er van uitgaat dat elke speler "rationeel" denkt, en vooruit kijkt, en alvast pestkaarten neergooit---dan kun je het beste speler 1 zijn.

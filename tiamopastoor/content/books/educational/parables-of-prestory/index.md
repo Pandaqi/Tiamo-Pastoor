@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/language/parables-of-prestory/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Parables-Prestory-Tiamo-Pastoor/dp/B0GPW1Z9WH"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/mlVMYA
 

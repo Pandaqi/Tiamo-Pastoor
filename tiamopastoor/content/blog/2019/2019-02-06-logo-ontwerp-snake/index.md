@@ -11,7 +11,7 @@ Vanochtend werd ik wakker met een urgente gedachte in mijn hoofd: "snake sine = 
 
 Hieronder staat het resultaat. (De grijze omlijning is om te laten zien waar een vierkant logo zou eindigen. Het is niet onderdeel van het logo.)
 
-![](logo-practice-snake.webp)
+![Vier logo-oefeningen met een slang in zwart en rood](logo-practice-snake.webp)
 
 Het eerste logo was op zich leuk, maar het bovenlichaam van de slang paste niet helemaal bij het onderlichaam. Het onderlichaam bestond namelijk uit perfecte "rounded rectangles", terwijl ik het bovenlichaam uit de losse pols had getekend. Daardoor matchten de stijlen niet. Dat heb ik gefikst in het tweede logo.
 
@@ -19,7 +19,7 @@ Het eerste logo was op zich leuk, maar het bovenlichaam van de slang paste niet 
 Ik was zo dom om het hoofd (van de slang) geen ronde hoeken te geven. Dat is wederom inconsistent. Daarnaast ben ik niet tevreden over de representatie (en vooral lijndikte) van het slangenlichaam. Dus ik heb stiekem nóg een versie gemaakt nadat mijn uur voorbij was. (Blijkbaar heet een opgerolde slang in het Engels een "coiled snake". Dat maakte referenties zoeken ietsje makkelijker.)
 {{% /update %}}
 
-![](logo-practice-snake-final.webp)
+![Uitgewerkte versies van het slanglogo met eigen getekende letters](logo-practice-snake-final.webp)
 
 Veruit de meeste tijd ging zitten in het woord "SNAKE". Ik vind het leuk om voor logo's eigen letters te tekenen, in plaats van een standaardlettertype te downloaden en gebruiken, maar dat kost wel veel tijd. Ik ben wel trots op het resultaat 🙂 Misschien dat ik het ooit uitbouw tot een volwaardig "snake"-lettertype.
 

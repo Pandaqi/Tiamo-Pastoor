@@ -19,7 +19,7 @@ Dit is hoe ik de rol invulde voor de eerste versie van het spel:
 
 > Bij level 1 kun je alleen zien of ergens _zee_ of _land _is => Bij level 6 kun je alle tegenstanders altijd zien (monsters, schepen, etc.)
 
-![](explanation-cartographer-old.webp)
+![Schema van de oude Cartograaf-rol met een kleine zichtradius op level 1](explanation-cartographer-old.webp)
 
 Klinkt goed toch? Ik vond het ook een heel goed idee ... totdat ik het met anderen uitprobeerde.
 
@@ -33,7 +33,7 @@ Dus toen heb ik het veranderd. Nu heeft de Cartograaf de volgende invulling:
 
 > Tegelijkertijd heeft upgraden nog steeds een voordeel: je ziet meer _details_ van de dingen om je heen. Op level 1 zie je alleen het monster => op level 6 zie je ook wat voor monster het is, hoe snel hij beweegt, en hoeveel je krijgt als je hem verslaat.
 
-![](explanation-cartographer-new.webp)
+![Schema van de nieuwe Cartograaf-rol met groot bereik maar weinig detail](explanation-cartographer-new.webp)
 
 Wat denk je? De rol is nu véél beter!
 

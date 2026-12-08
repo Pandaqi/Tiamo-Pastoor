@@ -33,7 +33,7 @@ Mijn eerste poging bestond puur uit tekst. Ik probeerde variaties op "boy on a b
 Om _een of andere reden_, stond de AI erop dat het andersom was (het meisje zat _voor_ de jongen) en kon ik het niet veranderen. Ook klopte dus vaak de anatomie niet. Na vaak opnieuw genereren kreeg ik dingen die wel _soort van bruikbaar waren_, maar nooit echt.
 
 {{% image-gallery %}}
- ![](jmhez-sd-1.webp) ![](jmhez-sd-2.webp) ![](jmhez-sd-4.webp) ![](jmhez-sd-7.webp) ![](jmhez-sd-23.webp) 
+ ![AI-poging met twee tieners op één fiets bij zonsondergang (variant 1)](jmhez-sd-1.webp) ![AI-poging met twee tieners op één fiets bij zonsondergang (variant 2)](jmhez-sd-2.webp) ![AI-poging met twee tieners op één fiets bij zonsondergang (variant 3)](jmhez-sd-4.webp) ![AI-poging met twee tieners op één fiets bij zonsondergang (variant 4)](jmhez-sd-7.webp) ![AI-poging met twee tieners op één fiets bij zonsondergang (variant 5)](jmhez-sd-23.webp) 
 {{% /image-gallery %}} 
 
 ### Tweede poging: vanaf een tekening
@@ -43,7 +43,7 @@ Oké, dit werkte niet. Ik zocht een tekening op van wat ik wilde en besloot dat 
 Dit werkte al een stuk beter, maar had dezelfde valkuilen. (Het eerste plaatje is waarmee ik begon.)
 
 {{% image-gallery %}}
- ![](second-try-000.webp) ![](second-try-1.webp) ![](second-try-7.webp) ![](second-try-11.webp) ![](second-try-12.webp) 
+ ![Gevonden voorbeeldtekening als beginpunt voor de AI](second-try-000.webp) ![AI-bewerking van de voorbeeldtekening (variant 1)](second-try-1.webp) ![AI-bewerking van de voorbeeldtekening (variant 2)](second-try-7.webp) ![AI-bewerking van de voorbeeldtekening (variant 3)](second-try-11.webp) ![AI-bewerking van de voorbeeldtekening (variant 4)](second-try-12.webp) 
 {{% /image-gallery %}} 
 
 Dit is bruikbaarder. Eventuele missende handen of benen kan ik zelf snel bijtekenen. Ook leek het nu het algemene idee te begrijpen: _twee_ mensen op dezelfde fiets, jongen voorop, meisje heeft zwart haar, etcetera.
@@ -61,7 +61,7 @@ Ik ging op zoek naar een foto die dit uitbeeldt. Ik dacht dat ik het zo zou vind
 Het eerste plaatje is die originele foto. Ik vertelde de AI om een paar dingen aan te passen: het meisje heeft zwart haar, ze lachen, plak die zonsondergang erbij, enzovoort.
 
 {{% image-gallery %}}
- ![](third-try-000.webp) ![](third-try-1.webp) ![](third-try-4.webp) ![](third-try-7.webp) ![](third-try-8.webp) ![](third-try-10.webp) ![](third-try-14.webp) 
+ ![Screenshot van de fietsfoto die als beginpunt diende](third-try-000.webp) ![AI-bewerking van de fietsfoto (variant 1)](third-try-1.webp) ![AI-bewerking van de fietsfoto (variant 2)](third-try-4.webp) ![AI-bewerking van de fietsfoto (variant 3)](third-try-7.webp) ![AI-bewerking van de fietsfoto (variant 4)](third-try-8.webp) ![AI-bewerking van de fietsfoto (variant 5)](third-try-10.webp) ![AI-bewerking van de fietsfoto (variant 6)](third-try-14.webp) 
 {{% /image-gallery %}} 
 
 De AI begreep pas dingen zoals "armen om zijn buik" en "lachen" toen ik het expres _belangrijker maakte_. (Dat kan door een getal of plusjes/minnetjes toe te voegen na woorden. Zo maak je specifieke onderdelen belangrijker of minder belangrijk.) Dus pas bij latere plaatjes klopte dat deel en werd het een bruikbare foto.
@@ -94,7 +94,7 @@ Dus laten we dat gaan maken!
 
 Ik google "Vintage" kleurenschema. Ik pak er een stuk of 5 die een paar kleuren hebben die overeenkomen, maar ook een paar bijzondere die eruit springen. Zo krijg ik uiteindelijk een stuk of 3 hoofdkleuren (die het merendeel in beslag nemen), maar ook 3-5 accentkleuren voor detail en interesse.
 
-![](jmhez-kleurenschemas.webp)
+![Verzamelde vintage kleurenschema's als basis voor de omslag](jmhez-kleurenschemas.webp)
 
 ### De kaart
 
@@ -113,7 +113,7 @@ Dus ik besloot de kaart meer 3D te maken. Ik gaf het kreukels en gebruikte simpe
 
 Zoom in op de kreukels. Je zal zien dat de ene kant een beetje witter is, en de andere kant een beetje donkerder. Als een kreukel naar _voren_ komt (in onze zogenaamde 3D ruimte), vangt de linkerkant dus het licht, en is de andere kant ietsje in schaduw. Als de kreukel naar achteren gaat (om en om), draai ik dit effect simpelweg om. (De linkerkant is het meest verwijderd van licht en vangt schaduw.)
 
-![](jmhez-kaartkreukels-volledig.webp)
+![Kaartomslag met getekende kreukels en schaduwen voor een 3D-effect](jmhez-kaartkreukels-volledig.webp)
 
 Het is een heel simpel, snel, zelfs beetje afgeraffeld effect. Maar het werkt. Het lijkt nu echt een kaart die kreukelt in 3D.
 
@@ -125,7 +125,7 @@ Zolang het lettertype redelijk groot en leesbaar is, kan je dan altijd het beste
 
 Het blijft handig om algemene regels van ontwerp te volgen. Dus _gemiddeld genomen_ wil je de tekst wel in het midden hebben. Je wilt ongeveer evenveel tekst links van het midden als rechts van het midden. Ongeveer evenveel oppervlakte boven en onder. Anders voelt het uit balans, alsof de letters dadelijk van je voorkant afrollen. (Dat kan ook een keuze zijn, natuurlijk, als dat het gevoel van je boek precies weergeeft. In dit geval niet.)
 
-![](jmhez-tekstplaatsing.webp)
+![Titeltekst geplaatst in tekstballonnen op de kaart](jmhez-tekstplaatsing.webp)
 
 Zoals je ziet, gebruik ik die tekstballonnetjes om de tekst netjes in een soort vierkant te plaatsen. Ik had ook "toevallig" op die plek iets groots en belangrijks in de kaart kunnen tekenen, om de tekst in balans te brengen.
 
@@ -141,7 +141,7 @@ De lettertypes die je ziet had ik allang gekozen en worden ook binnenin het boek
 
 Tja, dit is ook zoiets dat gebeurt op instinct. Als je jarenlang dingen hebt ontworpen, krijg je een soort sensor voor "mooie willekeurigheid" of "passende proporties". Ik kan het niet verder uitleggen. Je hebt _zoveel_ tekeningen gemaakt en gezien, dat jij precies weet waar je dingen moet tekenen (of juist niet) om de balans in het ontwerp te houden. Zelfs als het lijkt het alsof je _random_ wegen plaatst.
 
-![](jmhez-kaart-wegen.webp)
+![Getekende wegen op de kaart die om de titel heen lopen](jmhez-kaart-wegen.webp)
 
 Wél zijn de wegen zo ingericht dat ze precies rondom de tekst gaan 🙂 Dit zorgt dat je de titel beter kan lezen. (In plaats van dat wegen soms ineens dwars door een letter gaan, en dan weer niet.) Het zorgt dat de tekst en de kaart beter op elkaar aansluiten. Het is een algemeen trucje dat je eigenlijk altijd wel kunt gebruiken: eerst de voorgrond, pas dan de achtergrond aan zodat het "toevallig" precies eromheen wikkelt.
 
@@ -172,9 +172,9 @@ Dit was de eerste keer dat ik op deze manier iets illustreerde, dus het is niet 
 
 Het moeilijke was niet de _stijl_ (zoals je ziet zijn alle gebouwen inderdaad ongeveer dezelfde vintage stijl), maar simpelweg de AI laten begrijpen dat ik een _set kaarticoontjes wil_. Niet één ding of één (realistische) weergave van bijvoorbeeld een flatgebouw. Om een of andere reden wilde het ook per se een _kompas_ en _grafieken_ toevoegen ... tot ik expres vertelde (met een _negative prompt_) dat ik dat niet wilde.
 
-Het eerste plaatje hieronder is een greep uit de dingen die de AI mij gaf. Daarna zie je hoe ik die op de voorkant heb geplakt.![](jmhez-ai-gebouwtjes.webp) 
+Het eerste plaatje hieronder is een greep uit de dingen die de AI mij gaf. Daarna zie je hoe ik die op de voorkant heb geplakt.![Overzicht van door AI gemaakte kaarticoontjes van gebouwen en bomen](jmhez-ai-gebouwtjes.webp) 
 
-![](jmhez-ai-gebouwtjes-op-kaart.webp)
+![De AI-gebouwtjes uitgeknipt en op de kaart geplakt](jmhez-ai-gebouwtjes-op-kaart.webp)
 
 ### De achterkant
 
@@ -190,7 +190,7 @@ De zijkant valt precies op een vouw, dus het heeft de tekst (titel + auteur) _du
 
 Ook besloot ik iets meer symbolen of decoratie toe te voegen die "hint" naar hoe belangrijk het digitale aspect (mobieltjes kraken, versleutelde informatie, etcetera) is in dit boek.
 
-![](jmhez-kaart-met-achterkant.webp)
+![Voorkant, achterkant en zijkant van de kaartomslag met legenda](jmhez-kaart-met-achterkant.webp)
 
 ### De afwerking
 
@@ -209,7 +209,7 @@ Op dezelfde manier is de titel ("Jij moet het eerst zeggen") nu een stukje beter
 
 De doodles zijn behoorlijk vaag/doorzichtig, en ik heb maar een stuk of 3 verschillende icoontjes her en der geplakt. Toen ik de voorkant bekeek, voelde ik namelijk een bijzonder probleem: het voelde tegelijkertijd _te vol_ en _te leeg_. Enerzijds is het best een drukke voorkant---bewust, _by design_---en wilde ik de doodles dus helemaal weglaten. Anderzijds had de voorkant veel compleet lege, groene vlakken (tussen de wegen). Dus ik heb simpele doodles zoals een _hartje_ en een _bloem_ gebruikt om die lege vlakken ietsje op te vullen, zonder dat het stoort.
 
-![](jmhez-final-omslag.webp)
+![Definitieve boekomslag van Jij moet het eerst zeggen](jmhez-final-omslag.webp)
 
 Uiteindelijk stuur ik zo'n plaatje naar mijn mobiel en probeer het ook op andere computers te bekijken. (Als mogelijk, laat ik het printen.) Ook zoom ik ver uit, want de meeste thumbnails van boeken worden behoorlijk klein weergegeven.
 

@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/physical/dexterity-diaries/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Dexterity-Diaries-Tiamo-Pastoor/dp/B0GPWHY9JF"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/4jkM9D
 

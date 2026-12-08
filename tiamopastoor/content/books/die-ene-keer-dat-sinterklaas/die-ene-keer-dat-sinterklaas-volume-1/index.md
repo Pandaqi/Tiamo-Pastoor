@@ -1,7 +1,7 @@
 ---
 title: "That One Time Sinterklaas..."
 author: tiamopastoor
-date: 2026-11-15
+date: 2027-11-15
 thumb: die-ene-keer-dat-sinterklaas-header # @TODO
 
 progress: 100
@@ -20,12 +20,8 @@ price:
     value: 17.99
 
 links:
-  - key: Ebook / Paperback (Bol.com, Dutch bookshops) # @TODO
-    value: "@TODO"
   - key: Ebook / PDF / Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/themed/sinterklaas/die-ene-keer-dat-sinterklaas/
-  - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
 
 logline: | 
   A puzzle story about Sinterklaas that makes every child love reading!

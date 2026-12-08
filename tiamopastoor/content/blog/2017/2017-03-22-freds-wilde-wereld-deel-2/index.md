@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-2.webp)
+![Cartoon: Fred probeert wiskunde, maar vlucht weg met het bord](freds-wilde-wereld-2.webp)

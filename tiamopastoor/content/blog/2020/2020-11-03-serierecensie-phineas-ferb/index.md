@@ -313,13 +313,13 @@ Maar dan wil ik nu graag de aandacht brengen naar hoe _slim_ de visuele kant is.
 
 En vervolgens hebben ze hieruit hun hele visuele identiteit opgebouwd, door werkelijk _overal_ driehoeken en rechthoeken te gebruiken bij het tekenen van licht en schaduw. Zie mijn screenshots hieronder:
 
-![](phineas-and-ferb-1-result.webp) ![](phineas-and-ferb-2-result.webp) ![](phineas-and-ferb-3-result.webp) ![](phineas-and-ferb-4-result.webp) 
+![Screenshot met driehoeken in de belichting](phineas-and-ferb-1-result.webp) ![Screenshot met rechthoekige schaduwvlakken](phineas-and-ferb-2-result.webp) ![Screenshot van licht en schaduw opgebouwd uit driehoeken](phineas-and-ferb-3-result.webp) ![Screenshot van een scène met driehoekige en rechthoekige vlakken](phineas-and-ferb-4-result.webp) 
 
 Dat was een Eureka-moment voor mij. Dat verklaart hoe deze serie er uniek uitziet, maar tegelijkertijd een simpele en samenhangende _look_ heeft.
 
 Maar het gaat nog verder. Wanneer het kan, gebruiken ze losse schetsen en strepen om voorwerpen te "suggereren". Zo heeft de achtertuin van Phineas en Ferb geen gedetailleerd gras, maar is het ook niet een uniforme groene vlakte. Nee, ze gooien er een soort reeks van krullende A's neer, en het ziet er ineens goed uit:
 
-![](phineas-and-ferb-5-result.webp) 
+![Screenshot van gras gesuggereerd met krullende strepen](phineas-and-ferb-5-result.webp) 
 
 Maar dan heb ik het nog niet eens over de kers op de taart! 
 
@@ -327,7 +327,7 @@ Deze serie heeft ... _**textuur**_.
 
 De achtergronden in de serie hebben zijn geen verzameling platte kleuren, zoals vaak bij cartoons (of simpele ontwerpen). Ze hebben altijd variatie, iets wat laat zien van welk materiaal het is gemaakt, iets dat het beeld meer glans en afwerking geeft. Ik weet uit ervaring hoe moeilijk het is om textuur goed te gebruiken, al helemáál als de rest een cartoon is. Hopelijk geven de screenshots hieronder goed weer wat ik bedoel:
 
-![](phineas-and-ferb-6-result.webp) ![](phineas-and-ferb-7-result.webp) ![](phineas-and-ferb-8-result.webp) 
+![Screenshot van een achtergrond met textuur](phineas-and-ferb-6-result.webp) ![Screenshot van een getextureerde achtergrond](phineas-and-ferb-7-result.webp) ![Screenshot van een achtergrond met geschilderde variatie in kleur](phineas-and-ferb-8-result.webp) 
 
 Oftewel, niet alleen is de serie altijd fijn om naar te kijken, het is zelfs een geweldig leermoment voor iedereen geïnteresseerd in de visuele kunsten.
 

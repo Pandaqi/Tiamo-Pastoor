@@ -31,7 +31,7 @@ Als laatste moeten we natuurlijk het _thema_ van het album meenemen. Het gaat o
 
 Hieronder staat de uiteindelijke schets van het ontwerp. Deze heeft mij ongeveer anderhalf tot twee uur gekost.
 
-![](dusk-cover.webp)
+![Potloodschets van de albumcover met schuine horizon en een wielrenner](dusk-cover.webp)
 
 Zoals je ziet, teken ik vaak vierkanten (of kubussen) om dingen heen, zoals bij de wolken en sterren aan de bovenkant. Dat is extreem handig! Het maakt het véél makkelijker om moeilijke vormen in perspectief te tekenen, omdat je alleen maar de dimensies van de kubus hoeft te volgen. (Natuurlijk moet je wel eerst leren om kubussen te tekenen :p)
 
@@ -59,7 +59,7 @@ Voor de grondlaag heb ik plaatjes gezocht van een zonsondergang en dat kleurensc
 
 Hier en daar zijn er natuurlijk wel uitzonderingen. Bruine bosjes/grassprieten vond ik lelijk, bijvoorbeeld, dus die heb ik gewoon groen gemaakt. Het was even zoeken naar een balans tussen mijn kartonthema en iets wat er nog enigszins realistisch uitzag.
 
-![](dusk-cover-kleuring-1.webp)
+![Eerste kleurlaag van de cover met zonsondergangkleuren](dusk-cover-kleuring-1.webp)
 
 Als je denkt "hmm, die dingen aan de horizon zien er een beetje raar uit", dan heb je gelijk. Ik doe niet (of nauwelijks) schaduwen bij deze eerste laag. Aangezien de zon _achter_ de gebouwen staat, verwachten onze ogen dat de gebouwen aan die kant verlicht zijn. Dat betekent dat de kant die wij zien grotendeels in schaduw zou moeten zijn.
 
@@ -79,7 +79,7 @@ Daarnaast vond ik het contrast niet groot genoeg voor en _zonsondergang_. Deze 
 
 Vaak teken ik dan een passende vorm, maak die helemaal zwart, en leg die over het deel van het plaatje heen dat ik donkerder wil hebben. In dit geval leidde dit tot een leuke ontdekking: als ik van de zon een cirkel maak, passen zowel de zon als de wielrenner er precies in! Dit was te mooi om niet te gebruiken.
 
-![](dusk-cover-uiteindelijk.webp)
+![Definitieve albumcover Dusk met donkere voorgrond en gloed rond de zon](dusk-cover-uiteindelijk.webp)
 
 Zoals je ziet, heb ik een aantal van de gebouwen aan de horizon verschoven om meer ruimte te geven aan de wielrenner. Eerst zat de _schaduw_ van het kerkje namelijk net achter de wielrenner, wat het plaatje onduidelijk maakte, zeker op kleine grootte. Ook vond ik dat er eigenlijk iets té veel dingen aan de horizon stonden. (Een beetje jammer van de tijd die ik had gespendeerd aan het inkleuren van die dingen, maar goed :p)
 

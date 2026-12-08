@@ -9,7 +9,7 @@ categories:
 ---
  
 
-![](h2-mondeling-result.webp)
+![Cartoon over mijn mondeling Nederlands in de zesde klas](h2-mondeling-result.webp)
 
 Deze cartoon komt uit [Het Boek Tegen School][1]!
 

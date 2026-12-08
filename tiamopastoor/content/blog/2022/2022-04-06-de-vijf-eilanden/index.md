@@ -19,9 +19,9 @@ Maar ik kan natuurlijk wel even foto's maken van de proefdruk en er ietsje meer 
 (In eerste instantie had ik deze foto's via WhatsApp naar mezelf gestuurd. Maar die comprimeren de foto's zo agressief dat het gewoon niet eens meer léék op het echte exemplaar. Dus nu heb ik het naar mezelf gemaild, _like the old days_ :p)
 
 {{% image-gallery %}}
-![](img-20220404-114835-970.webp)
-![](img-20220404-114844-084.webp)
-![](img-20220404-114934-419.webp)
+![Proefdruk van De Vijf Eilanden: de voorkant](img-20220404-114835-970.webp)
+![Proefdruk van De Vijf Eilanden: de achterkant](img-20220404-114844-084.webp)
+![Proefdruk van De Vijf Eilanden: een pagina binnenin](img-20220404-114934-419.webp)
 {{% /image-gallery %}}
 
 Op de achterkant kan je lezen (in één of twee zinnen) wat het idee van elk eiland is en daarmee het idee van het boek. Ik denk dat de marketing nog een stuk sterker kan, maar dit is al behoorlijk kort maar krachtig voor zo'n groot boek. 

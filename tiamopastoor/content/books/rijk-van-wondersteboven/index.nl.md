@@ -58,10 +58,10 @@ Dit prentenboek is eigenlijk geïnspireerd door een **computerspelletje** dat ik
 Zoals altijd, hieronder een paar plaatjes van het echte boek, in het wild, gemaakt met mijn mobiel.
 
 {{% image-gallery %}}
-![](wondersteboven-1.webp)
-![](wondersteboven-2.webp)
-![](wondersteboven-3.webp)
-![](wondersteboven-4.webp)
+![Foto van het gedrukte prentenboek Het Rijk van Wondersteboven](wondersteboven-1.webp)
+![Open pagina met pixel art uit het prentenboek](wondersteboven-2.webp)
+![Nog een pixel-art pagina uit het gedrukte boek](wondersteboven-3.webp)
+![Close-up van pagina's uit het pixelprentenboek](wondersteboven-4.webp)
 {{% /image-gallery %}}
 
 _Waarom wazige foto's met een mobiel?_ Nou, prentenboeken zijn kort. Je kunt de eerste 10% online altijd inzien. Als ik daar nog meer voorbeeldplaatjes bij doe, heb je de helft van het boek al. Bovendien zorgt de automatische compressie van webshops dat de plaatjes soms worden vervormd.

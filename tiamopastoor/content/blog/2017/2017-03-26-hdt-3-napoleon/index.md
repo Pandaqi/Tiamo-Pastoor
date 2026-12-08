@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-3.webp)
+![Cartoon: Franse soldaten richten hun geweren op Henk](henk-de-tijdreiziger-3.webp)

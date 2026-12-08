@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h7-zelfstudie-2-result.webp) 
+![Cartoon: Het nut van school](h7-zelfstudie-2-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

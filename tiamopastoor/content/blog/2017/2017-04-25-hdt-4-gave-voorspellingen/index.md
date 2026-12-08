@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-4.webp)
+![Cartoon: helderziende voorspelt een piano die op Henk valt](henk-de-tijdreiziger-4.webp)

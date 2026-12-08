@@ -66,7 +66,7 @@ Het spel werkte perfect en iedereen had ongelofelijk veel plezier. Dus maar goed
 
 Hier is het logo:
 
-![](banner-wide.webp)
+![Logo van Own Goals Not Allowed](banner-wide.webp)
 
 ### Hack Battle
 
@@ -79,7 +79,7 @@ Hier is het logo:
 
 Het logo hiervan ... 
 
-![](banner-wide-2.webp)
+![Logo van Hack Battle](banner-wide-2.webp)
 
 De marketing had ik al lang geleden gedaan. Daarom wilde ik deze projecten afmaken: ze staan nu al een half jaar op mijn portfolio, terwijl ze helemaal nog niet te spelen zijn :p
 
@@ -91,7 +91,7 @@ Verder dus geen daverende projecten, maar ze zijn nu tenminste _af_.
 
 **Company of the Tackling Tourists** werd onder handen genomen. Toen ik er een jaar geleden aan werkte heb ik enkele plaatjes gepost, zoals over de vernieuwende "tutorial" die ik ervoor bedacht:
 
-![](tourists-tutorial-1.webp)
+![Screenshot van Company of the Tackling Tourists met spelersinformatie in de hoeken](tourists-tutorial-1.webp)
 
 Het was soms even moeilijk om te ontcijferen wat ik bedoelde met mijn notities van een jaar geleden. En het blijft demotiverend om zo'n spel te vinden waarvan je denkt "ja, het had beter kunnen zijn, maar ik had nog niet zoveel ervaring met X en Y".
 

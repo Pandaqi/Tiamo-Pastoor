@@ -57,10 +57,10 @@ Deze puzzels zijn niet exact dezelfde als in het boek. Tevens bevat het spel nat
 Hieronder volgen enkele voorbeeldplaatjes uit het boek (waarbij ik probeer om geen _spoilers_ te geven):
 
 {{% image-gallery %}}
-![](vierkante-ogre-1-result-1.webp)
-![](vierkante-ogre-2-result-scaled.webp)
-![](vierkante-ogre-3-result-scaled.webp)
-![](vierkante-ogre-4-result-scaled.webp)
+![Voorbeeldpagina uit Vierkante Ogre](vierkante-ogre-1-result-1.webp)
+![Tweede voorbeeldpagina uit Vierkante Ogre](vierkante-ogre-2-result-scaled.webp)
+![Derde voorbeeldpagina uit Vierkante Ogre](vierkante-ogre-3-result-scaled.webp)
+![Vierde voorbeeldpagina uit Vierkante Ogre](vierkante-ogre-4-result-scaled.webp)
 {{% /image-gallery %}}
 
 ### Wat is een interactief prentenboek? 
@@ -80,10 +80,10 @@ Het prentenboek telt 60 puzzels, het computerspel maar liefst 500. Echter, het s
 Hieronder volgen enkele plaatjes van puzzels (zowel uit het boek als het computerspel)
 
 {{% image-gallery %}}
-![](vierkante-ogre-5-result-scaled.webp)
-![](vierkante-ogre-6-result-scaled.webp)
-![](vierkante-ogre-7-result.webp)
-![](vierkante-ogre-8-result.webp)
+![Puzzel uit Vierkante Ogre met de uitgeknipte figuren en fiches](vierkante-ogre-5-result-scaled.webp)
+![Tweede puzzel uit Vierkante Ogre](vierkante-ogre-6-result-scaled.webp)
+![Derde puzzel uit Vierkante Ogre](vierkante-ogre-7-result.webp)
+![Vierde puzzel uit Vierkante Ogre](vierkante-ogre-8-result.webp)
 {{% /image-gallery %}}
 
 ### Hoe heb je dit gemaakt? 
@@ -113,8 +113,8 @@ Dit werk kan je zien als een soort half vervolg/halve uitbreiding. In tegenstell
 Ik vind het altijd fijn om een paar plaatjes te maken van het echte boek, in een echte situatie, met een matige camera. Dat geeft een realistischer idee van de inhoud en kwaliteit dan "perfecte" plaatjes die alleen op de computer bestaan. Dus bij deze:
 
 {{% image-gallery %}}
-![](vierkante-ogre-9-result.webp)
-![](vierkante-ogre-10-result.webp)
-![](vierkante-ogre-11-result.webp)
-![](vierkante-ogre-12-result.webp)
+![Foto van het gedrukte boek Vierkante Ogre](vierkante-ogre-9-result.webp)
+![Open pagina van het gedrukte boek Vierkante Ogre](vierkante-ogre-10-result.webp)
+![Nog een foto van het gedrukte boek Vierkante Ogre](vierkante-ogre-11-result.webp)
+![Vierkante Ogre opengeslagen op een tafel](vierkante-ogre-12-result.webp)
 {{% /image-gallery %}}

@@ -51,10 +51,10 @@ Het verhaal bestaat uit 20 volledige geïllustreerde (full-color) pagina's, met 
 De automatische "inkijkexemplaren" van webwinkels zijn niet echt toereikend voor prentenboeken, omdat ze dan slechts de eerste paar pagina's laten zien, die dikwijls de titel bevatten en verder leeg zijn. Dus hieronder vind je een paar pagina's uit het boek (die zo min mogelijk van het verhaal weggeven).
 
 {{% image-gallery %}}
-![](konijnenklas-1-result.webp)
-![](konijnenklas-2-result.webp)
-![](konijnenklas-3-result.webp)
-![](konijnenklas-4-result.webp)
+![Voorbeeldpagina uit De Konijnenklas](konijnenklas-1-result.webp)
+![Tweede voorbeeldpagina uit De Konijnenklas](konijnenklas-2-result.webp)
+![Derde voorbeeldpagina uit De Konijnenklas](konijnenklas-3-result.webp)
+![Vierde voorbeeldpagina uit De Konijnenklas](konijnenklas-4-result.webp)
 {{% /image-gallery %}}
 
 ### Veelgestelde vragen 
@@ -79,7 +79,7 @@ Dit heeft twee redenen.
 Ik vind het altijd fijn om een paar snelle foto's te geven van het fysieke boekje "in het wild". Hieronder zie je dat het een vrij dun boek is (zeker als hij naast de stapel papieren ligt), maar dat is te verwachten bij een _paperback prentenboek_. Ook zie je dat pagina's behoorlijk vol staan, iets dat ik bespreek in de artikelen hierboven. (En concludeer dat ik de volgende keer grotere pagina's en méér pagina's neem, ondanks de bijkomende kosten voor de koper.)
 
 {{% image-gallery %}}
-![](konijnenklas-6-result.webp)
-![](konijnenklas-7-result.webp)
-![](konijnenklas-8-result.webp)
+![Foto van het gedrukte boek De Konijnenklas](konijnenklas-6-result.webp)
+![Het boek naast een stapel papier](konijnenklas-7-result.webp)
+![Open pagina uit het gedrukte boek](konijnenklas-8-result.webp)
 {{% /image-gallery %}}

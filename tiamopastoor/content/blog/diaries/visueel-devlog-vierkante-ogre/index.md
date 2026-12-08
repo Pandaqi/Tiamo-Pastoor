@@ -20,7 +20,7 @@ Dit is een _interactief prentenboek_. Dat betekent dat je, na elk hoofdstuk, een
 
 Hieronder een voorbeeld van de eerste puzzel:
 
-![](devlog-ogre-4-result-scaled.webp)
+![Voorbeeld van de eerste puzzel in Vierkante Ogre](devlog-ogre-4-result-scaled.webp)
 
 (Natuurlijk is dat geen strenge vereiste. Het is niet alsof het boek je fysiek tegenhoudt om de pagina om te slaan als je de puzzel niet oplost :p)
 
@@ -66,7 +66,7 @@ Dit boek gaat over Ogres, dus leek het me belangrijk om uit te vinden hoe je die
 
 **Waarom?** Geen idee. Ik probeerde enkele dingen en dit zag er het beste uit, voor dit specifieke boek.
 
-![](visdevlog-ogre-1-result.webp)
+![Schets van een Ogre met hoekig hoofd en hoorns](visdevlog-ogre-1-result.webp)
 
 ### Lettertypes
 
@@ -78,7 +78,7 @@ Dit project gebruikt drie lettertypes. Dat raad ik meestal aan: eentje voor kopp
 
 Ik hou van zelf lettertypes maken. (Ik doe het eigenlijk te weinig.) Niet geheel onverwacht heb ik "Square Ogre" ontworpen als een _hoekig_ lettertype dat heel veel _vierkante vormen_ gebruikt.
 
-![](visdevlog-ogre-2-result.webp)
+![Het zelfgemaakte hoekige lettertype Square Ogre](visdevlog-ogre-2-result.webp)
 
 ### De Tekenstijl
 
@@ -92,7 +92,7 @@ Maar het is ook een beetje "saai" en "steriel". (Dit is immers een techniek die 
 
 Daarom teken ik er met de hand nog overheen. Dit geeft de plaatjes meer variatie, levendigheid en textuur, zonder dat het druk of onoverzichtelijk wordt.
 
-![](visdevlog-ogre-3-result.webp)
+![Digitaal getekende illustratie met handmatige textuur](visdevlog-ogre-3-result.webp)
 
 ### Hoe maak je lampen/lichteffecten?
 
@@ -105,7 +105,7 @@ Het duurde even voordat ik de beste methode vond, maar dit is de winnaar geworde
 
 Ta da!
 
-![](visdevlog-ogre-4-result.webp)
+![Lichteffect gemaakt met een witte gradiëntcirkel](visdevlog-ogre-4-result.webp)
 
 ### Visuele decoraties
 
@@ -119,7 +119,7 @@ Dit heb ik _niet_ in deze volgorde bedacht :p
 
 Het begon met de decoratie. Ik zag dat het mooi was om deze vormen rondom elementen te tekenen, dus dat bleef ik doen. Pas richting het einde besefte ik dat ze óók de functie van die mysterieuze tekens konden vervullen. Een paar dagen extra werk later had het boek ineens een extra (visuele) diepgaande laag!
 
-![](visdevlog-ogre-5-result.webp)
+![Decoratieve vormen rondom elementen in de illustratie](visdevlog-ogre-5-result.webp)
 
 ### Hoe beeld je "slecht zicht" uit?
 
@@ -137,7 +137,7 @@ Dus ik koos een derde optie: het _eerste_ plaatje van elk hoofdstuk is als het w
 
 Ik ben nog steeds niet 100% gelukkig hiermee, maar het is veruit de beste keuze die ik had kunnen maken. Nu heeft het prentenboek heel veel prachtige plaatjes die _niet_ mogelijk waren geweest met de andere opties.
 
-![](visdevlog-ogre-6-result.webp)
+![Wazig plaatje vanuit het oogpunt van de Ogre](visdevlog-ogre-6-result.webp)
 
 ## Stap 3: het script
 

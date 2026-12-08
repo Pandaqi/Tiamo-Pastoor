@@ -7,4 +7,4 @@ categories:
   - Cartoons
 ---
 
-![](henk-de-tijdreiziger-1.webp)
+![Cartoon: Henk smeekt zijn druppel om niet bij hem te blijven](henk-de-tijdreiziger-1.webp)

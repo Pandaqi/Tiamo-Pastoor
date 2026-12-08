@@ -43,7 +43,7 @@ Daarnaast zijn die speelborden (die de computer maakt) behoorlijk lelijk, want i
 
 (Hmm. Nu ik ermee bezig ben, kom ik erachter hoeveel specifieke, negatieve herinneringen ik heb aan dit project ...)
 
-![](starry-skylines-old-boards-1.webp)
+![Screenshot van de oude, door de computer gemaakte speelborden](starry-skylines-old-boards-1.webp)
 
 ## De oplossing
 
@@ -102,7 +102,7 @@ Het was een fijne oefening in kwaliteit van schrijven.
 Ten slotte een plaatje van de nieuwe versie.
 
 {{% image-gallery %}}
- ![](starry-skylines-new-boards.webp) ![](starry-skylines-new-interface.webp) 
+ ![De nieuwe, door de computer gemaakte speelborden](starry-skylines-new-boards.webp) ![Screenshot van de nieuwe interface](starry-skylines-new-interface.webp) 
 {{% /image-gallery %}} 
 
 Ja, de borden zijn niet héél veel "mooier" geworden. Ik wist niet hoe en het was al middernacht geweest, en ik wilde niet langer dan één hele dag aan deze update werken. Maar de planeten rechtsonder (waarmee je speelt) zijn leuk, de resolutie is veel hoger, en het lettertype klopt nu.

@@ -194,7 +194,7 @@ En het is misschien wel mijn beste en mooiste spel tot nog toe :p
 
 Dit is de officiële pagina: [Sixpack (on Pandaqi Games)][1]
 
-Hier is het [complete, Engelse dagboek over de ontwikkeling][2]. (Waarin je met wat meer uitleg/diepgang ziet wat ik allemaal heb veranderd en waarom, ten opzichte van mijn "tweede versie" hierboven.)![](sixpack-header.webp) 
+Hier is het [complete, Engelse dagboek over de ontwikkeling][2]. (Waarin je met wat meer uitleg/diepgang ziet wat ik allemaal heb veranderd en waarom, ten opzichte van mijn "tweede versie" hierboven.)![Headerafbeelding van het spel Sixpack](sixpack-header.webp) 
 
 Dit zijn de meest interessante veranderingen voor de laatste versie:
 

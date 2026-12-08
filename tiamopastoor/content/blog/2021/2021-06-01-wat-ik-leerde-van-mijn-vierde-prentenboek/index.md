@@ -30,7 +30,7 @@ Waarom? Nou, computers gebruiken een standaard algoritme om plaatjes te vergrote
 
 Maar bij pixel art willen we dat niet. We willen dat het blijft zoals het is, niet dat de vierkanten ineens van kleur veranderen, of rechthoeken worden.
 
-![](devlogvoorbeelden-verkleind-result.webp) 
+![Vergelijking van wazig opgeschaalde en scherpe pixel art](devlogvoorbeelden-verkleind-result.webp) 
 
 Oftewel, **stap 0: maak je plaatje in een pixel art programma.** Niet alleen is dat _handiger_ (want je hebt alle juiste tools en instellingen), het is dus ook _sneller en foutlozer_ (want die gaan je plaatjes nooit wazig maken, bijv.)
 

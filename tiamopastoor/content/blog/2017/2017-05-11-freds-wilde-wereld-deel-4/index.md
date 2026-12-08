@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-4.webp)
+![Cartoon: Fred wil beren beklimmen, in de wildernis leven en dieren opsporen](freds-wilde-wereld-4.webp)

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h6-sportentijdenstoets-result.webp) 
+![Cartoon: Sport voor je hersenen](h6-sportentijdenstoets-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

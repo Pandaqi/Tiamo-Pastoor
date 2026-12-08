@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-6.webp)
+![Cartoon: piraat beschuldigt het schip de Gier van diefstal](henk-de-tijdreiziger-6.webp)

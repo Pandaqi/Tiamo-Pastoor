@@ -38,7 +38,7 @@ Na een tijdje associëren vond ik deze concepten het belangrijkste:
 
 Deze dingen combineerde ik tot iets dat mij aansprak én best een wereldkaart kon zijn.
 
-![](logo-v1.webp)
+![Eerste versie van het Levenssaga-logo: een hart met bladeren en pijlen](logo-v1.webp)
 
 Een hart met een gat erin (dat ook een oog zou kunnen zijn). Een soort stengel bovenaan die van het hart een soort appel maakt.
 
@@ -76,7 +76,7 @@ Dat bracht het logo uit balans. Dus ik deed hetzelfde trucje nog eens met de inv
 
 _Detail:_ er is een donkergroene rand vlak naast de zwarte rand. Dit was nodig om de golfjes mooier bij de rest van het logo te laten passen. Ik probeerde eerst de rand zelf donkergroen te maken, maar alle lijnen _zwart_ was veel duidelijker en beter.
 
-![](logo-v2.webp)
+![Tweede versie van het logo met papiertextuur en golfdecoratie](logo-v2.webp)
 
 ### Alternatieve versies
 
@@ -85,8 +85,8 @@ Als ik een logo maak, probeer ik meteen wat alternatieve versies te maken. Meest
 Dus ik maakte een _zwart-wit_ variant (met transparante achtergrond) en een _versimpelde_ variant.
 
 {{% image-gallery %}}
-![](levenssaga-logo-blackwhite-detail.webp) 
-![](levenssaga-logo-blackwhite-simple.webp) 
+![Zwart-witvariant van het logo met alle details](levenssaga-logo-blackwhite-detail.webp) 
+![Versimpelde zwart-witvariant van het logo](levenssaga-logo-blackwhite-simple.webp) 
 {{% /image-gallery %}} 
 
 Op kleine groottes, bijvoorbeeld, is zo'n versimpelde variant veel stijlvoller en beter te herkennen.
@@ -111,7 +111,7 @@ Dus ik heb eigenlijk de verantwoordelijkheid uitgesteld. _Op de website kan je z
 
 Ik maakte een selectie van 22 lettertypes die allemaal op Google Fonts stonden. Als jij er eentje kiest, laadt ik die in en gebruik het om de hele website te laten zien. Allemaal zijn ze prima leesbaar. Samen dekken ze vrijwel alle mogelijke stijlen die lettertypes kunnen hebben.
 
-![](levenssaga-font-selection.webp)
+![Selectie van 22 Google Fonts voor de website](levenssaga-font-selection.webp)
 
 Dit hielp wel met een beter beeld krijgen van elk lettertype. Na een tijdje heen en weer gaan door de opties, koos ik "Gentium Book" als standaard. Dus dat is waarschijnlijk de winnaar. (Maar alle "serif" lettertypes zijn prima.)
 
@@ -125,7 +125,7 @@ Toen ik dit toevoegde aan de verhalen, wist ik meteen dat het een geweldig idee 
 
 Het lettertype hiervoor vond ik ook vrijwel direct: _Camelot Caps_. Het is sierlijk, maar goed leesbaar. (Mede omdat alle letters in een vierkant zitten, dat helpt.) Het zit bomvol natuur. Het heeft die stijl van Oudengelse verhalen, zoals de titel aangeeft (Camelot = Koning Arthur).
 
-![](levenssaga-dropcap.webp) 
+![Drop cap in het lettertype Camelot Caps aan het begin van een verhaal](levenssaga-dropcap.webp) 
 
 ## Algemeen (website)
 
@@ -143,7 +143,7 @@ _Waarom maak je de knoppen dan niet helemaal rond? Of een andere getekende organ
 
 Als een link tussen de tekst in staat, dan ziet het er uit zoals links er altijd uitzien. (Streep eronder, verandering als je met de muis eroverheen gaat.) Dat gebeurt vrij weinig op deze website en is prima.
 
-![](levenssaga-ronde-knoppen.webp)
+![Voorbeeld van knoppen met ronde hoeken op de website](levenssaga-ronde-knoppen.webp)
 
 ## Kleuren
 
@@ -159,7 +159,7 @@ Die kleuren heb ik overgenomen naar de website. Elk verhaal/hoofdstuk krijgt vol
 
 Dit maakt elk verhaal op zich erg duidelijk en visueel uniek. Het maakte mijn poging tot een algemene _look_ juist moeilijker, want het leek me sterk dat 10 verschillende kleuren samen zouden passen in een plaatje. Maar ook die taak schoof ik dus nog even voor me uit.
 
-![](levenssaga-kleurenschema.webp)
+![Kleurenschema van de tijdperken van de Levenssaga](levenssaga-kleurenschema.webp)
 
 _Detail:_ ik kon nu ook de Drop Caps voorzien van hun eigen kleur. Zo werd het nog meer zoals vroeger.
 
@@ -195,7 +195,7 @@ Dit is iets dat een "bijzaak" lijkt. Iets dat je achteraf toevoegt om het een be
 
 Zodra je een verhaal leest en het heeft een eigen icoontje, kan je vrij zeker zijn dat je met de levenssaga te maken hebt.
 
-![](levenssaga-story-icons.webp)
+![Icoontjes voor de afzonderlijke Levenssaga-verhalen](levenssaga-story-icons.webp)
 
 _Detail:_ deze lijnen hebben niet die variatie van dik<->dun. Het kost mij veel tijd om dit goed toe te passen, terwijl de icoontjes dermate klein/simpel zijn dat je het verschil praktisch niet ziet.
 
@@ -211,7 +211,7 @@ Ze zijn ietsje abstracter, want een "tijdperk" bevat natuurlijk oneindig veel ui
 
 Ze zijn minder prominent op de website, mede omdat ze pas zo laat ontstonden. Ze zullen prominenter aanwezig zijn op fysieke uitgaves.
 
-![](levenssaga-other-icons.webp)
+![Icoontjes voor de tijdperken en cycli](levenssaga-other-icons.webp)
 
 ## Decoraties
 
@@ -228,7 +228,7 @@ Dus ik koos voor het volgende:
 
 De golfjes stonden mooi rondom blokken, zolang ze een beetje vervaagd waren (en niet de aandacht vroegen):
 
-![](levenssaga-summary-golfjes.webp)
+![Vervaagde golfdecoratie rondom een tekstblok](levenssaga-summary-golfjes.webp)
 
 Ik heb een truc om de _randen_ van blokken makkelijk in elke vorm én elke kleur te snijden (op websites).
 
@@ -246,7 +246,7 @@ Dus je kan ontwerpen heel natuurlijk en levendig maken _puur_ door zorgvuldig om
 
 De decoratie een _ongoing process_. Immers kan ik altijd nieuwe decoraties verzinnen, of ze net een beetje bijschaven, of de lay-out van de website een beetje aanpassen. Dus dit is niet per se definitief, maar het is een goed begin.
 
-![](levenssaga-mask-decoratie.webp)
+![Bladeren als mask-image decoratie op de randen van blokken](levenssaga-mask-decoratie.webp)
 
 ## Header
 
@@ -264,7 +264,7 @@ Het moest wederom bij alle kleuren passen. Het moest simpel en abstract genoeg z
 
 Dit was de eerste poging. Alle kleuren, overgaand in elkaar, met daarvoor heel groot de letters van de levenssaga.
 
-![](levenssaga-header-v1.webp)
+![Eerste headerversie met alle kleuren en grote letters](levenssaga-header-v1.webp)
 
 Dit zag er niet uit.
 
@@ -288,7 +288,7 @@ Dus ik ontwierp de tijdlijn eerst als zo'n "mask-image" die deze hoogtepunten ui
 
 _Als dat er goed uitzag_, kon ik de tijdlijn uitbouwen tot een volwaardig plaatje.
 
-![](levenssaga-header-v2.webp)
+![Tijdlijn als mask-image met silhouetten van gebeurtenissen](levenssaga-header-v2.webp)
 
 ### Versie 3
 
@@ -298,7 +298,7 @@ Dus ik probeerde het ietsje te versimpelen en elk tijdperk één groot herkenbaa
 
 Daarnaast wilde ik echt iets van die "levensboom" of "routes" in de header tekenen, maar wat ik ook probeerde, het zag er onduidelijk en rommelig uit. Het idee van lijnen of vertakkingen werkte gewoon niet bij zo'n horizontale header met grotendeels ingekleurde icoontjes. Dat bewaarde ik dus voor de volledige header (zie laatste versie).
 
-![](levenssaga-header-v3-on-site.webp)
+![Vereenvoudigde tijdlijnheader op de website](levenssaga-header-v3-on-site.webp)
 
 ### Versie 4 (?)
 

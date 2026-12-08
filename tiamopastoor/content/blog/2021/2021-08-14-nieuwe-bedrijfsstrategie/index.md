@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h11-allesvoorkerstmisweg-result.webp) 
+![Cartoon over al je schoolwerk vóór Kerstmis wegwerken](h11-allesvoorkerstmisweg-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

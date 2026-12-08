@@ -23,9 +23,9 @@ Om het spel te spelen hoef je slechts enkele blaadjes te printen (en knippen), d
 Zie hieronder wat actiefoto's (klik om te vergroten):
 
 {{% image-gallery %}}
-![](wie-is-de-trol-3-result-scaled.webp)
-![](wie-is-de-trol-2-result-scaled.webp)
-![](wie-is-de-trol-1-result-scaled.webp)
+![Actiefoto van een potje Wie is de Trol?](wie-is-de-trol-3-result-scaled.webp)
+![Spelers met kaarten in de hand tijdens Wie is de Trol?](wie-is-de-trol-2-result-scaled.webp)
+![Actiefoto van het speelveld van Wie is de Trol?](wie-is-de-trol-1-result-scaled.webp)
 {{% /image-gallery %}}
 
 {{% remark %}}
@@ -38,7 +38,7 @@ Uiteindelijk besloot ik unieke kaarten te maken voor dit spel en daarmee alle op
 
 Hieronder een plaatje (uit de spelregels). Deze gebruikt de meest simpele opdracht uit de hele lijst om het idee uit te leggen.
 
-![](wie-is-de-trol-4-result.webp)
+![Voorbeeldopdracht uit de spelregels van Wie is de Trol?](wie-is-de-trol-4-result.webp)
 
 Als je afvalt (bij de executie) ben je niet volledig uit het spel, want dat zou saai zijn. (Zit je net tien minuten te spelen, ben je de rest van het uur gewoon compleet uit het spel.) In plaats daarvan krijg je enkele nadelen en handicaps waardoor je iets meer moeite moet doen om nog goed te spelen en de trol te ontmaskeren.
 

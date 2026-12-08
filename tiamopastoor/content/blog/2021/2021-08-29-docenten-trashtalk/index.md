@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h1-trashtalk-result.webp) 
+![Cartoon over docenten die trashtalk gebruiken](h1-trashtalk-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

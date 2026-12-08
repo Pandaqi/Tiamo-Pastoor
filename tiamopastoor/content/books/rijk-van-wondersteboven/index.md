@@ -58,10 +58,10 @@ This picture book was actually inspired by a **computer game** I made. Ironicall
 As always, below are a few pictures of the real book, in the wild, taken with my phone.
 
 {{% image-gallery %}}
-![](wondersteboven-1.webp)
-![](wondersteboven-2.webp)
-![](wondersteboven-3.webp)
-![](wondersteboven-4.webp)
+![Photo of the printed picture book The Kingdom of Topsy-Turvy](wondersteboven-1.webp)
+![Open page with pixel art from the picture book](wondersteboven-2.webp)
+![Another pixel art page in the physical book](wondersteboven-3.webp)
+![Close-up of pages from the pixel picture book](wondersteboven-4.webp)
 {{% /image-gallery %}}
 
 _Why blurry phone pictures?_ Well, picture books are short. You can always look at the first 10% online. If I add more sample pictures here, you already have half the book. On top of that, the automatic compression used by webshops sometimes distorts the pictures.

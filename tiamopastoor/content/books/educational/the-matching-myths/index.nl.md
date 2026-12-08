@@ -24,8 +24,8 @@ price:
 links: 
   - key: E-book / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/maths/the-matching-myths/
-  - key: E-book / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+  - key: "E-book (Bol.com)"
+    value: "https://www.bol.com/nl/nl/p/the-matching-myths-ebook/9300000263797911/"
   - key: E-book / Paperback (andere grote winkels)
     value: https://books2read.com/u/bOgllA
 

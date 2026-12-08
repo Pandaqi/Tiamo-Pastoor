@@ -51,10 +51,10 @@ Dit boek werd dermate goed dat iedereen mij aanspoorde om het uit te brengen. Zo
 Hieronder laat ik vier willekeurig gekozen pagina's zien uit het boek. (Online laat hij namelijk alleen de eerste pagina's zien in het inkijkexemplaar, maar die bevatten vooral uitleg over hoe het keuzeverhaal werkt. Dus dat helpt niemand echt.)
 
 {{% image-gallery %}}
-![](kat-van-sint-1.webp) 
-![](kat-van-sint-2.webp)
-![](kat-van-sint-3.webp)
-![](kat-van-sint-4.webp)
+![Voorbeeldpagina uit De Kat van Sinterklaas (1 van 4)](kat-van-sint-1.webp) 
+![Voorbeeldpagina uit De Kat van Sinterklaas (2 van 4)](kat-van-sint-2.webp)
+![Voorbeeldpagina uit De Kat van Sinterklaas (3 van 4)](kat-van-sint-3.webp)
+![Voorbeeldpagina uit De Kat van Sinterklaas (4 van 4)](kat-van-sint-4.webp)
 {{% /image-gallery %}}
 
 ### Veelgestelde vragen 
@@ -70,8 +70,8 @@ De enige opmerking die ik heb is dat soms ietwat onnauwkeurig afgesneden wordt. 
 Ik heb alles dubbel gecheckt, maar aan mijn aangeleverde manuscript ligt het niet. Dus ik heb het opgelost door zelf extra zorgvuldig zijn met plaatsing van belangrijke tekst en dergelijke.
 
 {{% image-gallery %}}
-![](kat-van-sint-copy-1.webp) 
-![](kat-van-sint-copy-2.webp)
-![](kat-van-sint-copy-3.webp)
-![](kat-van-sint-copy-4.webp)
+![Foto van het proefexemplaar van De Kat van Sinterklaas (1 van 4)](kat-van-sint-copy-1.webp) 
+![Foto van het proefexemplaar van De Kat van Sinterklaas (2 van 4)](kat-van-sint-copy-2.webp)
+![Foto van het proefexemplaar van De Kat van Sinterklaas (3 van 4)](kat-van-sint-copy-3.webp)
+![Foto van het proefexemplaar van De Kat van Sinterklaas (4 van 4)](kat-van-sint-copy-4.webp)
 {{% /image-gallery %}}

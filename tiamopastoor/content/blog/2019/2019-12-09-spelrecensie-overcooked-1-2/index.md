@@ -15,7 +15,7 @@ _Overcooked_ is een spel waarin je samen met je vrienden (of familie, of buren, 
 
 ... maar natuurlijk zijn het ook geen standaard keukens. In de ene keuken vinden aardbevingen plaats, een andere is helemaal van ijs, en weer een andere vliegt regelmatig in de fik. In sommige levels is het al lastig genoeg om _één_ bestelling succesvol af te leveren, laat staan de vele bestellingen die je nodig hebt om die begeerde 3 sterren te halen.
 
-![](ndhu-overcooked-1.webp)
+![Screenshot van een keuken in Overcooked met koks en bestellingen](ndhu-overcooked-1.webp)
 
 Het resultaat is dan ook een bijzonder, vernieuwend en vooral _heel erg leuk_ spel. Onlangs heb ik Overcooked 2 uitgespeeld (inclusief een deel van de uitbreidingen) samen met mijn zusje, en ik wil nog steeds een keer beter worden en Overcooked 1 kunnen uitspelen. (Ik wil bij de ruimte-levels komen! Laat mij bij de ruimte-levels komen!)
 
@@ -61,7 +61,7 @@ Wil je salade maken? Dan pak je een tomaat en een salade, je snijdt ze allebei, 
 
 Is de bestelling klaar? Gooi het op een bord en lever het af op de vaste afleverplek!
 
-![](ndhu-overcooked-3-result.webp)
+![Screenshot van een Overcooked-level met ingrediënten, pannen en een afleverplek](ndhu-overcooked-3-result.webp)
 
 Oftewel, het grootste deel van het spel ben je als een kip zonder kop door de keuken aan het rennen (je hebt zelfs een knopje om tijdelijk een "boost" te krijgen), terwijl je overal dingen oppakt en weer ergens anders neergooit.
 

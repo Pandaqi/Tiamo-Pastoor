@@ -11,7 +11,7 @@ Wie is de Mol is weer begonnen! En ook dit jaar zit er een app bij waarmee je pu
 
 Als wiskundige voel ik dan ook de verplichting om deze app te simuleren, en zo uit te vogelen wat (gemiddeld genomen) de beste strategie is om toe te passen. Ga ik op twee mensen stemmen? Ga ik altijd op drie mensen stemmen? Stem ik altijd op vier mensen, behalve voor de finale? We zullen het zien.
 
-![](naamlogo-verkleind-result.webp)
+![Naamlogo van Wie is de Mol](naamlogo-verkleind-result.webp)
 
 {{% update %}}
 Dit artikel is inmiddels enkele jaren oud. De app is ietsje anders inmiddels, dus dit onderzoek zal niet helemaal juist meer zijn.
@@ -37,7 +37,7 @@ Dus, strategie 1 is dat je altijd één persoon kiest, strategie 2 als je altijd
 
 De resultaten zijn als volgt:
 
-![](widm-eerste-poging.webp)
+![Grafiek van de eerste simulatie per strategie](widm-eerste-poging.webp)
 
 _Wat is dit?_
 
@@ -60,9 +60,9 @@ Dus, we beginnen nu met dezelfde strategieën, maar in de finale doet men iets a
 Dit zijn respectievelijk de resultaten:
 
 {{% image-gallery %}}
-![](widm-tweede-poging-1.webp)
-![](widm-tweede-poging-2.webp)
-![](widm-tweede-poging-3.webp)
+![Grafiek van de tweede poging met één kandidaat in de finale](widm-tweede-poging-1.webp)
+![Grafiek van de tweede poging met twee kandidaten in de finale](widm-tweede-poging-2.webp)
+![Grafiek van de tweede poging met drie kandidaten in de finale](widm-tweede-poging-3.webp)
 {{% /image-gallery %}}
 
 Het maakt eigenlijk nauwelijks verschil, waarom ik een beetje treurig ben 🙁
@@ -131,7 +131,7 @@ Als laatste wil ik dus de Monty Hall-strategie proberen. Als géén van jouw gek
 
 Zo! Dan nu eindelijk de resultaten van de Monty-Hall methode:
 
-![](widm-poging-4.webp)
+![Grafiek van de simulatie met de Monty Hall-strategie](widm-poging-4.webp)
 
 Jup, dat werkt :p Veel beter dan dit gaat het niet worden ben ik bang.
 

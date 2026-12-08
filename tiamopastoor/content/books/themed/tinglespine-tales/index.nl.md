@@ -25,7 +25,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/themed/halloween/tinglespine-tales/
   - key: Ebook / paperback / hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Tinglespine-Tales-Halloween-horror-stories-ebook/dp/B0HMWWRSP2"
   - key: Ebook / paperback (overige grote winkels)
     value: https://books2read.com/u/mVEnGl
 

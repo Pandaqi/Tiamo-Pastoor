@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-5.webp)
+![Cartoon: Fred probeert een boerderij maar ziet overal hooibalen met gezichten](freds-wilde-wereld-5.webp)

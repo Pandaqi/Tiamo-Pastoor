@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h10-schoolspelshow-result.webp) 
+![Cartoon over school als een spelshow met onzinvragen](h10-schoolspelshow-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

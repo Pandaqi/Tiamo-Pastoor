@@ -174,7 +174,7 @@ Nu kan ik na elke grote verandering alle tests runnen, die binnen een paar secon
 Terwijl ik bezig ben, maak ik graag al links en rechts grafieken. De _Nope_, _Kitten_ en _Play_ strategieën waren al (grotendeels) ingebouwd, de rest was totaal willekeurig (en "dom").
 
 {{% image-gallery %}}
- ![](first-test-combo-result.webp) ![](first-test-kitten-result.webp) ![](first-test-nope-result.webp) ![](first-test-play-result.webp) ![](first-test-victim-result.webp) 
+ ![Voorlopige grafiek: winst per combostrategie](first-test-combo-result.webp) ![Voorlopige grafiek: winst per kittenstrategie](first-test-kitten-result.webp) ![Voorlopige grafiek: winst per nopestrategie](first-test-nope-result.webp) ![Voorlopige grafiek: winst per speelstrategie](first-test-play-result.webp) ![Voorlopige grafiek: winst per slachtofferstrategie](first-test-victim-result.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we dan? 
@@ -193,7 +193,7 @@ Inmiddels zijn de _victim_ en _combo_ strategieën (en onderliggende mechanismes
 Daarom zijn zulke tussentijdse resultaten best handig.
 
 {{% image-gallery %}}
- ![](second-test-combo-result.webp) ![](second-test-kitten-result.webp) ![](second-test-nope-result.webp) ![](second-test-play-result.webp) ![](second-test-victim-result.webp) 
+ ![Tweede voorlopige grafiek: winst per combostrategie](second-test-combo-result.webp) ![Tweede voorlopige grafiek: winst per kittenstrategie](second-test-kitten-result.webp) ![Tweede voorlopige grafiek: winst per nopestrategie](second-test-nope-result.webp) ![Tweede voorlopige grafiek: winst per speelstrategie](second-test-play-result.webp) ![Tweede voorlopige grafiek: winst per slachtofferstrategie](second-test-victim-result.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we hier?
@@ -233,7 +233,7 @@ Dus die optie is geheel verdwenen uit de simulatie. Maakte toch al niet zoveel v
 
 ## De game loop
 
-Uiteindelijk werd de simulatie dermate complex dat ik een schets moest maken van de algemene gameplay loop. Deze deel ik hier ter verduidelijking van hoe alles samenwerkt in de simulatie.![](exploding-kittens-algorithm-sketches-result.webp) 
+Uiteindelijk werd de simulatie dermate complex dat ik een schets moest maken van de algemene gameplay loop. Deze deel ik hier ter verduidelijking van hoe alles samenwerkt in de simulatie.![Schets van de game loop van de simulatie](exploding-kittens-algorithm-sketches-result.webp) 
 
 Het moeilijkste deel was:
 
@@ -265,12 +265,12 @@ In de volgende plaatjes zoeken we dus steeds de grafiek die het _hoogste_ is: di
 _Klik op een plaatje om deze fullscreen te bekijken._
 
 {{% image-gallery %}}
- ![](final-answer-result.webp) ![](final-combo-pref-result.webp) ![](final-combo-result-1.webp) ![](final-combo-type-result-1.webp) ![](final-future-result.webp) ![](final-kitten-result.webp) ![](final-nope-custom-result.webp) ![](final-nope-defend-result.webp) ![](final-nope-result.webp) ![](final-play-result.webp) ![](final-victim-result.webp) 
+ ![Grafiek: winst per antwoordstrategie](final-answer-result.webp) ![Grafiek: winst per combinatievoorkeur](final-combo-pref-result.webp) ![Grafiek: winst per combostrategie](final-combo-result-1.webp) ![Grafiek: winst per kaarttype voor combinaties](final-combo-type-result-1.webp) ![Grafiek: winst per toekomststrategie](final-future-result.webp) ![Grafiek: winst per kittenstrategie](final-kitten-result.webp) ![Grafiek: winst per aangepaste nopestrategie](final-nope-custom-result.webp) ![Grafiek: winst per verdedigende nopestrategie](final-nope-defend-result.webp) ![Grafiek: winst per nopestrategie](final-nope-result.webp) ![Grafiek: winst per speelstrategie](final-play-result.webp) ![Grafiek: winst per slachtofferstrategie](final-victim-result.webp) 
 {{% /image-gallery %}} 
 
 ### Winnende strategie (combinatie)
 
-Vervolgens kunnen we dit dubbel checken door speler 0 al deze "beste strategieën" te geven (elk potje opnieuw) en de grafiek te maken _per speler_. We hopen dat speler 0 flink vaker wint dan de rest.![](fixed-strategy-per-player-check-result.webp) 
+Vervolgens kunnen we dit dubbel checken door speler 0 al deze "beste strategieën" te geven (elk potje opnieuw) en de grafiek te maken _per speler_. We hopen dat speler 0 flink vaker wint dan de rest.![Grafiek van winst per speler met de beste strategieen voor speler 0](fixed-strategy-per-player-check-result.webp) 
 
 Jup, dat is vrij overtuigend.
 
@@ -278,7 +278,7 @@ Ook zie je bijna altijd bij spellen dat de spelers rondom speler 0 (1 en 3) hier
 
 ### Beste startkaarten
 
-We slaan op met welke kaarten de winnende speler begon. Zo krijgen we een idee welke kaarten je graag wilt hebben vanaf het begin. Of zien we dat het niet uitmaakt.![](frequency-for-winner-per-starting-card-result.webp) 
+We slaan op met welke kaarten de winnende speler begon. Zo krijgen we een idee welke kaarten je graag wilt hebben vanaf het begin. Of zien we dat het niet uitmaakt.![Grafiek: hoe vaak de winnaar een bepaalde startkaart had](frequency-for-winner-per-starting-card-result.webp) 
 
 Ah, eindelijk iets interessants! 
 

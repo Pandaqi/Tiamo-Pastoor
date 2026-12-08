@@ -14,7 +14,7 @@ Het afgelopen jaar heb ik constant met haar gegrapt over hoe slecht het spel Lev
 
 Dus dat heb ik gedaan. Dit werd het bord. (Aan het einde staat een link om het bord en spelregels op volledige resolutie te downloaden!)
 
-![](speelbord-full.webp) 
+![Zelfgemaakt verbeterd Levensweg-bord](speelbord-full.webp) 
 
 Maar tijdens het maken, en het lezen van de échte regels, zijn er grappige dingen naar boven gekomen.
 

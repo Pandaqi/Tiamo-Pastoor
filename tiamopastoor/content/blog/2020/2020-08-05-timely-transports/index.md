@@ -30,7 +30,7 @@ Dus, voor dit eerste spel, koos ik voor een speelbord (_willekeurig gegenereerd_
 
 ## Dus, hoe werkt het spel?
 
-![](timely-transports-1-result.webp)
+![Foto van het speelbord van Timely Transports met fiches en smartphones](timely-transports-1-result.webp)
 
 In **Timely Transports** speelt iedereen een transportbedrijf in de jungle!  
   
@@ -62,15 +62,15 @@ Dit is het tweede onderdeel dat dit spel een hybride maakt: dit spel heeft geen 
 
 Hier, deze heb ik net gemaakt (3 spelers, zonder uitbreidingen):
 
-![](timely-transports-2-result.webp)
+![Willekeurig gegenereerd speelbord voor 3 spelers zonder uitbreidingen](timely-transports-2-result.webp)
 
 Of wat dacht je van deze (4 spelers, alle uitbreidingen):
 
-![](timely-transports-3-result.webp)
+![Willekeurig gegenereerd speelbord voor 4 spelers met alle uitbreidingen](timely-transports-3-result.webp)
 
 Ik heb zelfs een optie om het "printvriendelijk" te maken, zodat je in zwart-wit kan printen (en zo min mogelijk inkt gebruikt). Deze is voor 6 spelers:
 
-![](timely-transports-4-result.webp)
+![Printvriendelijke zwart-witversie van het speelbord voor 6 spelers](timely-transports-4-result.webp)
 
 Waarom is dit gaaf?
 

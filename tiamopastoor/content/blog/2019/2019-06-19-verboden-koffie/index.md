@@ -9,7 +9,7 @@ categories:
 ---
 Ik ben sinds kort begonnen aan een revalidatietraject. In dat gebouw hebben ze een koffiezetapparaat dat er als volgt uitziet:
 
-![](koffiezet-1.webp) 
+![Foto van het koffiezetapparaat met symbooltjes die op verbodsborden lijken](koffiezet-1.webp) 
 
 Wat is je eerste gedachte bij het zien van deze symbooltjes? Het is natuurlijk ...
 

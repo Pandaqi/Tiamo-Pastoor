@@ -36,7 +36,7 @@ Iedereen is op expeditie door de jungle en probeert **als eerste de stad El Dora
 
 Het bord bestaat uit een aantal zeshoeken (vol vakjes) die je aan elkaar legt tot een parcours. Iedereen begint naast elkaar aan de linkerkant, en de eerste persoon die z'n poppetje helemaal naar rechts heeft gekregen (op El Dorado) wint!
 
-![](imag0008-min-verkleind-result-1.webp)
+![Zeshoekige landschapstegels en pionnen van De Zoektocht naar El Dorado](imag0008-min-verkleind-result-1.webp)
 
 _Hoe verplaats je jouw poppetje?_ Nou, als je over water wilt, speel je een waterkaart uit je hand. Wil je door het bos? Speel de boskaart. Wil je door de steden? Je raadt het al: speel die kaart.
 
@@ -65,7 +65,7 @@ Dit is waarom het spel, in mijn ogen, bijna perfect is:
 
 *_Wat is een "racing" spel?_ Nee, het is niet een spel met raceauto's. Het betekent simpelweg dat je wint als je als _eerste_ op de eindbestemming komt. Dus het hele spel is een "race".
 
-![](imag0007-min-verkleind-result.webp)
+![Kaarten en markt van De Zoektocht naar El Dorado op tafel](imag0007-min-verkleind-result.webp)
 
 Ja, ik ben behoorlijk positief over het spel. Maar ik durf dit allemaal te zeggen, omdat ik alle vertrouwen heb dat dit spel bij jouw spelersgroep---wat voor spelers het ook moge zijn---op z'n minst een klein succesje is. Bij mij thuis wilden zelfs mensen die niet bepaald "de grootste fan" zijn van bordspellen, dit spel nog een keer spelen.
 
@@ -146,7 +146,7 @@ E√©n van de spelers was een "team" van twee. Ze waren constant aan het discussi√
 
 ### Vierspelers (met grotten uitbreiding)
 
-![](imag0004-min-verkleind-result.webp)
+![Spelbord van De Zoektocht naar El Dorado met de grottenuitbreiding](imag0004-min-verkleind-result.webp)
 
 De _grotten_ zijn een geweldige toevoeging. Zorgen voor net die extra boost die je soms nodig hebt, geven je eigenlijk altijd een goed gevoel. (Wat je krijgt is altijd goed, en je vindt later wel een moment waarop die speciale kracht PERFECT uitkomt.)
 

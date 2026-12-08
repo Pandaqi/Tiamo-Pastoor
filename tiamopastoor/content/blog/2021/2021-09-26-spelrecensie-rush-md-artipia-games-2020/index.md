@@ -40,7 +40,7 @@ Zo heb je de ingang van het ziekenhuis, waar je patiënten moet binnenlaten, en 
 
 Voor elke patiënt die precies de juiste behandeling heeft gekregen, krijg je punten. Maar voor elke patiënt die de verkeerde behandeling krijgt, of aan het einde van de ronde nog ligt te wachten op hulp, verslechtert diens situatie en gaat je reputatie eraan. (En als die persoon al "critical" was ... gaat hij dood. Wat, eh, ook niet best is voor je reputatie.)
 
-![](rush-md-in-action-result.webp) 
+![Foto van een potje Rush MD met zandlopers op het speelbord](rush-md-in-action-result.webp) 
 
 ## Wat maakt het goed?
 

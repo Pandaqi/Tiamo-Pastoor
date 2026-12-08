@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/physical/roundabout-rovers/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Roundabout-Rovers-Tiamo-Pastoor/dp/B0GPWF7H3X"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/mlVyRZ
 

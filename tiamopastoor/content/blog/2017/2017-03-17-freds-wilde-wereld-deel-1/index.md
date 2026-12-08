@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-1.webp)
+![Cartoon: Fred stelt zich voor naast een hangmat tussen twee bomen](freds-wilde-wereld-1.webp)

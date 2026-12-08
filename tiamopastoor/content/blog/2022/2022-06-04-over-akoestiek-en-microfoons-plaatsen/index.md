@@ -87,8 +87,8 @@ Ik wist het vooral _omdat mensen het online adviseerden_. Nu heb ik zelf de appa
 Een jaar geleden heb ik een geïmproviseerd geluidshokje gebouwd uit verhuisdozen, dekens en mijn aanzienlijke knuffelverzameling. Het was een gigantische verbetering, maar het is ook heel vervelend om in op te nemen. (Het is donker, veel te klein, niks past, en het geluid is wel héél doods, wat bijvoorbeeld goed inzingen ook moeilijker maakt.)
 
 {{% image-gallery %}}
-![](img-20220523-092915-859.webp) 
-![](img-20220523-092929-788.webp)
+![Het geïmproviseerde geluidshokje van verhuisdozen en dekens](img-20220523-092915-859.webp) 
+![Close-up van het geluidshokje met dekens en knuffels](img-20220523-092929-788.webp)
 {{% /image-gallery %}}
 
 Een bijkomend probleem is dat er _iets_ in mijn kamer is, en ik heb op dit moment geen idee wat of hoe, dat met één van mijn microfoons speelt en allerlei hoge pieptonen veroorzaakt. Dit gebeurt niet in andere kamers van het huis, daar werkt die microfoon perfect. (Voor deze test heb ik die microfoon niet gebruikt. Kan ook niet, want het gepiep gaat zo hard dat het veel overstemt en je helemaal gek wordt.)

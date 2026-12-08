@@ -13,15 +13,15 @@ Deze cartoons komen uit [Het Boek Tegen School][1]!
 
 ### Economie
 
-![](h11-samenvatting-economie-result.webp) 
+![Cartoon: samenvatting economie](h11-samenvatting-economie-result.webp) 
 
 ### Gym
 
-![](h11-samenvatting-gym-result.webp) 
+![Cartoon: samenvatting gym](h11-samenvatting-gym-result.webp) 
 
 ### Levensbeschouwing
 
-![](h11-samenvatting-levensbeschouwing-result.webp)
+![Cartoon: samenvatting levensbeschouwing](h11-samenvatting-levensbeschouwing-result.webp)
 
  [1]: /books/het-boek-tegen-school/
  [2]: h11-samenvatting-economie-result.webp

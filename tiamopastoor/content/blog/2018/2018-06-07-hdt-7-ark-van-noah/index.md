@@ -8,6 +8,6 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-7.webp)
+![Cartoon van Henk de Tijdreiziger op de ark van Noah](henk-de-tijdreiziger-7.webp)
 
 Ja, je spelt het eigenlijk als _nougat_, maar blijkbaar weet niemand dat. En ja, het konijn is de enige die alleen op de boot is, maar dat komt ... omdat hij die ander heeft opgegeten? (Nee, dat komt eigenlijk omdat er geen ruimte meer voor was, maar dat vertelt de tekenaar natuurlijk niet :p)

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h5-zoenen-result.webp) 
+![Cartoon: Lafaard in de Liefde](h5-zoenen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

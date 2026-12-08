@@ -24,11 +24,11 @@ Tenzij iemand een hele slechte pokerface heeft of zichzelf verraadt, zal een blu
 
 Dit is jammer, want de oneindige bluf kan wel degelijk voorkomen worden. Iedereen past automatisch in zijn hoofd de "mogelijkheden-analyse" toe, wat leidt tot varianten op het gevangenendilemma:
 
-![](banaanenaap.webp)
+![Beslissingsmatrix van het blufspel met Aap en Banaan](banaanenaap.webp)
 
 Maar, je kunt ook gewoon een andere strategie toepassen. Zoals, in enigszins simpele spellen of situaties, kun je de kansen uitrekenen dat iets gebeurt en zo uitkomen op je beste zet:
 
-![](banaanenaaptwee.webp)
+![Zelfde matrix met kansen van 10 en 90 procent](banaanenaaptwee.webp)
 
 Of, als je een spel vaak speelt, kun je stiekem bijhouden hoe vaak iemand op welke manier bluft, en zo binnen een aantal potjes iedereen er uit spelen. (Niet echt doen, dat is flauw.)
 

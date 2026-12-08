@@ -24,7 +24,7 @@ Ik ben op dit moment bezig met een computerspel. Het is een concept wat ik _jare
 
 Voor de geïnteresseerden: het is een puzzelspel met een zeshoekig grid. Elke beurt mag je ergens een torentje neerzetten die iets bijzonders doet, en je wint als je alle poppetjes in het level hebt verzameld. Zo, dat was de hele korte samenvatting. Hieronder een plaatje van het spel ten tijde van dit schrijven:
 
-![](nhdu-eureka-1-result.webp)
+![Screenshot van het zeshoekige puzzelspel in ontwikkeling](nhdu-eureka-1-result.webp)
 
 Waarom duurde het zo lang? Toen ik enkele maanden geleden met het spel begon, liep ik al snel tegen problemen aan. Ik wilde iets toevoegen, maar kon geen manier vinden. Ik was op zoek naar interessante levels, maar er kwam simpelweg niks in mij op. Ik wilde een nieuwe stijl leren en gebruiken ("pixel art"), maar ik had geen idee hoe ik dat zo snel kon leren.
 

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h8-gelukkigworden-result.webp) 
+![Cartoon: Gelukkig worden](h8-gelukkigworden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

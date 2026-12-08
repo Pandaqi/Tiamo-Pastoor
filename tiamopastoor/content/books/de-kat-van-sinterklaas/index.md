@@ -51,10 +51,10 @@ This book turned out so well that everyone urged me to publish it. That is how i
 Below I show four randomly chosen pages from the book. The online preview only shows the first pages, but those mostly explain how the choose-your-own-adventure story works. That does not really help anyone.
 
 {{% image-gallery %}}
-![](kat-van-sint-1.webp) 
-![](kat-van-sint-2.webp)
-![](kat-van-sint-3.webp)
-![](kat-van-sint-4.webp)
+![Sample page from The Cat of Sinterklaas (1 of 4)](kat-van-sint-1.webp) 
+![Sample page from The Cat of Sinterklaas (2 of 4)](kat-van-sint-2.webp)
+![Sample page from The Cat of Sinterklaas (3 of 4)](kat-van-sint-3.webp)
+![Sample page from The Cat of Sinterklaas (4 of 4)](kat-van-sint-4.webp)
 {{% /image-gallery %}}
 
 ### Frequently asked questions
@@ -70,8 +70,8 @@ My only comment is that the trimming is sometimes a little imprecise. Readers pr
 I checked everything twice, and the manuscript I supplied is not the cause. So I solved it by being extra careful with the placement of important text and similar elements.
 
 {{% image-gallery %}}
-![](kat-van-sint-copy-1.webp) 
-![](kat-van-sint-copy-2.webp)
-![](kat-van-sint-copy-3.webp)
-![](kat-van-sint-copy-4.webp)
+![Photo of the proof copy of The Cat of Sinterklaas (1 of 4)](kat-van-sint-copy-1.webp) 
+![Photo of the proof copy of The Cat of Sinterklaas (2 of 4)](kat-van-sint-copy-2.webp)
+![Photo of the proof copy of The Cat of Sinterklaas (3 of 4)](kat-van-sint-copy-3.webp)
+![Photo of the proof copy of The Cat of Sinterklaas (4 of 4)](kat-van-sint-copy-4.webp)
 {{% /image-gallery %}}

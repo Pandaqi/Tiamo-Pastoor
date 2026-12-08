@@ -91,7 +91,7 @@ Ik ben er nog niet helemaal tevreden over, maar het is de beste windvlaag die ik
 
 Dit is het eindresultaat:
 
-![](slingerende-schoten-naamlogo.webp)
+![Naamlogo Slingerende Schoten met roze letters op gerafeld papier en een windvlaag](slingerende-schoten-naamlogo.webp)
 
 Waarom is de tekst ineens roze? Nou, die wilde ik eerst donkerbruin maken (zoals typisch is bij Western spellen), maar door een fout maakte ik hem roze, en toen dacht ik: "hé, dat staat ook wel leuk"
 

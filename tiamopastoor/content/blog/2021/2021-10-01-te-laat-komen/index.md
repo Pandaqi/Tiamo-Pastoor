@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h3-telaatkomen-result.webp) 
+![Cartoon: Te laat komen](h3-telaatkomen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

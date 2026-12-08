@@ -198,8 +198,8 @@ Ik deed vaak mijn stemoefeningen terwijl ik deze serie keek. Daardoor heb ik reg
 Ik deel twee dingen die ik grappig vond.
 
 {{% image-gallery %}}
-![](funny-credits-merlin-2.webp)
-![](funny-credits-merlin.webp)
+![Screenshot van opvallende functietitels in de credits van Merlin](funny-credits-merlin-2.webp)
+![Screenshot van meer opvallende functietitels in de credits van Merlin](funny-credits-merlin.webp)
 {{% /image-gallery %}}
 
 Wat is de "grip"?! Sterker nog, het is zo'n belangrijke baan dat je een assistent nodig hebt! Moet je acteurs vasthouden terwijl ze een moeilijke stunt doen? Moet je de camera vasthouden met je superieure grip?

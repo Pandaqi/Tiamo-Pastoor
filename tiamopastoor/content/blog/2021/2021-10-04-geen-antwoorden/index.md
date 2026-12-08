@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h8-geenantwoorden-result.webp) 
+![Cartoon: Geen antwoorden](h8-geenantwoorden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

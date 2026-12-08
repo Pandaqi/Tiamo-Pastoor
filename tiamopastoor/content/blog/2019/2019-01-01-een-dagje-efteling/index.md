@@ -152,7 +152,7 @@ Ik dacht altijd dat je eerst naar de _Pandadroom_ moest, voordat je uiteindelijk
 
 Uiteindelijk heb ik dus twee lieve knuffeltjes gekocht. Die zullen aan mijn overvalle tas of sleutelbos worden toegevoegd :p
 
-![](plaatje-sleutelhangers-scaled-result.webp)
+![Twee gekochte WNF-knuffelsleutelhangers](plaatje-sleutelhangers-scaled-result.webp)
 
 ## De magie van de Efteling
 

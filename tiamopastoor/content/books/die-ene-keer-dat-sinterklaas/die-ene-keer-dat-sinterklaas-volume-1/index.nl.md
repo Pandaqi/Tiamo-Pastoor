@@ -1,7 +1,7 @@
 ---
 title: "Die ene keer dat Sinterklaas..."
 author: tiamopastoor
-date: 2026-11-15
+date: 2027-11-15
 thumb: die-ene-keer-dat-sinterklaas-header # @TODO
 
 progress: 100
@@ -20,12 +20,8 @@ price:
     value: 17.99
 
 links:
-  - key: Ebook / Paperback (Bol.com; Nederlandse boekenwinkels) # @TODO
-    value: "@TODO"
   - key: Ebook / PDF / Originele Bestanden (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/themed/sinterklaas/die-ene-keer-dat-sinterklaas/
-  - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
 
 logline: | 
   Een puzzelverhaal over Sinterlaas dat elk kind laat houden van lezen!

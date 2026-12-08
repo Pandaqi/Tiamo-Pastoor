@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-5.webp)
+![Cartoon: "Spar Wars" met Henk tussen parodieën op Star Wars-schepen](henk-de-tijdreiziger-5.webp)

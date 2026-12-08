@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h1-motivatiepizza-result.webp) 
+![Cartoon over pizza als motivatie om te leren](h1-motivatiepizza-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

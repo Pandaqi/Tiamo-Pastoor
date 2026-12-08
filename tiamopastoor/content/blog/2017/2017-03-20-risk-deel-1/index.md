@@ -41,7 +41,7 @@ Nee, het voordeel van het eerste gevecht is heel klein. Wat veel meer invloed he
 
 _Klopt deze uitspraak wel?_ Nou, dat kunnen we meteen even checken. Ik sla aan het eind van elke simulatie de beginpositie van de winnaar op. Vervolgens kijk ik bij elk gebied hoe vaak de _winnaar_ hier begon. Hoe vaker de winnaar in een gebied begint, hoe beter dat gebied schijnbaar is. (Je hebt hier inderdaad geen invloed op, maar je kunt dan wel meteen zien wie je het meeste moet lastigvallen aan het begin van het potje.)
 
-![](original-risk-board-game-map.webp)
+![Kaart van het bordspel Risk met alle gebieden](original-risk-board-game-map.webp)
 
 ## World Domination---De resultaten
 

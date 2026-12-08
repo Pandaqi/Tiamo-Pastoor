@@ -78,7 +78,7 @@ Ik deel de kaart niet standaard op de website, want hij verandert dus steeds, en
 
 Maar ik denk eigenlijk dat het geen gek idee is om bij elke cyclus de _huidige versie_ van de kaart eventjes te delen. 
 
-De kaart is dus niet "mooi", want hij is niet bedoeld om ergens weer te geven. Hij is functioneel. Ik koos een stijl die mijn oude gebroken laptop nog aankan, goed leesbaar is, en mij in staat stelt razendsnel dingen toe te voegen. (Je zal flink moeten inzoomen om veel dingen te kunnen lezen.)![](world-map-de-levenssaga-1.webp) 
+De kaart is dus niet "mooi", want hij is niet bedoeld om ergens weer te geven. Hij is functioneel. Ik koos een stijl die mijn oude gebroken laptop nog aankan, goed leesbaar is, en mij in staat stelt razendsnel dingen toe te voegen. (Je zal flink moeten inzoomen om veel dingen te kunnen lezen.)![Wereldkaart van De Levenssaga in de huidige versie](world-map-de-levenssaga-1.webp) 
 
 Je ontdekt veel als je de hele dag kaarten bekijkt en tekent. 
 

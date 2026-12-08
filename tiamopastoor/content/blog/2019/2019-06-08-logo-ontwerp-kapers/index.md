@@ -45,7 +45,7 @@ De achtergrond werd alsnog donkergroen, maar hè, je kunt niet alles hebben.
 
 Dit was één van de eerste compositieschetsen:
 
-![](logo-huisstijl-v3-0-result.webp) 
+![Eerste compositieschets van het Kapers-logo met blauw-geel kleurenschema](logo-huisstijl-v3-0-result.webp) 
 
 Er is een hele hoop mis met deze compositie, maar het gaat even om het kleurenschema. (Ja, dat zwarte kriebelding moet een luchtballon voorstellen :p Ik had mijn tekentablet even niet bij de hand en met je muis tekenen is niet ideaal.)
 
@@ -57,7 +57,7 @@ De titel van deze musical is vrij lang. Ik wist dus dat ik de tekst als een soor
 
 Het voordeel daarvan is dat je een duidelijke rechte lijn krijgt langs de tekst. Als ik de klif omdraaide, kon ik die ertegenaan plakken.
 
-![](logo-huisstijl-v2-1-result.webp)
+![Schets waarin de klif als herkenbaar logo-element tegen de titeltekst staat](logo-huisstijl-v2-1-result.webp)
 
 Als je iets ontwerpt, zoek je vaak naar één of twee hele simpele elementen die uniek en herkenbaar zijn. Denk bijvoorbeeld aan YouTube: hun logo is niks anders dan een driehoekje in een rode rechthoek, maar als je iets ziet wat ook maar enigszins daarop lijkt, denk je meteen aan YouTube.
 
@@ -73,7 +73,7 @@ Maar in dit geval ... ik vond het maar vervelend. De tekst was moeilijk te lezen
 
 Toen dacht ik: "hé, wacht eens even, ik heb een favoriet lettertype dat alleen maar hoofdletters doet!" Dit lettertype heet CUBANO en maakte het plaatje meteen een heel stuk beter.
 
-![](logo-huisstijl-v4-0-result.webp)
+![Logo in het Cubano-hoofdletterlettertype met groene golven](logo-huisstijl-v4-0-result.webp)
 
 (Hé, de golven zijn terug. Ik probeerde ze groen te maken, maar dat zag er vooral uit alsof het water vol zat met schimmel. Of dat het een giftig moeras moest voorstellen. Dat was op zich wel te verwachten.)
 
@@ -89,7 +89,7 @@ _Opmerking:_ voor als het nog niet duidelijk was, dat zwarte poppetje dat van de
 
 Ik merkte steeds meer hoe moeilijk mijn idee was. Het lettertype dat ik zocht moest speels zijn, maar nog steeds redelijk strak, anders paste het niet binnen het ontwerp. Daar zijn er niet veel van. Dit was het beste wat ik vond:
 
-![](logo-huisstijl-v4-2-result.webp)
+![Variant met een dunner, speelser lettertype en veel witruimte rechts](logo-huisstijl-v4-2-result.webp)
 
 Niet slecht, zeker niet slecht. Ik heb nu veel ruimte over aan de rechterkant, maar dat vind ik eigenlijk wel prima. (Je krijgt altijd de neiging om die ruimte op te vullen, maar dat hoeft helemaal niet en ga ik waarschijnlijk niet doen.)
 
@@ -111,7 +111,7 @@ In het plaatje hierboven is het resultaat niet geweldig. Het lettertype heeft al
 
 Dit was hoe ik probeerde een betere "A" te krijgen met de diamant:
 
-![](logo-huisstijl-v4-3-result.webp)
+![Poging om de tijdsdiamant in de letter A van de titel te verwerken](logo-huisstijl-v4-3-result.webp)
 
 Zeker niet perfect, maar wel veelbelovend. (De streepjes moeten sowieso iets dikker. Misschien kan ik die streepjes de "armen" maken van een poppetje dat daaronder, achter de "N", staat?)
 
@@ -122,7 +122,7 @@ Op dit moment herinnerde ik me ineens mijn plan om eenzaamheid te laten zien. Ik
 
 Ik maakte snel onderstaande schets. Daarna gaf ik het op voor vandaag. Ik ging wel verder als ik mijn tekentablet had en geen luchtballonnen tekende alsof het mislukte lolly's waren :p
 
-![](logo-huisstijl-v4-4-result.webp)
+![Schets met twee figuurtjes die de diamant omhoog houden en rechts een luchtballon](logo-huisstijl-v4-4-result.webp)
 
 (Die mensen die de diamant "omhoog houden" moeten misschien ogen krijgen, anders is het niet helemaal duidelijk. Verder vind ik het wel een leuk idee, met de N lijkt het namelijk net alsof de twee poppetjes elkaars hand vasthebben. En het past bij het verhaal ... )
 
@@ -170,7 +170,7 @@ Daarnaast heb ik ongelofelijk lopen worstelen met de diamant. Hij paste nergens 
 
 Dit was het resultaat:
 
-![](kapers-logo-huisstijl-v6-result.webp) 
+![Tussenversie van het logo met grotere letteropeningen en houttextuur](kapers-logo-huisstijl-v6-result.webp) 
 
 Ik vind het mooi worden 🙂 (De openingen zal ik waarschijnlijk nog wat aanpassen, misschien iets kleiner maken, want ik heb nu snel het lettertype veranderd om te kijken of het nog leesbaar was.)
 
@@ -196,7 +196,7 @@ Dus ik deed nog wat finishing touches (zoals een donkere afloop aan de rand en e
 
 ## Het eindresultaat
 
-![](kapers-logo-huisstijl-v7-1-result.webp) 
+![Eindresultaat van het logo voor de musical Kapers van de Eenzame Kust](kapers-logo-huisstijl-v7-1-result.webp) 
 
 Is dit een geweldige poster/logo? Mwah. Ik denk dat het veel beter en strakker kan. Zo is er niet echt een balans/patroon voor de kleur "blauw", kon ik het natuurthema dus nergens kwijt (ik wilde echt heel graag palmbomen!), weet ik niet of de persoon die aan de klif hangt (de ... cliffhanger) genoeg is uitgewerkt, en twijfel ik of sommige silhouetten niet meer storend dan helpend zijn.
 

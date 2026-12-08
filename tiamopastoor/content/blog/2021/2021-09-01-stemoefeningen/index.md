@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h9-operabelediging-result.webp) 
+![Cartoon over stemoefeningen die klinken als een belediging van de opera](h9-operabelediging-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

@@ -31,7 +31,7 @@ Zo begon ik met zogenaamde "HTML5 Games" maken. (HTML is de opmaaktaal voor webs
 
 Ik gooide het op een gratis website en gaf het de naam "Bester Games". 
 
-![](bester-games-1.webp) 
+![Screenshot van de homepage van Bester Games](bester-games-1.webp) 
 
 Wat betekent dat? Helemaal niks. 
 
@@ -43,7 +43,7 @@ Jup, ik had nog niet het nut geleerd van simpele en korte URLs. En je raadt het 
 
 Maar gek genoeg bezochten de meesten het spel en was het een paar dagen heel hip om te proberen de---houd je stoel vast---_5 levels_ te verslaan. Zo hip zelfs dat ik snel een vriend vroeg om een draak te schetsen, zodat ik een zesde level kon maken met een draak.
 
-![](bester-games-2.webp) 
+![Screenshot van het level met de getekende draak](bester-games-2.webp) 
 
 Nou, met dat succes in mijn handen besloot ik de website uit te breiden. Zo heb ik een paar jaar lang allemaal "HTML5 Games" gemaakt en op die website verzameld ... om toen weer te stoppen.
 
@@ -79,7 +79,7 @@ Neem dat "pizzaspel": je bent een poppetje, je kan lopen, je zwaartekracht omdra
 
 Of mijn "bomberman"-kloon: Loop rond, plaats bommen, probeer de betere powerups te onthullen (en pakken) en je tegenstander te vangen in één van je explosies.
 
-![](bester-games-4.webp) 
+![Screenshot van de Bomberman-kloon van Bester Games](bester-games-4.webp) 
 
 Of mijn "sumo slam"-kloon: je bent sumoworstelaars op een ronde arena, als je tegen iemand aanbotst beuk je diegene hard aan de kant, blijf als laatste over op het veld.
 
@@ -93,7 +93,7 @@ Zelfs nu word ik nog regelmatig door vrienden of familie herinnerd aan die spell
 
 Sterker nog, de reden waarom ik dit schrijf is omdat de afgelopen paar dagen dit _drie keer is gebeurd_. Mijn zus zei bijvoorbeeld (ik parafraseer): "hey, kun je niet een betere versie maken van dat sumoworstelspel? Dat is simpel en hartstikke grappig." En toen ik dat hoorde wist ik gewoon meteen: _ja, dat zou geweldig werken!_
 
-![](bester-games-3.webp) 
+![Screenshot van het sumoworstelspel van Bester Games](bester-games-3.webp) 
 
 Leuke, gezamenlijke ervaringen blijven bij en maken indruk. Maar met elke speler die je toevoegt, verhoog je de kans op onduidelijkheid. Dus met 2 spelers, moet het spel eigenlijk dubbel zo simpel zijn. Met 4 spelers, moet je spel vier keer zo simpel zijn als je denkt :p
 

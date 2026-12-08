@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h8-eigencomputerzaak-result.webp) 
+![Cartoon: Niks zonder diploma](h8-eigencomputerzaak-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

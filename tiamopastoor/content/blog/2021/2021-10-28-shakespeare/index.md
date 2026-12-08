@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h4-shakespeare-result.webp) 
+![Cartoon: Shakespeare](h4-shakespeare-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

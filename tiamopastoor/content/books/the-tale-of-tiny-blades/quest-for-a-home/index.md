@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/themed/arthurian-legends/the-tale-of-tiny-blades-1/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/dp/B0GPHXVJWC"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/3n0qNP
 

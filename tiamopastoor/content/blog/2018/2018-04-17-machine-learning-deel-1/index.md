@@ -41,7 +41,7 @@ Met behulp van **neurale netwerken** en **evolutie**!
 
 Elke computerspeler maakt zijn beslissingen aan de hand van zijn persoonlijke neurale netwerk. Het heet een neuraal netwerk omdat het een simpele weergave is van het menselijk brein, en het helpt ook om er zo over na te denken. Net als in ons brein, maken we een stel neuronen, waartussen signalen worden afgevuurd (of juist niet). (We zeggen ook wel dat een neuron _activeert_ of _oplicht_ als deze een signaal afvuurt.)
 
-![](machine-learning-transparent-01-1.webp) 
+![Diagram van een neuraal netwerk met input-, tussen- en outputlaag](machine-learning-transparent-01-1.webp) 
 
 Oftewel, zo'n netwerk is gevuld met computerversies van "neuronen". Deze krijgen de signalen binnen, voeren een berekening uit, en sturen vervolgens een nieuw signaal verder. Dit is machine learning in een notendop: de computer leert zichzelf _welke berekening hij moet uitvoeren bij elke neuron._
 
@@ -92,7 +92,7 @@ Het voortplanten zelf gaat dan als volgt:
 
 Nu heb je een geheel nieuw netwerk (de "baby" van de twee ouders) om de populatie mee aan te vullen.
 
-![](machine-learning-voortplanting-02.webp) 
+![Diagram van crossover en mutatie tussen twee neurale netwerken](machine-learning-voortplanting-02.webp) 
 
 **Opmerking:** in eerdere code betekende een mutatie dat ik één getal _compleet veranderde_. Ik verving een gewicht of bias door een willekeurig nieuw getal. Zoals je verwacht: dat werkte niet. Het is ook niet realistisch. Als een kind een bepaalde mutatie heeft, dan is niet ineens de helft van zijn DNA compleet anders dan dat van de ouders. Nee, dan is één specifiek gen veranderd.
 

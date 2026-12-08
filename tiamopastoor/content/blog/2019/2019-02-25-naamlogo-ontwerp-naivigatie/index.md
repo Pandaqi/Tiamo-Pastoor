@@ -23,14 +23,14 @@ Na lang titels verzinnen koos ik uiteindelijk voor: "Naïvigatie". Een combinati
 
 Het spel bestaat vooral uit wegen en routes. Alle ontwerpen voor de andere kaarten waren dan ook vrij rechthoekig en strak. Zodoende koos ik voor een modern, rechthoekig, sans-serif lettertype als basis. (Dit lettertype heet _Proxima Nova_ en is heel fijn.)
 
-![](naivigation-logo-alleentekst.webp
+![De spelnaam Naïvigatie in het lettertype Proxima Nova](naivigation-logo-alleentekst.webp
 
 ## Stap 2: Een goede basis
 
 
 Met alleen deze letters kun je al heel veel. Je hoeft de letters bijvoorbeeld niet netjes op een lijn te zetten. Kijk maar eens naar het logo hieronder (van het spel "Lost Cities").
 
-![](lost-cities-het-kaartspel.webp)
+![Naamlogo van het spel Lost Cities met speels verspringende letters](lost-cities-het-kaartspel.webp)
 
 Als je een hele tekst lang de letters zo op en neer doet, wordt iedereen gillend gek. Maar voor zo'n naamlogo werkt het heel goed. Het geeft het iets dynamisch, speels, interactiefs.
 
@@ -42,7 +42,7 @@ Mijn oog zag de mogelijkheid om van de "v" een brug te maken. (Dat soort visuele
 
 Dit gaf het volgende resultaat:
 
-![](naivigation-logo-01.webp)
+![Naamlogo waarbij de letters wegen zijn met alle vier terreintypes](naivigation-logo-01.webp)
 
 ## Stap 3: Versiersels & Leesbaarheid
 
@@ -62,7 +62,7 @@ Het is nog niet perfect. Maar deze eerste poging was een experiment, en dat expe
 
 Ten derde realiseerde ik dat ik eigenlijk weinig variatie had in de tekeningen van dit spel. Nog erger: de symbooltjes die ik wél had, was ik vergeten te gebruiken in het logo. (Zo had ik een papieren vliegtuigje getekend voor de actiekaarten. Zoiets kan ik makkelijk ergens in het logo verstoppen, zonder de leesbaarheid te verminderen.)
 
-![](naivigation-logo-v2-01.webp) 
+![Naamlogo met extra auto's en paden in de bergen](naivigation-logo-v2-01.webp) 
 
 Het logo wordt nu wel steeds drukker. De letters verdwijnen een beetje achter de versierseltjes. Hoe lossen we dit op? Ik heb geen idee. Ik heb nog nooit zoveel gestoeid met een ontwerp. (Het helpt ook niet dat dit zo'n beetje de eerste keer was dat ik zo'n naamlogo ontwierp.)
 
@@ -78,9 +78,9 @@ Hieronder staat het logo "in zijn volste vorm" (met alle verbeteringen uit de vo
 
 (Ik probeerde ook een logo met een witte rand om de letters. Dit verhoogde de leesbaarheid, zeker op kleine grootte, maar ik kon het niet mooi verbinden met de andere elementen. Op diezelfde manier lukte het mij niet om de letters meer schaduwen en highlights te geven, terwijl het nog steeds op wegen leken. Dus toen heb ik de letters dikker gemaakt en nog meer perspectief gegeven.)
 
-![](naivigation-logo-v3-01.webp)
+![Naamlogo in zijn volste vorm met alle versiersels](naivigation-logo-v3-01.webp)
 
-![](naivigation-logo-v3-white-outlines.webp)
+![Variant van het naamlogo met witte randen om de letters](naivigation-logo-v3-white-outlines.webp)
 
 Maar is het leesbaar? Ik zoom in, ik zoom uit, ik gooi het logo op verschillende achtergronden, ik kijk weg en dan heel snel terug, en ik concludeer: het kan beter. Dus ik verander elementen totdat leesbaarheid voorop staat, in plaats van drukte of visuele trucjes.
 
@@ -95,7 +95,7 @@ Dit waren de laatste veranderingen:
 
 Uiteindelijk was dit het logo dat ik op de spelregels heb gestopt:
 
-![](naivigation-logo-v4-01.webp) 
+![Het uiteindelijke Naïvigatie-naamlogo voor de spelregels](naivigation-logo-v4-01.webp) 
 
 Natuurlijk is het niet perfect, maar ik vind het meer dan goed genoeg voor een zelfgemaakt bordspel!
 

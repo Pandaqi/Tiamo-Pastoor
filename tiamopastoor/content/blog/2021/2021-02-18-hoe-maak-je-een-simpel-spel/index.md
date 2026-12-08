@@ -90,7 +90,7 @@ Als ik jou vertel dat je 5 mogelijke acties kunt doen tijdens je beurt, is de ka
 Het spel _Pandemic_ wordt doorgaans gezien als een makkelijk en simpel familiespel. Dat terwijl je soms wel 8 verschillende dingen kunt doen tijdens je beurt! (Ligt er ook aan welke rol je hebt en welke versie je speelt.) Hoe blijft het spel simpel? Nou, iedere speler krijgt een klein kaartje waarop alle acties staan. Elke actie heeft een plaatje ter verduidelijking en de meeste zijn een one-liner.
 {{% /example %}}
 
-![](simpel-spel-1-result.webp)
+![Speelbord met daarop alle acties die je per beurt kunt doen](simpel-spel-1-result.webp)
 
 Natuurlijk ziet hier ook een limiet aan. Met 10 unieke acties ga je meestal niet wegkomen, en dat moet je ook helemaal niet willen. Doorgaans is het getal 3 of 5 een goede limiet voor _alles_: acties, grondstoffen, unieke kaartsoorten, unieke locaties op het bord, etc.
 
@@ -154,7 +154,7 @@ Het spel _De Legende van Andor_ werkt volgens zo'n "quick start" principe. Het h
 Omdat wij alleen een korte, incomplete samenvatting van de regels krijgen, was het moeilijk om het gehele plaatje te krijgen. Omdat wij blind de uitgeschreven stappen volgden, waren we ook blind toen de eerste ronde voorbij was en we op eigen houtje verder moesten spelen. Pas toen ik een tweede potje speelde en zelf de gehele regels doorlas, besefte ik dat het spel eigenlijk anders werkte en een hele andere insteek had. En best simpel was.
 {{% /example %}}
 
-![](simpel-spel-4-result.webp)
+![Voorbeeld van een beknopte quick start-uitleg bij een bordspel](simpel-spel-4-result.webp)
 
 In plaats daarvan raad ik het volgende aan: _bijlages_ en _inklappen._
 
@@ -196,7 +196,7 @@ Je kunt dan ook wel voorstellen dat ik mijn gezin nauwelijks kan overhalen om sp
 Onlangs gebeurde dit bij _De Zoektocht naar El Dorado_. Mijn gezin had alleen de voorkant van de doos gezien, en de naam van het spel gehoord, en maakten meteen de aanname "oh weer zo'n spel waarbij je territorium moet veroveren ofzo". Pas toen ik hen, met tegenzin, eventjes kon _uitleggen_ wat het spel was en hoe het eruit zag, waren ze zo van "oh, wacht, dat is een stuk leuker dan ik dacht" (En toen pas besefte ik waarom ze zo tegenwerkten bij het aankopen van het spel :p)
 {{% /example %}}
 
-![](simpel-spel-5-result.webp)
+![Foto van het bordspel De Zoektocht naar El Dorado](simpel-spel-5-result.webp)
 
 Nu is de vraag natuurlijk: _hoe maak je een bordspel sexy?_ (Het antwoord is overduidelijk niet om het gehalte kleding op alle personages in je tekeningen maar te verlagen. Dat hele "sexy" gebeuren is meer een metafoor.)
 
@@ -282,7 +282,7 @@ Stel je voor dat je het thema weghaalt. Dan krijg je vier ingewikkelde fases, wa
 
 Mijn voorbeeld hierboven komt van het spel _Kitchen Rush_. Het interessante hier is dat de allereerste editie een _enorm lelijk_ visueel ontwerp had. Toen ik dat zag, verloor ik alle hoop in de kwaliteit van het spel. Toen hebben ze even later een _revised edition_ uitgebracht met veel betere graphics en thematische integratie, zónder regels te veranderen, en meteen was iedereen (zowel ik als mijn gezin) veel enthousiaster over het spel. Tevens speelde het natuurlijk makkelijker.
 
-![](simpel-spel-6-result.webp)
+![Foto van de onderdelen van het bordspel Kitchen Rush](simpel-spel-6-result.webp)
 
 ![Nieuwe versie](simpel-spel-7-result.webp)
 

@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-2.webp)
+![Cartoon: Henk in de woestijn, want de piramide blijkt een pyramythe](henk-de-tijdreiziger-2.webp)

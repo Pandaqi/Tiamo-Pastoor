@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h6-caviaoverleden-result.webp) 
+![Cartoon: Cijferobsessie](h6-caviaoverleden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

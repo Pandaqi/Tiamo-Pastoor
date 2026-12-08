@@ -16,13 +16,13 @@ Deze heet [Starry Skylines][1] (klik om de officiële pagina te bezoeken) en dra
 
 Hier is een GIF die (bijna) alle regels uitlegt:
 
-![](starry-skylines-explainer.webp)
+![GIF die bijna alle regels van Starry Skylines uitlegt](starry-skylines-explainer.webp)
 
 Ik raad je ten zeerste aan om de officiële pagina te bezoeken en het spel uit te proberen! Enkele mensen waarmee ik het heb gespeeld noemden dit als hun favoriet (uit alle spellen die ik tot nog toe heb gemaakt), en ik ben vrij zeker dat dit de mooiste website is voor een spel die ik ooit heb gemaakt.
 
 Hier is een plaatje van enkele potjes en hoe het papier er aan het einde uitzag:
 
-![](starry-skylines-1-result.webp)
+![Foto van uitgespeelde potjes Starry Skylines op papier](starry-skylines-1-result.webp)
 
 Het is uiteindelijk een heel simpel en toegankelijk spel geworden (de video hierboven legt letterlijk bijna alles uit), dat toch uitdagend is en altijd anders.
 

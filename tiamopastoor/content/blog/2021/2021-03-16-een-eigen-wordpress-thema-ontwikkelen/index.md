@@ -124,7 +124,7 @@ Ook zal dit bestand vrij _lang_ worden na verloop van tijd, dus zorg voor een go
 
 De meeste webpagina's hebben de volgende structuur: een **header**, **footer, sidebar** en natuurlijk de inhoud.
 
-![](headerfooterstructuur-result.webp) 
+![Schematische weergave van header, footer, sidebar en inhoud van een webpagina](headerfooterstructuur-result.webp) 
 
 De _header_ zal helemaal bovenaan elke pagina verschijnen. Het bevat doorgaans de websitenaam en het menu. Misschien een logo en een mooi plaatje, misschien _social media_ knopjes of iets anders dat je op elke pagina prominent wilt laten zien.
 

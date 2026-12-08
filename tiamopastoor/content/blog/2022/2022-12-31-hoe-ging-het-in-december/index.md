@@ -35,10 +35,10 @@ Zoals ik had verwacht, werkt dit goed voor mij. Binnen een paar dagen is je spel
 Weet je wat? Ik moet eigenlijk wat plaatjes/filmpjes delen. Dat werkt natuurlijk veel beter als je over spellen praat.
 
 {{% image-gallery %}}
-![](chickensong-sketch-multiplayer.webp) 
-![](chickensong-sketch-singleplayer.webp) 
-![](spike-zone-in-action.webp) 
-![](firefly-dungeon-mockup.webp)
+![Schets van de multiplayermodus van ChickenSong](chickensong-sketch-multiplayer.webp) 
+![Schets van de singleplayermodus van ChickenSong](chickensong-sketch-singleplayer.webp) 
+![Screenshot van Spike Zone in actie](spike-zone-in-action.webp) 
+![Mockup van de Firefly-dungeon](firefly-dungeon-mockup.webp)
 {{% /image-gallery %}}
 
 Daarnaast ben ik _nog steeds_ die tutorial website aan het overzetten. Maar zoals je merkt, doe ik dit ter afwisseling van andere projecten, anders word je helemaal gek van al dat knippen-plakken (en dingen andere namen geven). De nieuwe versie is ook allang online op [Pandaqi Tutorials][1], het mist alleen grote delen van de inhoud.

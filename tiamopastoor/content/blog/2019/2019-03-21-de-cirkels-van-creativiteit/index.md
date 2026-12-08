@@ -86,7 +86,7 @@ Stel jij bent een punt op een blaadje. Jouw huidige toestand, met je huidige vaa
 
 En stel nu dat jij één of meerdere toekomstdromen hebt. Je wilt "iets met communicatie" doen. Je houdt van tekenen, maar weet niet precies waar je naartoe wilt. Deze dromen kunnen we ook op het blaadje zetten als een "gebied" van mogelijke dromen.
 
-![](cirkels_van_creativititeit_1)
+![Diagram: huidige vaardigheden in het midden en toekomstdromen als gebied eromheen](cirkels_van_creativititeit_1)
 
 Nu is de vraag: hoe groei je naar die toekomstdromen toe?
 
@@ -94,19 +94,19 @@ Je kunt proberen om een rechte lijn te trekken naar een specifieke droom. Je kom
 
 Je doet je best voor je dromen en komt uiteindelijk vrij rechttoe rechtaan bij je eindpunt:
 
-![](cirkels_van_creativititeit_2)
+![Diagram: rechte lijn van het midden naar één specifieke droom](cirkels_van_creativititeit_2)
 
 Maar, wat blijkt nu? Je vindt het helemaal niet leuk! Je wil niet je hele leven vogelportretten schilderen. Je bent erachter gekomen dat er andere stijlen, technieken, onderwerpen zijn die je meer interesseren. Ook het hele _social media_ gebeuren laat je koud. Je komt erachter dat je meer een "face-to-face" persoon bent en in het echt wilt communiceren.
 
 Je komt erachter dat je _eigenlijke_ dromen op een andere plek staan (zie de rode punten):
 
-![](cirkels_van_creativititeit_3)
+![Diagram: de gekozen droom blijkt verkeerd, de echte dromen staan elders als rode punten](cirkels_van_creativititeit_3)
 
 Je hebt slechts die twee dunne lijntjes aan vaardigheden, dus je kunt niet een paar kleine dingen veranderen om bij je nieuwe droom te komen. Je moet weer van voren af aan beginnen en een nieuwe lijn opbouwen.
 
 _Waarom kun je niet gewoon van het eindpunt van deze lijn naar de nieuwe droom lopen_? Onthoudt dat deze lijnen een opsomming van vaardigheden voorstellen. Je hebt de basisvaardigheden nodig om steeds beter en gespecialiseerder te worden. Als je zomaar een nieuwe lijn trekt, doe je alsof je een expert in iets kan worden zonder ooit ervaring op te bouwen of de basis te kennen. (Alsof je een professionele chef-kok bent die nooit het verschil tussen wortels en aardappelen heeft geleerd.)
 
-![](cirkels_van_creativititeit_4)
+![Diagram: twee losse vaardigheidslijnen kunnen niet bij de nieuwe droom komen](cirkels_van_creativititeit_4)
 
 ## Cirkels
 
@@ -118,23 +118,23 @@ Laten we teruggaan naar het vorige plaatje. In plaats van dat we een rechte lijn
 
 We weten dat we iets met tekenen willen doen, maar wat? We kopen een paar compleet verschillende boeken en beginnen te lezen. We proberen een paar kleine, simpele projecten in verschillende stijlen om te kijken of het wat is. We bouwen een klein beetje kennis en ervaring op in veel verschillende facetten van "tekenen".
 
-![](cirkels_van_creativititeit_5)
+![Diagram: eerste cirkel van vaardigheden groeit in alle richtingen](cirkels_van_creativititeit_5)
 
 We zijn nog niet zo ver, dat moet ik toegeven, maar na de eerste cirkel kunnen we een tweede cirkel maken. We kiezen een iets groter project. We lezen iets meer diepgaande boeken, of proberen iets wat buiten onze huidige comfort zone ligt.
 
 Natuurlijk gaan sommige dingen in latere fases afvallen. Van sommige dingen weet je zeker dat je er niks mee wil (of kan) doen. Dit kunnen we laten zien door een dipje (of "cut") in de cirkel te maken.
 
-![](cirkels_van_creativititeit_6)
+![Diagram: tweede cirkel met een inkeping waar een richting afvalt](cirkels_van_creativititeit_6)
 
 Na die tweede cirkel komt de derde cirkel. Na de derde de vierde. Dit proces gaat almaar door, totdat we onze vaardigheden hebben uitgegroeid tot een veel grotere cirkel.
 
 En, zoals je ziet, raakt deze grote cirkel om ons heen nu _het hele gebied "tekenen"_ en _het hele gebied "communicatie"_.
 
-![](cirkels_van_creativititeit_7)
+![Diagram: de grote cirkel omvat de gebieden tekenen en communicatie](cirkels_van_creativititeit_7)
 
 We hoeven niet meer te kiezen! We kunnen met deze vaardigheden _op elke mogelijke manier_ naar _elke mogelijke toekomstdroom_ wandelen. De eigenlijke toekomstdromen, wederom weergegeven met de rode punten, zijn nu automatisch bereikbaar. We hoefden niet tien jaar daarvoor al helemaal zeker te zijn over wat we wilden. We hebben geen enkele tijd verspild. En als de eigenlijke toekomstdromen op een compleet andere plek hadden gestaan, was dat ook geen enkel probleem geweest.
 
-![](cirkels_van_creativititeit_8)
+![Diagram: vanuit de grote cirkel zijn alle toekomstdromen bereikbaar](cirkels_van_creativititeit_8)
 
 ## De 80/20 regel
 

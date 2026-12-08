@@ -23,7 +23,7 @@ Het is een "One Paper Game": om te spelen heb je slechts een leeg papier + penne
 
 Je krijgt een kaart met vakjes. Op één van die vakjes is stiekem een schat verstopt. Gelukkig zijn er hints die ernaartoe leiden ... maar die zijn verspreid over de spelers.
 
-![](ndhu-map-example.webp) 
+![Voorbeeldkaart met vakjes voor het raadselspel](ndhu-map-example.webp) 
 
 Ontdek welke hints de anderen vasthebben, zodat je als eerste dat ene vakje kan vinden!
 
@@ -35,7 +35,7 @@ Als je dit slim doet, en goed verder nadenkt, kan je zo een steeds beter idee kr
 
 ## Wat is er nieuw? 
 
-![](ndhu-hint-examples.webp)
+![Voorbeelden van hints bij het raadselspel](ndhu-hint-examples.webp)
 
 Het grote verschil met _Pirate Riddlebeard_ is dat de hints in de vorm van **plaatjes** komen. Geen enkele tekst, geen getallen, alleen maar simpele _plaatjes_. Deze laten dingen zien als "de schat bevat een palmboom" of "de schat heeft drie buren met een palmboom"
 

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h2-ortho-result.webp) 
+![Cartoon over een bezoek aan de orthodontist](h2-ortho-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

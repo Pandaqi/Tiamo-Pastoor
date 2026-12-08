@@ -151,7 +151,7 @@ Dat combineert allemaal tot een situatie waarin ik voor m'n werk de hele dag moe
 
 Hieronder een foto van de situatie.
 
-![](img-20230415-092553-725.webp)
+![Foto van de werkplek met een los toetsenbord aangesloten op de laptop](img-20230415-092553-725.webp)
 
 {{% update %}}
 Ergens in Mei had ik eindelijk genoeg geld gespaard voor een fatsoenlijke statafel én zo'n "deskbike" om eronder te zetten. Het was een lastige keuze waar ik al een jaar of twee mee zat. Ik had een _beetje_ geld, waaraan moet ik het uitgeven? Uiteindelijk koos ik mijn gezondheid over "een werkende computer". (Die staat nu natuurlijk bovenaan de lijst.

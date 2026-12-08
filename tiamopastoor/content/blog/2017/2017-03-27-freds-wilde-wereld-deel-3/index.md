@@ -8,6 +8,6 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-3.webp)
+![Cartoon: Fred vertrekt op reis terwijl zijn ouders bezorgd achterblijven](freds-wilde-wereld-3.webp)
 
 Ja, ik weet dat Fred's huis maar één verdieping heeft, en de postbode is gigantisch (of Fred's ouders zijn dwergen). Maar zo gaan die dingen.

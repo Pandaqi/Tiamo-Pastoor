@@ -46,7 +46,7 @@ Vanaf dat moment volgen alle gebeurtenissen elkaar in een rap tempo op: de voorb
 
 ## Een bijzondere mix
 
-![](hunger-games-2.webp)
+![Boekomslagen van de drie Hunger Games-boeken](hunger-games-2.webp)
 
 Dit verhaal wordt typisch aangeschreven als een _Young Adult_ verhaal. Het wordt sterk vergeleken met zoiets als _Divergent_, of _Twilight_, of _The Maze Runner_, of talloze andere voorbeelden van jongerenromans die de laatste jaren verfilmd zijn. (Het dystopische genre ondervindt een behoorlijke opleving dezer dagen, tenminste onder de jongeren.)
 
@@ -68,7 +68,7 @@ _Opmerking:_ het is gewoon heel slim wat de schrijfster heeft gedaan. Ze heeft e
 
 Deze reeks kent één overduidelijke hoofdpersoon: Katniss Everdeen. Je leest alles vanuit haar gedachten; als zij er niet bij was, krijg je het ook niet mee. Enerzijds zorgt dit voor een heel sterk en gestroomlijnd verhaal, want je beleeft de hele wereld door slechts één paar ogen, anderzijds vind ik het jammer dat er niet meer perspectieven zijn behandeld. (In de films, bijvoorbeeld, doen ze dat wel, zoals ik dadelijk zal behandelen.)
 
-![](hunger-games-3-result.webp)
+![Personages uit de Hunger Games-films](hunger-games-3-result.webp)
 
 Het gevolg is dat ook deze reeks slachtoffer is van het "de hoofdpersoon is de minst capabele van allemaal"-syndroom.
 
@@ -156,13 +156,13 @@ Dit is het moment waarop ik toegeef dat ik de allerlaatste film helemaal niet he
 
 Sterker nog, ik had het precies zo getimet dat ik de laatste film zou kijken de dag nadat ik het boek had uitgelezen. Althans, dat was de bedoeling. Uiteindelijk waren de boeken te goed en had ik ze een paar weekjes eerder uit. Desalniettemin, met al deze filminformatie vers in het geheugen, wil ik eens kijken naar de verschillen en overeenkomsten. En of ik de films beter vind dan het boek, of niet.
 
-![](hunger-games-verkleind-result.webp)
+![Boekomslagen en filmposters van The Hunger Games naast elkaar](hunger-games-verkleind-result.webp)
 
 Na het lezen van de boeken, voelen de films toch als een soort slap aftreksel van het echte verhaal. Je bent regelmatig verbaasd dat de films überhaupt samenhangen, want je weet dat de boeken 10x meer dingen laten gebeuren en details meenemen voor elke gebeurtenis in de film.
 
 Op de een of andere manier zijn films heel goed in het weghalen van de warmte en rijkheid die een goed boek vaak kenmerken. Misschien is dit probleem inherent aan het medium: films kunnen moeilijk gedachtes weergeven, of iets op een karakteristieke manier beschrijven, of langer dan 2,5 uur zijn.
 
-![](hunger-games-5-result.webp) 
+![Caesar Flickerman tijdens een interview in The Hunger Games](hunger-games-5-result.webp) 
 
 Bijvoorbeeld: het plaatje hierboven is van _Caesar Flickerman_. Hij interviewt de deelnemers aan de Hongerspelen en voorziet hier en daar van commentaar/updates. In de boeken wordt hij neergezet als een aardig, vriendelijk, warm persoon. Zo voelde hij ook voor mij: het enige lichtpuntje in het hele proces van de Hongerspelen. De interviews, zowel in boek 1 als boek 2, vond ik een een van de leukste onderdelen van de boeken. In de film komt dit véél minder over en vind ik hem helemaal geen leuk personage, terwijl de interviews ook niet zo sprankelen (en niet genoeg tijd krijgen).
 

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h7-napoleonhypothetisch-result.webp) 
+![Cartoon: Napoleon, hypothetisch](h7-napoleonhypothetisch-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

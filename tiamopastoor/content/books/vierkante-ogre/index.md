@@ -57,10 +57,10 @@ These puzzles are not exactly the same as in the book. The game also does not ha
 Below are a few sample pictures from the book (while trying not to give away _spoilers_):
 
 {{% image-gallery %}}
-![](vierkante-ogre-1-result-1.webp)
-![](vierkante-ogre-2-result-scaled.webp)
-![](vierkante-ogre-3-result-scaled.webp)
-![](vierkante-ogre-4-result-scaled.webp)
+![Sample page from Square Ogre](vierkante-ogre-1-result-1.webp)
+![Second sample page from Square Ogre](vierkante-ogre-2-result-scaled.webp)
+![Third sample page from Square Ogre](vierkante-ogre-3-result-scaled.webp)
+![Fourth sample page from Square Ogre](vierkante-ogre-4-result-scaled.webp)
 {{% /image-gallery %}}
 
 ### What is an interactive picture book?
@@ -80,10 +80,10 @@ The picture book has 60 puzzles, while the computer game has no fewer than 500. 
 Below are a few pictures of puzzles (both from the book and the computer game)
 
 {{% image-gallery %}}
-![](vierkante-ogre-5-result-scaled.webp)
-![](vierkante-ogre-6-result-scaled.webp)
-![](vierkante-ogre-7-result.webp)
-![](vierkante-ogre-8-result.webp)
+![Puzzle from Square Ogre with the cut-out figures and tokens](vierkante-ogre-5-result-scaled.webp)
+![Second puzzle from Square Ogre](vierkante-ogre-6-result-scaled.webp)
+![Third puzzle from Square Ogre](vierkante-ogre-7-result.webp)
+![Fourth puzzle from Square Ogre](vierkante-ogre-8-result.webp)
 {{% /image-gallery %}}
 
 ### How did you make this?
@@ -113,8 +113,8 @@ You can see this work as a sort of half sequel and half expansion. Unlike Square
 I always enjoy taking a few pictures of the real book, in a real situation, with a mediocre camera. That gives a more realistic idea of the content and quality than "perfect" pictures that only exist on a computer. So here you go:
 
 {{% image-gallery %}}
-![](vierkante-ogre-9-result.webp)
-![](vierkante-ogre-10-result.webp)
-![](vierkante-ogre-11-result.webp)
-![](vierkante-ogre-12-result.webp)
+![Photo of the physical Square Ogre book](vierkante-ogre-9-result.webp)
+![Open page of the physical Square Ogre book](vierkante-ogre-10-result.webp)
+![Another photo of the printed Square Ogre book](vierkante-ogre-11-result.webp)
+![Square Ogre book lying open on a table](vierkante-ogre-12-result.webp)
 {{% /image-gallery %}}

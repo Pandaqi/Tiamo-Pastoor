@@ -20,7 +20,7 @@ Op de officiële pagina staat een kort GIFje dat eigenlijk het hele spel uitlegt
 
 Dit is een plaatje van het speelbord aan het einde van een potje:
 
-![](unstable-universe-1-result.webp)
+![Speelbord van Unstable Universe aan het einde van een potje](unstable-universe-1-result.webp)
 
 (Drie spelers, duurde drie kwartier inclusief uitleg. Eentje wilde perse een schaap als icoontje tekenen, de andere vond de Puppy zo leuk dat ze hem uit het bord heeft geknipt na afloop, zoals je in de linkerbovenhoek kan zien. Ik had uiteindelijk gewonnen, maar de schaapspeler had nog maar één beurt nodig, en dan had zij gewonnen. Uit frustratie heeft ze daarom maar pijlen getekend en gedaan alsof ze stiekem toch heeft gewonnen :p)
 
@@ -31,7 +31,7 @@ Vul op de website een woord in en druk op de knop om een _uniek speelbord_ te ge
 
 Dit is bijvoorbeeld het bord dat je krijgt met "NDHU" (afkorting voor _Niet Dat Het Uitmaakt_.)
 
-![](unstable-universe-2-result.webp)
+![Voorbeeld van een gegenereerd speelbord voor het woord NDHU](unstable-universe-2-result.webp)
 
 Dit is een samenvatting van bijna alle regels:
 

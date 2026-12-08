@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds-wilde-wereld-6.webp)
+![Cartoon: Freds Wilde Wereld, deel 6](freds-wilde-wereld-6.webp)

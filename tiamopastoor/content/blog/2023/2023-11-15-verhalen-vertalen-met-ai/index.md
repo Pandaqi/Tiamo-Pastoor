@@ -96,9 +96,9 @@ De andere twee toevoegingen maken wél veel (positief) verschil.
 Ik zal een voorbeeld geven. Eerste tekst is het origineel, de tweede is de eerste vertaling, de derde is de vertaling na aanmoediging.
 
 {{% image-gallery %}}
-![](levenssaga-vertalen-part1.webp) 
-![](levenssaga-vertalen-part2.webp) 
-![](levenssaga-vertalen-part3.webp) 
+![Screenshot van de originele Nederlandse tekst](levenssaga-vertalen-part1.webp) 
+![Screenshot van de eerste AI-vertaling](levenssaga-vertalen-part2.webp) 
+![Screenshot van de verbeterde AI-vertaling](levenssaga-vertalen-part3.webp) 
 {{% /image-gallery %}} 
 
 Zoals je ziet, is de eerste vertaling meestal _correct_, maar leest vaak voor geen meter en verliest toon of gevoel. De tweede vertaling is véél mooier, gevarieerder, passender. Maar om dat te bereiken verandert het wel een paar (cruciale) feiten: zoals dat Ardus zogenaamd de laatste zin zou zeggen, wat helemaal **niet waar is**.

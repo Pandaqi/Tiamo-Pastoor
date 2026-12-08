@@ -94,8 +94,8 @@ Het staat ook op zo'n beetje alle andere muziekstreamingsdiensten. Zoek op "Pira
 Hieronder staan plaatjes van een fysiek exemplaar (mijn eigen proefdruk). De pagina's in het boek zijn compleet willekeurig uitgezocht. Als je de kaarten wilt zien, raad ik dus de link bovenaan de pagina aan waar je de kleurenexemplaren kan downloaden.
 
 {{% image-gallery %}}
-![](piraat-raadselbaard-cover.webp)
-![](piraat-raadselbaard-back.webp)
-![](piraat-raadselbaard-binnenkant-1.webp)
-![](piraat-raadselbaard-binnenkant-2.webp)
+![Voorkant van Piraat Raadselbaard met de schatkaart-puzzel](piraat-raadselbaard-cover.webp)
+![Achterkant van Piraat Raadselbaard](piraat-raadselbaard-back.webp)
+![Binnenpagina uit Piraat Raadselbaard](piraat-raadselbaard-binnenkant-1.webp)
+![Nog een binnenpagina uit Piraat Raadselbaard](piraat-raadselbaard-binnenkant-2.webp)
 {{% /image-gallery %}}

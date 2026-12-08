@@ -56,8 +56,8 @@ Het boek behaalde de 11e plaats. Met de feedback van de jury kon ik het boek fli
 Hieronder enkele foto's van mijn eigen (proef)exemplaar van het boek. Het boek is in eigen beheer uitgegeven, en ik heb gemerkt dat mensen dan graag "bewijs" zien van hoe het boek eruitziet!
 
 {{% image-gallery %}}
-![](de-vijf-eilanden-voorkant.webp)
-![](de-vijf-eilanden-achterkant.webp)
-![](de-vijf-eilanden-bijzondere-plaatjes-hoofdstukken.webp)
-![](de-vijf-eilanden-binnenkant.webp)
+![Voorkant van De Vijf Eilanden](de-vijf-eilanden-voorkant.webp)
+![Achterkant van De Vijf Eilanden](de-vijf-eilanden-achterkant.webp)
+![Binnenpagina's met de bijzondere plaatjes bij de hoofdstukken](de-vijf-eilanden-bijzondere-plaatjes-hoofdstukken.webp)
+![Binnenkant van De Vijf Eilanden](de-vijf-eilanden-binnenkant.webp)
 {{% /image-gallery %}}

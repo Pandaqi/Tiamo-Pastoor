@@ -39,7 +39,7 @@ Ik volg mijn bezoekers niet echt---want dat maakt websites trager én heb ik sow
 
 Dit is een plaatje van mijn oude artikel (over het maken van de eerste versie) dat de algehele layout laat zien:
 
-![](rode-panda-plaatje-1-edited-result.webp)
+![Screenshot van de oude portfolio-layout met veel tekst en grote kopjes](rode-panda-plaatje-1-edited-result.webp)
 
 Het was dus niet allemaal slecht, natuurlijk. 
 
@@ -63,7 +63,7 @@ Daarnaast vond ik deze dingen ook belangrijk:
   * Elk project heeft (maximaal) drie duidelijke icoontjes die aangeven _wat voor soort project het is_. (Dus in welke categorie het zit en welke vaardigheden ermee gemoeid zijn.)
   * Een statisch vierkant grid is saai. Dus elke tegel heeft een kleurrijk gestreept patroon eromheen, een beetje ronde hoeken, wordt naar voren gebracht door een schaduw, etcetera.
 
-![](rodepanda-grid-1.webp)
+![Projectgrid met tegels, strepen en icoontjes](rodepanda-grid-1.webp)
 
 ## Belangrijkste informatie eerst
 
@@ -79,7 +79,7 @@ Maar dat zag er slecht uit. Je wilde eigenlijk alle gridtegels bij elkaar hebben
 
 Dus tussen al die tegels met projecten zitten nu _drie grote tegels_ met daarin de boodschap. (En omdat het in een tegel moest, had ik geen andere keuze dan de tekst kort houden en het lettertype groot.)
 
-![](rodepanda-grid1.webp) 
+![Projectgrid met drie grote teksttegels voor de kernboodschap](rodepanda-grid1.webp) 
 
 Natuurlijk, ik had nog meer willen communiceren:
 
@@ -109,7 +109,7 @@ Dus dit staat onderaan het portfolio:
   * Laatste/Uitgelicht project
   * Twee knoppen: "ga terug naar boven" en "willekeurig project"
 
-![](rodepanda-menu-onderaan-3.webp) 
+![Menu onderaan de pagina met taalkeuze, categorieën, tags en knoppen](rodepanda-menu-onderaan-3.webp) 
 
 Ik heb geleerd dat dit wel zo'n beetje de heilige graal is qua menu's. Je hebt een overzicht van de hele website (waarmee je ook meteen kunt komen waar je wilt). Maar het is niet overweldigend. En als je het niet weet, wordt één belangrijk ding voor je uitgelicht.
 
@@ -135,8 +135,8 @@ Dus elke projectpagina heeft nu:
   * **Een eigen kleurenschema** (kom ik dadelijk op terug)
 
 {{% image-gallery %}}
-  ![](rodepanda-uniekepagina-4-eerst.webp)
-  ![](rodepanda-uniekepagina-4.webp)
+  ![Eerste versie van een unieke projectpagina](rodepanda-uniekepagina-4-eerst.webp)
+  ![Definitieve versie van een unieke projectpagina](rodepanda-uniekepagina-4.webp)
 {{% /image-gallery %}}
 
 Ik heb de code hier expres op ingesteld, zodat ik niet lui kan worden :p Ik moet dit aanleveren, anders maakt hij de pagina niet aan. Daarover gesproken ...
@@ -240,7 +240,7 @@ Om het fijner te maken voor de ogen (en niet belachelijk fel), zijn bijna alle s
 Wat zijn die voordelen? Nou, het vermindert oogproblemen, zorgt dat we beter slapen (als we 's avonds nog werken), vraagt minder energie van de computer (want lampjes hoeven minder (fel) aan), en vind ik persoonlijk wat rustiger en kalmer lezen.
 {{% /remark %}}
 
-![](rodepanda-kleurschema-5.webp) 
+![Projectpagina in een van de tien eigen kleurenschema's](rodepanda-kleurschema-5.webp) 
 
 Uiteindelijk heeft dit verrassend goed uitgepakt. Elke pagina springt van het scherm, elke pagina is uniek (en de decoratie past zich goed aan), maar zonder dat je overweldigt wordt en denkt "op welke website ben ik nou weer beland?!"
 
@@ -260,7 +260,7 @@ Dus ik heb die plaatjes overgeheveld naar de nieuwe website, met wat aanpassinge
 
 Het was een beetje stoeien, want de rest van de website paste _niet helemaal meer_ bij de oude plaatjes. De stijlen waren net iets anders, de kleuren net iets anders. Maar uiteindelijk heb ik het bij elkaar weten te brengen, denk ik.
 
-![](rodepanda-header.webp) 
+![Nieuwe header met boom, blaadjes en dieren](rodepanda-header.webp) 
 
 ## Een eigen lettertype
 
@@ -278,7 +278,7 @@ Dit lettertype wordt gebruikt voor alle kopjes. Het is ook verrassend goed leesb
 
 Voor alle andere tekst heb ik iets gepakt wat lekker traditioneel boek-achtig eruitziet: mooie letters, nog mooier als het _schuingedrukt_ is, maar dik en simpel genoeg om perfect leesbaar te zijn.
 
-![](rodepanda-tekst-6.webp)
+![Het zelfontworpen decoratieve lettertype voor kopjes](rodepanda-tekst-6.webp)
 
 Hoe dan ook, het leuke is dus dat het een heel _lettertype_ is. Ik kan letterlijk alles typen en het ziet er goed uit, in deze stijl, passend bij elkaar. Het geeft de website écht iets unieks, want het wordt dus werkelijk overal gebruikt voor échte tekst.
 

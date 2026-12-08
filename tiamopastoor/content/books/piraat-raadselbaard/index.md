@@ -94,8 +94,8 @@ It is also on just about every other music streaming service. Search for "Pirate
 Below are pictures of a physical copy (my own proof print). The pages in the book were chosen completely at random. If you want to see the maps, I recommend the link at the top of the page where you can download the color versions.
 
 {{% image-gallery %}}
-![](piraat-raadselbaard-cover.webp)
-![](piraat-raadselbaard-back.webp)
-![](piraat-raadselbaard-binnenkant-1.webp)
-![](piraat-raadselbaard-binnenkant-2.webp)
+![Front cover of Pirate Riddlebeard with the treasure map puzzle](piraat-raadselbaard-cover.webp)
+![Back cover of Pirate Riddlebeard](piraat-raadselbaard-back.webp)
+![Interior page from Pirate Riddlebeard](piraat-raadselbaard-binnenkant-1.webp)
+![Another interior page from Pirate Riddlebeard](piraat-raadselbaard-binnenkant-2.webp)
 {{% /image-gallery %}}

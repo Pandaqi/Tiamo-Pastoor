@@ -50,7 +50,7 @@ Maar het is een stap richting "geld vragen voor al de dingen die ik doe" waar ik
 Hieronder staan plaatjes die ik heb gebruikt voor de Patreon pagina. Waarom? Omdat ze _geen functionaliteit hebben_ om plaatjes direct te uploaden! Dus ik moet ze ergens anders hosten en dan de link erin zetten. Beetje een tegenvaller, Patreon.
 
 {{% image-gallery %}}
- ![](ndhu-overview.webp) ![](pandaqi-games-overview.webp) ![](rodepanda-overview.webp) 
+ ![Overzichtspagina van de NDHU-website](ndhu-overview.webp) ![Overzichtspagina van Pandaqi Games](pandaqi-games-overview.webp) ![Overzichtspagina van de Rode Panda-portfolio](rodepanda-overview.webp) 
 {{% /image-gallery %}} 
 
 Een andere tegenvaller is dat de post _anders eruitziet_ achter de schermen dan publiekelijk. Nieuwe regels of spaties worden weggehaald. De witruimtes zijn anders. Beetje amateuristisch én een tegenvaller. (Tevens de reden waarom ik er plaatjes tussen heb gezet. Anders ging het al mijn paragrafen tegen elkaar aan plakken, wat compleet lelijk en onleesbaar is.)

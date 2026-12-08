@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h1-gevaarlijkesituatie-result.webp) 
+![Cartoon over een gevaarlijke situatie waarin je toch maar beter kunt luisteren](h1-gevaarlijkesituatie-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

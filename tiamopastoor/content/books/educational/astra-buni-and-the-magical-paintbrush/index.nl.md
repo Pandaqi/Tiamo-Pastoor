@@ -25,7 +25,7 @@ links:
   - key: E-book / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/physical/astra-buni-and-the-magical-paintbrush/
   - key: E-book / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Astra-Magical-Paintbrush-Tiamo-Pastoor/dp/B0GPVLLC6Y"
   - key: E-book / Paperback (andere grote winkels)
     value: https://books2read.com/u/4jkM0X
 

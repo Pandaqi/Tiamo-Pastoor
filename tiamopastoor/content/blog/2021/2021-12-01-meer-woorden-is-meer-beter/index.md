@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h6-onnodigveelschrijven-result.webp) 
+![Cartoon: Meer woorden is meer beter](h6-onnodigveelschrijven-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

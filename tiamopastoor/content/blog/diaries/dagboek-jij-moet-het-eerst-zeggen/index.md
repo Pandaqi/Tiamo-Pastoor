@@ -421,7 +421,7 @@ Ik denk niet dat iemand dit ooit eerder heeft gedaan. Maar het was echt _supersi
   * Dit combineer ik tot één plaatje.
   * Dit doe ik voor elk hoofdstuk. En pas als dat klaar is, geeft de website een seintje dat "het hele document is geladen". (En dat ik dus veilig een PDF of ebook ervan kan maken, want alle plaatjes bestaan en zijn juist.)
 
-Ik ga dit in de toekomst sowieso proberen uit te breiden. Want vroeger heb ik vaak ideeën niet uitgewerkt omdat ik ze te veel werk vond. ("Moet ik voor _elk hoofdstuk_ van de vijftig zo'n soortgelijk plaatje maken?!") Maar nu weet ik: als ik iets bedenk dat een patroon volgt, kan ik de computer dat patroon leren en die met één druk op de knop alle vijftig plaatjes laten maken. Interessant.![](ginty.webp) 
+Ik ga dit in de toekomst sowieso proberen uit te breiden. Want vroeger heb ik vaak ideeën niet uitgewerkt omdat ik ze te veel werk vond. ("Moet ik voor _elk hoofdstuk_ van de vijftig zo'n soortgelijk plaatje maken?!") Maar nu weet ik: als ik iets bedenk dat een patroon volgt, kan ik de computer dat patroon leren en die met één druk op de knop alle vijftig plaatjes laten maken. Interessant.![Automatisch gegenereerd hoofdstukplaatje van een mobiel met een woord op het scherm](ginty.webp) 
 
 ### Cover
 

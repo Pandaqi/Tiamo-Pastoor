@@ -127,7 +127,7 @@ Ik maakte een poster die van iedereen een reactie kreeg. Soms "wow echt super mo
 
 Dit was hem uiteindelijk geworden:
 
-![](design-poster-result.webp)
+![De poster met het ontwerp van de reddingsrobot](design-poster-result.webp)
 
 Overigens was ook _dit_ niet goed geregeld. De hele week van de posterpresentatie stond ons printhok vol. Het was zó druk dat de rij tot buiten stond en, wederom, alle andere studenten niet hun werk konden doen. Want ja, wie heeft er in hemelsnaam een goede kleurenprinter thuis die op A3 kan printen?
 

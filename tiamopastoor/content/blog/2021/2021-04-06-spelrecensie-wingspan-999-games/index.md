@@ -149,7 +149,7 @@ Wat is dat? Pak een blaadje. Zet daarop een paar "rules of thumb" die je kunt ge
 
 Het zal nieuwe spelers de eerste ronde _enorm_ helpen. Daarna zullen ze het spel begrijpen, vanzelf afwijken van dit pad, en hun eigen strategieën gaan gebruiken.
 
-![](beslisboom-wingspan-result.webp) 
+![Beslisboom met vuistregels voor de eerste beurten van Wingspan](beslisboom-wingspan-result.webp) 
 
 Het klinkt stom, alsof je spelers behandelt als kleuters, maar dit is _precies_ wat mensen willen hebben. Het beantwoordt elke vraag in hun hoofd en geeft hen zelfs een soort strategie om te volgen. Het opent ruimte in hun hoofd om het _spel te spelen_ en _plezier te hebben_, terwijl ze leren hoe het precies werkt.
 

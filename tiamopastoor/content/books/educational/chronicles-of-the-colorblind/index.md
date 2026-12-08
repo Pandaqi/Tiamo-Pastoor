@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/maths/chronicles-of-the-colorblind/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Chronicles-Colorblind-Tiamo-Pastoor/dp/B0GPHQ6WMT"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/3n0qj8
 

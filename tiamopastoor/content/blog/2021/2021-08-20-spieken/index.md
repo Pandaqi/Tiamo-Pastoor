@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h10-spiekenblaadjevol-result.webp) 
+![Cartoon over een spiekbriefje dat helemaal vol staat](h10-spiekenblaadjevol-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

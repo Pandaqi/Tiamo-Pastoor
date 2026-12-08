@@ -77,8 +77,8 @@ Ik weet zeker dat ik het niet allemaal even goed heb uitgewerkt. Geef me feedbac
 Bij deze enkele foto's van een fysiek exemplaar. Ja, deze zijn genomen op een piano, want het was een héle warme en zonnige dag en elke andere plek had te veel licht, of lag juist te diep in schaduw. Ironisch eigenlijk.
 
 {{% image-gallery %}}
-![](als-dit-huis-copy-1.webp)
-![](als-dit-huis-copy-4.webp) 
-![](als-dit-huis-copy-2.webp) 
-![](als-dit-huis-copy-3.webp) 
+![Foto van het fysieke exemplaar van Als dit huis straks overstroomt op een piano (1 van 4)](als-dit-huis-copy-1.webp)
+![Foto van het fysieke exemplaar van Als dit huis straks overstroomt op een piano (2 van 4)](als-dit-huis-copy-4.webp) 
+![Foto van het fysieke exemplaar van Als dit huis straks overstroomt op een piano (3 van 4)](als-dit-huis-copy-2.webp) 
+![Foto van het fysieke exemplaar van Als dit huis straks overstroomt op een piano (4 van 4)](als-dit-huis-copy-3.webp) 
 {{% /image-gallery %}}

@@ -38,9 +38,9 @@ Je kunt het spel niet met één persoon spelen. Maar dat leek me logisch.
 
 Zo, alle negatieve kanten terzijde, laat mij uitleggen hoe het werkt! (Hieronder zijn plaatjes van een testpotje dat ik tegen mezelf speelde. Ik heb jammer genoeg geen plaatjes gemaakt van toen ik het met anderen speelde. Haalt je ook een beetje uit de gezelligheid natuurlijk.)
 
-![](screenshot-11-7-2018-7-46-26-pm-result.webp)
+![Screenshot van het startscherm van Trampolinedraak](screenshot-11-7-2018-7-46-26-pm-result.webp)
 
-![](screenshot-11-7-2018-7-48-16-pm-result.webp)
+![Screenshot van een testpotje van Trampolinedraak](screenshot-11-7-2018-7-48-16-pm-result.webp)
 
 ## Hoe speel je het?
 

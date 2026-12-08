@@ -24,7 +24,7 @@ Dit is een _One Paper Game_. Elke keer als je een potje wilt spelen, hoef je sle
 
 Op dat papiertje staat een binnenstad met wegen en gebouwen. Op de website kun je op een knopje drukken om een _uniek speelbord_ te laten genereren door de computer! Zoals deze bijvoorbeeld (4 spelers, seed "NDHU", één uitbreiding aangezet):
 
-![](one-pizza-1-result.webp)
+![Voorbeeld van een gegenereerd pizzabezorgbord met vier spelers](one-pizza-1-result.webp)
 
 In dit spel stuur je pizzakoeriers over de kaart om ingrediënten op te halen en vervolgens pizza's af te leveren. De eerste speler die 10 euro verdient wint!
 
@@ -47,9 +47,9 @@ Als je bij die laatste denkt: _goh, dat is rommelig en vol_, dan ben ik dat met 
 En als je nu denkt: _maar waarom upload je dan foto's van oude proefpotjes?_ Dan is het antwoord dat alle andere foto's die ik heb van nog véél oudere potjes zijn. Zo'n spel ontwikkelt zich continu, dus meestal heb ik weinig tot geen foto's van de laatste versie.
 
 {{% image-gallery %}}
-![](one-pizza-4-result-scaled.webp)
-![](one-pizza-3-result-scaled.webp)
-![](one-pizza-2-result-scaled.webp)
+![Actiefoto van een proefpotje van One Pizza The Puzzle](one-pizza-4-result-scaled.webp)
+![Actiefoto van een later proefpotje met uitgetekende routes](one-pizza-3-result-scaled.webp)
+![Actiefoto van een vroeg en rommelig proefpotje](one-pizza-2-result-scaled.webp)
 {{% /image-gallery %}}
 
 ## Waar slaat de titel op?

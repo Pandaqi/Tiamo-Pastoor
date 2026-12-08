@@ -18,9 +18,9 @@ In de jaren daarna breidde deze verzameling zich flink uit. Met regelmaat was ik
 Dus dit is hoe de tas er nu uitziet:
 
 {{% image-gallery %}}
-![](img-20220517-094758-412.webp)
-![](img-20220517-094807-189.webp)
-![](img-20220517-094825-406.webp)
+![Tas vol knuffeltjes als sleutelhangers](img-20220517-094758-412.webp)
+![Detail van de knuffeltjes aan de tas](img-20220517-094807-189.webp)
+![Nog een detail van de verzameling knuffeltjes aan de tas](img-20220517-094825-406.webp)
 {{% /image-gallery %}}
 
 Waar ik ook naartoe ga, ik heb deze tas mee, inclusief al dat extra gewicht van de knuffels. (Dat valt natuurlijk hartstikke mee, want het zijn kleine stukjes stof, het is niet alsof er een stuk metaal in hun buik schuilt.)

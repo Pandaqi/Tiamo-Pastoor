@@ -13,7 +13,7 @@ In dit spel bestuurt iedereen een poppetje met magneetjes onder het speelveld. H
 
 En Bol.com krijgt het voor elkaar om deze foto tussen het promotiemateriaal te stoppen:
 
-![](klask-bol-com-result.webp
+![Promotiefoto van Bol.com waarin een man met een hond onder zijn arm Klask speelt](klask-bol-com-result.webp)
 
 Stel je voor dat je lekker aan het lunchen bent op je werk. Onder het genot van een croissant met koffie bespreek je bedrijfsplannen met je collega's.
 

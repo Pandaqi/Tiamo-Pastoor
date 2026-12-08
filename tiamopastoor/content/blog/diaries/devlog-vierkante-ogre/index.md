@@ -56,7 +56,7 @@ Om deze redenen koos ik voor de volgende soort puzzel:
   * Elke beurt kan je precies drie dezelfde acties doen: vooruit, draai naar rechts, draai naar links
   * En je wint meteen als je op de uitgang staat
 
-![](devlog-ogre-1-result-scaled.webp)
+![Eenvoudige puzzel met de Ogre en de uitgang](devlog-ogre-1-result-scaled.webp)
 
 Dit is het simpelste dat ik kan bedenken. Als je ergens een groot kruis tekent, snapt iedereen dat je daarop moet eindigen om te winnen. Ook zijn drie simpele, consistente acties beter dan bijvoorbeeld een instructie als "je mag ook bewegen in een rechte lijn totdat je niet verder kunt, maar dat kost twee beurten"
 
@@ -242,7 +242,7 @@ Hoe kan dat? Nou, omdat het veld een vierkant grid is, maar het poppetje alleen 
 
 Dus als je bijvoorbeeld van A naar B wil (zie plaatje), dan wéét je al dat je precies twee keer moet draaien, en precies twee keer vooruit moet. Voordat je begint aan de puzzel, zijn er überhaupt nog maar één (of enkele) mogelijkheden over.
 
-![](devlog-ogre-2-result.webp)
+![Puzzel waarbij het aantal beurten de oplossing al verraadt](devlog-ogre-2-result.webp)
 
 Tja ... daar kan inderdaad geen mechanisme, geen regel, geen trucje tegenop.
 
@@ -254,7 +254,7 @@ Ik zal het hele systeem moeten omgooien, ben ik bang. (Althans, ik moet het op z
 
 Dit geeft veel meer mogelijkheden. (Je kan nu op veel meer manieren van A naar B.)
 
-![](devlog-ogre-3-result.webp)
+![Puzzel met draaivelden in het nieuwe systeem](devlog-ogre-3-result.webp)
 
 Tegelijkertijd stopt het de zigzag én de draaimolen, terwijl het spel zelf niet moeilijker wordt. (Het wordt juist makkelijker, want de regel is letterlijk: "zet één stap")
 
@@ -266,7 +266,7 @@ Alles is omgezet en ik heb eigenlijk alleen maar goed nieuws!
 
 Dit werkt véél beter. De eerste puzzels die de simulatie me gaf waren al meteen interessanter, compacter, moeilijker dan alles wat ik daarvoor kreeg. (Zelfs de simpelste puzzels dwongen mij om er even wat langer over na te denken.)
 
-![](devlog-ogre-4-result-scaled.webp)
+![Puzzel uit versie 2.0 van de simulatie](devlog-ogre-4-result-scaled.webp)
 
 Ook maakt het de uitleg en de code veel simpeler. Eerst moest ik onderscheid maken tussen "vooruit/achteruit bewegen" en "draaien", inclusief allerlei uitzonderingen tussen beide. Nu is er één heel simpel stukje code dat de speler een vakje in de juiste richting verplaatst, en dat is het. (Maakt het ook makkelijk om een _undo_-knop in te bouwen, bijvoorbeeld.)
 
@@ -446,7 +446,7 @@ Daarin teken ik het icoontje van de Ogre + enkele vakjes voor de inhoud van dien
 
 Niet alleen is het veel duidelijker en opgeruimder (dan willekeurig fiches ergens op het veld pleuren en hopen op het beste), het ziet er ook beter uit dan de nogal lege kop die nu boven elke puzzel staat.
 
-![](devlog-ogre-5-result-scaled.webp)
+![Puzzel met een rugzakgebied bovenaan het veld](devlog-ogre-5-result-scaled.webp)
 
 ### Cadeautjes en Marktkraampjes
 
@@ -456,7 +456,7 @@ Eerst introduceer ik **cadeauvakjes**. Deze laten een voorwerp zien (zoals een z
 
 Dan introduceer ik **marktkraampjes**. Deze laten ook een voorwerp zien. Als je op het vakje staat, _gebruik_ je alle voorwerpen (van die soort) die in je rugzak zitten.
 
-![](devlog-ogre-6-result.webp)
+![Puzzel met cadeauvakjes en marktkraampjes](devlog-ogre-6-result.webp)
 
 **Bijvoorbeeld:** je loopt langs twee cadeautjes en pakt twee "draaikolken" op. Als je even later op een marktkraampje komt (die een draaikolk laat zien), moet je dus meteen die twee draaikolken uit je rugzak "betalen", en twee keer draaien.
 
@@ -664,7 +664,7 @@ Ik denk dat dit wel werkt, maar het kan zijn dat het te streng is (en daardoor d
 
 Hierboven benoemde ik al dat muren veel leuker waren dan ik dacht. Dus nu vond ik het tijd om de laatste muursoorten ook toe te voegen.
 
-![](devlog-ogre-7-result-scaled.webp)
+![Puzzel met speciale muursoorten](devlog-ogre-7-result-scaled.webp)
 
 ### Playtest
 

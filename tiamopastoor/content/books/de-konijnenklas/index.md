@@ -51,10 +51,10 @@ The story consists of 20 fully illustrated full-color pages with a rhyming story
 The automatic previews in online stores are not really enough for picture books, because they only show the first few pages, which often contain the title and are otherwise empty. So below you can find a few pages from the book that give away as little of the story as possible.
 
 {{% image-gallery %}}
-![](konijnenklas-1-result.webp)
-![](konijnenklas-2-result.webp)
-![](konijnenklas-3-result.webp)
-![](konijnenklas-4-result.webp)
+![Sample page from The Rabbit Class (1 of 4)](konijnenklas-1-result.webp)
+![Sample page from The Rabbit Class (2 of 4)](konijnenklas-2-result.webp)
+![Sample page from The Rabbit Class (3 of 4)](konijnenklas-3-result.webp)
+![Sample page from The Rabbit Class (4 of 4)](konijnenklas-4-result.webp)
 {{% /image-gallery %}}
 
 ### Frequently asked questions
@@ -79,7 +79,7 @@ There are two reasons for this.
 I always like to share a few quick photos of the physical book "in the wild". Below you can see that it is a fairly thin book, especially when it lies next to the stack of paper, but that is to be expected with a _paperback picture book_. You can also see that the pages are quite full, something I discuss in the articles above. I concluded that next time I will choose larger pages and more pages, despite the extra cost for the buyer.
 
 {{% image-gallery %}}
-![](konijnenklas-6-result.webp)
-![](konijnenklas-7-result.webp)
-![](konijnenklas-8-result.webp)
+![Photo of the physical copy of The Rabbit Class next to a stack of paper](konijnenklas-6-result.webp)
+![Photo of an open page of the physical copy of The Rabbit Class](konijnenklas-7-result.webp)
+![Photo of the physical copy of The Rabbit Class in the wild](konijnenklas-8-result.webp)
 {{% /image-gallery %}}

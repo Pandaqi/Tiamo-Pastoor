@@ -8,7 +8,7 @@ categories:
 
 ---
 
-![](henk-de-tijdreiziger-8.webp)
+![Cartoon van Henk de Tijdreiziger bij het Monster van Loch Ness](henk-de-tijdreiziger-8.webp)
 
 Als je denkt "Henks hoofd lijkt dikker dan alle andere lijnen", dat klopt, want ik heb die achteraf groter gemaakt. Ik probeer Henk consistent te tekenen in al zijn cartoons, maar het is lastig.
 

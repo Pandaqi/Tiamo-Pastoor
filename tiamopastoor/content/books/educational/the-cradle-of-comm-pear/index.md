@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/maths/the-cradle-of-comm-pear/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Cradle-Comm-Pear-Tiamo-Pastoor/dp/B0GPVTB9B1"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/4791GR
 

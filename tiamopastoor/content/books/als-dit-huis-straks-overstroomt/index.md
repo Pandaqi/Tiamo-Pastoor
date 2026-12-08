@@ -77,8 +77,8 @@ I am sure I did not develop every part equally well. Give me feedback, and every
 Here are a few photos of a physical copy. Yes, they were taken on a piano, because it was a very warm and sunny day and every other place had too much light or was too deep in shadow. Ironic, really.
 
 {{% image-gallery %}}
-![](als-dit-huis-copy-1.webp)
-![](als-dit-huis-copy-4.webp) 
-![](als-dit-huis-copy-2.webp) 
-![](als-dit-huis-copy-3.webp) 
+![Photo of the physical copy of If This House Floods on a piano (1 of 4)](als-dit-huis-copy-1.webp)
+![Photo of the physical copy of If This House Floods on a piano (2 of 4)](als-dit-huis-copy-4.webp) 
+![Photo of the physical copy of If This House Floods on a piano (3 of 4)](als-dit-huis-copy-2.webp) 
+![Photo of the physical copy of If This House Floods on a piano (4 of 4)](als-dit-huis-copy-3.webp) 
 {{% /image-gallery %}}

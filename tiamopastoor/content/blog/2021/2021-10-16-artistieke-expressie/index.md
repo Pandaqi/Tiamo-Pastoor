@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h8-artistiekeexpressie-result.webp) 
+![Cartoon: Artistieke expressie](h8-artistiekeexpressie-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

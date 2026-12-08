@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h9-onverwachtekoppijn-result.webp) 
+![Cartoon over onverwachte koppijn](h9-onverwachtekoppijn-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

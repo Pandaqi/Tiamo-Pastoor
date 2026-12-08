@@ -33,7 +33,7 @@ Elke ronde doe je twee dingen: **nieuwe tegels pakken** en **tegels plaatsen** (
 
 Het systeem van tegels pakken is het traditionele "Azul"-systeem dat het spel zo bekend heeft gemaakt. Er liggen meerdere stapels ("factories") op tafel. Jij moet er een kiezen en een kleur opnoemen. Vervolgens krijg jij _alle_ stenen uit de stapel van die kleur; alle overige stenen gaan naar het _midden_. En ja, het midden is óók zo'n stapel, die over tijd dus steeds aantrekkelijker wordt.
 
-![](azul-2-result.webp)
+![Fabrieken en het midden met gekleurde tegels bij Azul Zomerpaviljoen](azul-2-result.webp)
 
 Maar dit spel voegt één ding toe: **jokers**. Als er jokers in de stapel liggen waarvoor je kiest, krijg je er eentje gratis bij. (Als de stapel _alleen maar_ jokers heeft, mag je er slechts eentje pakken.) Zoals je al verwacht, mag je de joker gebruiken voor elke andere kleur.
 
@@ -43,7 +43,7 @@ Maar dan komt de tweede twist, die in mijn ogen cruciaal is voor dit spel: **jok
 
 Als alle stapels op zijn, mag iedereen om de beurt tegels plaatsen. Het bord bestaat uit meerdere "sterren" (één per kleur, plus een regenboogster in het midden). Elke punten van de ster heeft een getal: dat is hoeveel stenen je van die kleur moet _betalen_ om die punt te bouwen.
 
-![](azul-3-result.webp)
+![Persoonlijk spelersbord met sterren van Azul Zomerpaviljoen](azul-3-result.webp)
 
 Op je bord staan verschillende bijzondere plekken. Als je die helemaal _omsluit_ met stenen---dus aan alle aangrenzende kanten ligt een steen---krijg je een bonus: je mag extra tegels uit een open voorraad pakken. Je weet precies wat je kan pakken, en op deze manier kan je in één beurt soms heel veel stenen scoren.
 

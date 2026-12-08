@@ -23,7 +23,7 @@ Ten tweede: ja, ik heb ook lang getwijfeld of ik wel een nieuwe website moest op
 
 Mijn blog is in het Nederlands en gaat over heel veel andere dingen, mijn portfolio gaat over wéér heel veel andere dingen, en de derde website is een tutorial website. Dus ik had een nieuwe plek nodig voor al mijn _game_-gerelateerde bezigheden.
 
-![](pandaqi-website-1-result.webp)
+![Screenshot van de nieuwe Pandaqi-website met een overzicht van spellen](pandaqi-website-1-result.webp)
 
 ## Er staan maar drie spellen op?
 
@@ -43,7 +43,7 @@ Daarnaast, zoals je misschien al had gemerkt, focus ik op één heel specifiek g
 
 Maar ik heb inmiddels een waslijst aan ideeën die ik héél graag zo snel mogelijk uitwerk, dus dat komt wel goed denk ik.
 
-![](pandaqi-website-2-result.webp)
+![Screenshot van de spellensectie van de Pandaqi-website](pandaqi-website-2-result.webp)
 
 ## Wat is er speciaal aan deze website?
 
@@ -53,7 +53,7 @@ Sommige van die opdrachten spelen zich af op de website. Zo heb ik bijvoorbeeld 
 
 Iedereen die ik de website heb laten zien heeft inmiddels enthousiast naar tien panda's lopen zoeken, dus het quest-systeem is in ieder geval geslaagd. Of ze daadwerkelijk de website hebben gelezen, is een andere zaak ...
 
-![](pandaqi-website-3-result.webp)
+![Screenshot van het quest-systeem op de Pandaqi-website](pandaqi-website-3-result.webp)
 
 ## Dus, wat moet ik met deze website?
 

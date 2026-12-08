@@ -15,8 +15,8 @@ Soms slingeren er wekenlang boeken over onze woonkamertafel. Als dat toevallig g
 Zodoende kwam ik bij het boek _Een van ons liegt_ en uiteindelijk ook het vervolg _One of us is Next_ (die is nog niet uit in het Nederlands). Het eerste hoofdstuk was interessant genoeg om door te lezen. En tja, dan moet ik het ook helemaal uitlezen, toch?
 
 {{% image-gallery %}}
-![](one-of-us-is-lying-result.webp)
-![](one-of-us-is-next-result.webp)
+![Boekomslag van Een van ons liegt](one-of-us-is-lying-result.webp)
+![Boekomslag van One of Us Is Next](one-of-us-is-next-result.webp)
 {{% /image-gallery %}}
 
 (Als je jezelf afvraagt: waarom liggen er vreemde boeken op jouw tafel? Dan is het antwoord: ik heb jongere gezinsleden die van alles lenen van de bibliotheek of moeten lezen voor school. En pubers laten dingen slingeren. Ik bestel niet boeken op Bol.com door op willekeurige links te klikken (met een blinddoek op), om vervolgens verrast te zijn met wat ik in huis krijg.)

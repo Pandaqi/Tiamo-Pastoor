@@ -18,7 +18,7 @@ Er komt binnenkort een diepgaand artikel aan over _wat_ ik precies heb gedaan en
 
 Oftewel, bezoek het portfolio hier: [Rode Panda | Portfolio | Freelance Artist][1]
 
-![](rodepanda-grid1.webp) 
+![Projectgrid van het nieuwe Rode Panda-portfolio](rodepanda-grid1.webp) 
 
 Net zoals hiervoor, is het beschikbaar in zowel Nederlands als Engels. (De knop om te switchen staat best groot onderaan de pagina. Ik twijfel nog of ik hem ook bovenaan moet zetten, voor de zekerheid)
 

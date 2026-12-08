@@ -44,7 +44,7 @@ Waar gaat de reeks over? Wat ligt aan de kern ervan?
 
 Na wat puzzelen kwam ik uit op het volgende:
 
-![](levenssaga-logo-color-detail-favicon.webp)
+![Kleurversie van het Levenssaga-logo met detail en favicon](levenssaga-logo-color-detail-favicon.webp)
 
 Niet per se de definitieve versie, maar genoeg om nu mee verder te gaan. (En als je je afvraagt: "hé waar is dat dierenhoofd dan?" Dan stel ik voor dat je dit logo 180 graden draait ;p)
 
@@ -66,7 +66,7 @@ _Waarom wil je per se eilanden en continenten hebben?_ Toen ik dit idee bedacht,
 
 Zo. Laten we dat silhouet eens tekenen.
 
-![](levenssaga-map-v1.webp) 
+![Eerste schets van de wereldkaart in de vorm van het logo](levenssaga-map-v1.webp) 
 
 Ik voel me hier best goed over eigenlijk. Ik had niet verwacht dat deze techniek zo effectief zou zijn xD Het ziet er uniek en stilistisch uit, maar niet te onrealistisch of gemaakt.
 
@@ -79,7 +79,7 @@ Als je de kaart van onze wereld eens erbij pakt, zie je dat deze grote lege vlak
 
 Dus we kunnen twee vliegen in één klap slaan: we vullen deze ruimte op met een hoop eilanden die samen groot genoeg zijn om een hele andere wereld te vormen, maar _ver genoeg_ van de rest om onvindbaar te zijn. (Voor vroege volken met geen technologie of fatsoenlijke schepen.)
 
-![](levenssaga-map-v2.webp) 
+![Wereldkaart aangevuld met eilanden in de lege oceanen](levenssaga-map-v2.webp) 
 
 Oké, beetje druk en chaotisch, maar het idee is er.
 
@@ -108,7 +108,7 @@ Eerste opmerking: als je het verhaal niet hebt gelezen, lijkt dit allemaal wat w
 
 Tweede opmerking: dit is natuurlijk een _work in progress_, dus niks aan de kaart is definitief: lettertype, lettergrootte, lijndikte, precieze afstand van dingen, etcetera. De kaart zal sowieso blijven veranderen zolang er nieuwe verhalen bijkomen, dus hij is nooit definitief.
 
-![](levenssaga-map-v3.webp) 
+![Wereldkaart met bossen, paden, rivieren en tronen](levenssaga-map-v3.webp) 
 
 Dit onthult ook een andere reden waarom ik deze kaart nu wilde maken: het geeft inspiratie.
 
@@ -191,7 +191,7 @@ Bijvoorbeeld:
 
 Hopelijk geeft dit een goed idee van hoe ik zo'n kaart invul.
 
-![](levenssaga-map-v4.webp) 
+![Wereldkaart met alle continenten en locaties uit de verhalen](levenssaga-map-v4.webp) 
 
 ### Continenten & Beschavingen 
 
@@ -217,7 +217,7 @@ Het laatste deel van dit proces gebeurde tegelijkertijd met het uitdenken van de
 
 Vandaar dat werelden nu ineens zijn ingedeeld in provincies/gebieden die gerelateerd zijn aan iets uit de _echte_ wereld.
 
-![](levenssaga-map-v5.webp) 
+![Uiteindelijke wereldkaart met provincies en tijdperken](levenssaga-map-v5.webp) 
 
 ## Een groot probleem: tijd 
 

@@ -17,23 +17,23 @@ Nu je die context weet ...
 
 ### Aardrijkskunde
 
-![](h5-samenvatting-aardrijkskunde-result.webp) 
+![Cartoon-samenvatting van aardrijkskunde](h5-samenvatting-aardrijkskunde-result.webp) 
 
 ### Engels
 
-![](h5-samenvatting-engels-niet-gebruikt-result.webp) 
+![Cartoon-samenvatting van Engels die niet in het boek is gebruikt](h5-samenvatting-engels-niet-gebruikt-result.webp) 
 
 ### Filosofie
 
-![](h5-samenvatting-filosofie-result.webp) 
+![Cartoon-samenvatting van filosofie](h5-samenvatting-filosofie-result.webp) 
 
 ### Geschiedenis
 
-![](h5-samenvatting-geschiedenis-result.webp) 
+![Cartoon-samenvatting van geschiedenis](h5-samenvatting-geschiedenis-result.webp) 
 
 ### Natuurkunde
 
-![](h5-samenvatting-natuurkunde-result.webp) 
+![Cartoon-samenvatting van natuurkunde](h5-samenvatting-natuurkunde-result.webp) 
 
 In de boek worden deze meer verspreid, met tekst ertussen, die de volledige anekdote over mijn samenvattingen vertelt.
 

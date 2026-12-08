@@ -24,7 +24,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/maths/the-shapesquare-stories/
   - key: Ebook / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Shapesquare-Stories-Tiamo-Pastoor/dp/B0GPWHG8BF"
   - key: Ebook / Paperback (Other major stores)
     value: https://books2read.com/u/mZGgL5
 

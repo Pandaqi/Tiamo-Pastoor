@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](glow-in-the-shark.webp)
+![Oplichtende haai in het donker als woordgrap op glow in the dark](glow-in-the-shark.webp)

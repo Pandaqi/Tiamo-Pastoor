@@ -56,13 +56,13 @@ Als je iets goed hebt afgerond, krijg je een vinkje. Als er nog iets mis is, kri
 
 Let op! Je kan ook een uitroepteken krijgen als je iets _anders_ verandert. In dit geval had ik net de "reclametekst" van mijn boek aangepast (door één woordje te veranderen) en werd ik ineens verrast met een error bij mijn omslag!
 
-![](bestseller-1-result.webp) 
+![Screenshot van het stappenplan met een fout bij de omslag](bestseller-1-result.webp) 
 
 ### Algemeen
 
 Dit deel heeft twee secties: _Algemeen_ en _Boekspecificaties_.
 
-![](bestseller-2-result.webp) 
+![Screenshot van de sectie Algemeen bij het aanmaken van een boek](bestseller-2-result.webp) 
 
 De algemene informatie vraagt om je **Boektitel**. De Ondertitel, Auteur en Taal zijn optioneel. Toch raad ik aan om die allemaal zo goed mogelijk in te vullen, want je weet maar nooit wat mensen (of zoekmachines) gebruiken.
 
@@ -70,7 +70,7 @@ De algemene informatie vraagt om je **Boektitel**. De Ondertitel, Auteur en Taal
 Ik was in eerste instantie minder serieus en schreef bij mijn auteursprofiel slechts "Tiamo vind het raar om stukjes over zichzelf te schrijven, dus hij doet het lekker niet" Tja, toen stond dat ineens overal op het internet, dus ik heb het toch maar aangepast.
 {{% /remark %}}
 
-![](bestseller-3-result.webp) 
+![Screenshot van de boekspecificaties zoals formaat en papier](bestseller-3-result.webp) 
 
 De boekspecificatie is het belangrijkere deel, waarbij alle onderdelen verplicht zijn.
 
@@ -96,7 +96,7 @@ Als je denkt "hé, mijn interface ziet er ietsje groter uit", dan heb je gelijk.
 
 ### ISBN
 
-![](bestseller-4-result.webp) 
+![Screenshot van de stap waarin je een ISBN koopt](bestseller-4-result.webp) 
 
 Doet wat het zegt: koop hier een ISBN voor je boek. Dit is _verplicht_ als je het boek wilt verkopen via iets anders dan hun eigen webwinkel.
 
@@ -112,7 +112,7 @@ Iedereen die dit getal opzoekt, zal vinden dat Mijn Bestseller de _publisher_ is
 
 ### Manuscript
 
-![](bestseller-5-result.webp) 
+![Screenshot van de stap voor het uploaden van het manuscript](bestseller-5-result.webp) 
 
 Klik op één van die vierkanten bovenaan voor advies over opmaak en bestandsformaten.
 
@@ -124,13 +124,13 @@ In mijn geval klik ik steeds op het laatste vierkant, want die vertelt mij de in
 
 Upload je bestand, wacht een minuutje, en deze interface gaat naar "stap 2: controleer je drukproef"
 
-![](bestseller-6-result.webp) 
+![Screenshot met het aantal pagina's en kleurenpagina's van de drukproef](bestseller-6-result.webp) 
 
 Hier laat hij zien hoeveel pagina's en kleurenpagina's het systeem heeft ontdekt! Klik op de rode knop om en PDF te krijgen van hoe _zij_ denken dat het geprint moet worden. Controleer dit altijd, van de eerste versie tot de laatste.
 
 ### Informatie
 
-![](bestseller-7-result.webp) 
+![Screenshot van de stap Informatie met beschrijving en categorieën](bestseller-7-result.webp) 
 
 Ook dit spreekt voor zich.
 
@@ -144,7 +144,7 @@ En _trefwoorden_ ... tja, ik weet nooit wat je daarmee moet :p (Ik heb hetzelfde
 
 ### Omslag maken
 
-![](bestseller-8-result.webp) 
+![Screenshot van het omslagprogramma met de snijlijnen](bestseller-8-result.webp) 
 
 Ze leveren een "omslagprogramma". Dan krijg je een aantal sjablonen, die je gedeeltelijk kunt aanpassen, waarin jouw beschrijving automatisch wordt ingevuld.
 
@@ -169,7 +169,7 @@ Als laatste moet je niet de _barcode_ vergeten. Je wilt natuurlijk geen belangri
 
 ### Prijs
 
-![](bestseller-9-result.webp) 
+![Screenshot van de prijsberekening met de marge per winkel](bestseller-9-result.webp) 
 
 Wederom spreekt het voor zich: stel een prijs in, klik op "Bereken", en je krijgt te zien wat het oplevert.
 
@@ -193,7 +193,7 @@ Dit is ook de plek om **je eigen proefexemplaar te bestellen**. Dat is véél go
 
 En dat is het!
 
-![](bestseller-10-result.webp) 
+![Screenshot van de laatste controle voor publicatie](bestseller-10-result.webp) 
 
 Onderaan staan twee dingen die je moet accepteren en dan klik je op de knop! Je hebt een boek gepubliceerd!
 

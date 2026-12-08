@@ -25,7 +25,7 @@ links:
   - key: Ebook / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/themed/easter/tales-of-easter/
   - key: Ebook / paperback / hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Tales-of-Easter-Tiamo-Pastoor/dp/B0GPJ7K41L"
   - key: Ebook / paperback (overige grote winkels)
     value: https://books2read.com/u/31pBVM
 

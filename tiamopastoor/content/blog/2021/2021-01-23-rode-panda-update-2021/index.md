@@ -26,7 +26,7 @@ Dat heb ik toentertijd met bloed, zweet en tranen voor elkaar gekregen ... wat n
 
 De "header" van de website is een groot plaatje van een boom met daarop enkele dieren, waaronder vanzelfsprekend de rode panda. Deze vind ik nog steeds mooi, en geeft de website een duidelijke sfeer, maar ... hij heeft geen functie.
 
-![](rode-panda-update-1-result.webp) 
+![Header van de website met een boom en dieren, waaronder de rode panda](rode-panda-update-1-result.webp) 
 
 Meerdere keren merkte ik dat iemand op het logo klikte met de _verwachting_ om naar de homepage te gaan. Dat doen de meeste websites namelijk: klik het logo, of _iets_ aan de bovenkant, en je gaat _back to home_. Dus dat heb ik ook maar ingevoerd.
 
@@ -38,7 +38,7 @@ Ik weet niet precies waarom ik toentertijd alles rechte hoeken heb gegeven. Miss
 
 Maar bij zo'n "natuurlijk" ontwerp staat het veel beter om ronde en organische vormen te hebben. Schermen zijn vierkant, dus aan een paar rechte lijnen ga je nooit ontkomen, maar de randjes van alle stukken tekst en blokken zijn nu in ieder geval rond.
 
-![](rode-panda-update-2-result.webp) 
+![Screenshot van de website met ronde hoeken](rode-panda-update-2-result.webp) 
 
 ## #4: Plaatjes
 

@@ -9,7 +9,7 @@ categories:
 ---
 De _Grishatrilogie_ is een testament aan het belang van grafisch ontwerpen en dat mensen wel degelijk een boek beoordelen aan diens kaft. De prachtige, unieke, strakke voorkanten van deze boeken zijn de _enige reden_ dat deze boeken op mijn radar kwamen en de _enige reden_ dat ik ze uiteindelijk heb opgepakt en gelezen.
 
-![](grishatrilogie-mooiecovers-result.webp) 
+![De drie strakke covers van de Grishatrilogie naast elkaar](grishatrilogie-mooiecovers-result.webp) 
 
 Ik had geen idee waar het over ging. Het was blijkbaar een recente fantasytrilogie, zeer populair en succesvol, die---hoe kan het ook anders---binnenkort een Netflix adaptatie krijgt.
 

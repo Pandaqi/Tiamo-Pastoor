@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h7-eigenboekschrijven-result.webp) 
+![Cartoon: Eigen boek schrijven](h7-eigenboekschrijven-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

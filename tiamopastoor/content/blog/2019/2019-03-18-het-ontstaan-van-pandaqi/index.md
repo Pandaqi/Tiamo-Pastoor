@@ -102,7 +102,7 @@ Ik koos voor de warme neutrale kleuren _beige_ en _bruin_. Met deze kleuren kan 
 
 Elke categorie kreeg zijn eigen kleurenschema van twee kleuren. Dat was nog best lastig, aangezien er **twaalf** categorieën bleken te zijn. De eerste paar combinaties waren simpel: ik koos een kleur die ik nog niet had gehad en pakte zijn complement (die tegenover de kleur staat in het kleurenwiel). Blauw krijgt oranje, groen krijgt rood, etc. Maar na een tijdje waren mijn kleuren op. Toen heb ik simpelweg kleuren uitgeprobeerd totdat alle categorieën van elkaar te onderscheiden waren. (Een meer heldere of donkere variant van dezelfde kleur pakken werkt niet onderscheidend genoeg.)
 
-![](pandaqi-ndhu-post-01.webp)
+![Kleurenpaletten van de twaalf categorieën op de website](pandaqi-ndhu-post-01.webp)
 
 Met deze keuzes was de website al enorm kleurrijk. Er was alleen nog één probleem: ik had geen accentkleur. Toen ik bijvoorbeeld "links" in de tekst plaatste, waren die haast niet te zien. Hun kleur leek te veel op de andere kleuren.
 
@@ -132,7 +132,7 @@ Ik koos de volgende lettertypes:
 
 Mijn eigen lettertype heet op de website **Panda Script**. Het is gebaseerd op mijn eigen handschrift, maar heeft wel wat aanpassingen om de digitale leesbaarheid te verhogen.
 
-![](pandaqi-ndhu-post-02-result.webp)
+![Voorbeeld van de gebruikte lettertypes en het handgeschreven Panda Script](pandaqi-ndhu-post-02-result.webp)
 
 ### Inhoud & Taalgebruik
 
@@ -148,11 +148,11 @@ Om een ontwerp tot één samenwerkend geheel te maken, gebruikt men vaak visuele
 
 Ik wist al vanaf het begin dat ik iets met **zeshoeken** wilde doen. Ik wilde het menu maken uit een grid van zeshoeken en het icoontje van elke tutorial in een grote zeshoek plaatsen. Gaandeweg verzon ik nog meer toepassingen: een zeshoek kun je ook zien als een vierkant met een pijl naar links en een pijl naar rechts. Dat kon ik gebruiken voor de "vorige tutorial" en "volgende tutorial" knoppen! Zodoende is de zeshoek door het hele ontwerp gaan zitten.
 
-![](pandaqi-header-menu-result.webp)
+![Het menu van de website opgebouwd uit zeshoeken](pandaqi-header-menu-result.webp)
 
 Het tweede terugkerende element was **strakke lijnen** en **grote blokken**. Alles op de website is een groot blok met een effen achtergrond, met aan de linkerzijde een dikke lijn. Je moet het zien als een schrift of notitieblok. De lijn scheidt duidelijk de tutorial zelf met zijn meta-informatie (onderwerp, inhoudsopgave, datum, etc.) Ook deze lijn is---vanwege zijn sterke aanwezigheid---teruggekomen op andere plekken. Zo hebben kopjes een dikke horizontale lijn gekregen, waarmee ze worden "vastgemaakt" aan de verticale lijn. Ook bestaat de inhoudsopgave aan het begin van een volledige course uit een slingerende dikke lijn.
 
-![](pandaqi-ndhu-post-grotelijnen-result.webp)
+![Ontwerp met grote blokken en dikke lijnen, als een notitieblok](pandaqi-ndhu-post-grotelijnen-result.webp)
 
 ### Logo
 
@@ -172,13 +172,13 @@ Ik wilde een duidelijk onderscheid hebben tussen "courses" en "tutorials". Daarn
 
 De oplossing? Een grid van grote vierkante blokken! Elk blok wordt groter als je eroverheen gaat met je muis om aan te geven dat je het kunt klikken.
 
-![](block-course-tutorials-result.webp)
+![Grid van vierkante blokken met courses en tutorials](block-course-tutorials-result.webp)
 
 ### Inklapmenu's & Drop Caps
 
 Het menu van zeshoeken is heel mooi ... maar niet als de gebruiker naar beneden scrollt. Dan verbergt het een groot deel van de inhoud! Dus ik moest een "inklapmenu" maken voor die gevallen.
 
-![](pandaqi-inklapmenu.webp)
+![Het inklapmenu van de website tijdens het scrollen](pandaqi-inklapmenu.webp)
 
 En ik moest de website aanpassen voor mobiele gebruikers. Uiteindelijk was dit vrij makkelijk, omdat ik al rekening ermee had gehouden. Het menu verandert naar een (ander) "inklapmenu". De dikke lijn aan de linkerkant verdwijnt geheel, om meer plaats te maken voor de tutorial zelf. Verder hoefde nauwelijks iets veranderd: dat is het voordeel van een website die zo goed gefocust is op de tutorials zelf en niks eromheen.
 
@@ -188,13 +188,13 @@ Ook andere details werden toegevoegd om het ontwerp wat meer leven in te blazen.
 
 Ik zal niet uitleggen wat ik allemaal voor geks heb moeten doen om _voorbeelden_ werkend te krijgen op de website. De conclusie is: het werkt nu, hoe bijzonder het voorbeeld ook is. En dat is heel belangrijk. Als ik nu artikelen van mezelf teruglees, snap ik soms pas wat ik precies heb gezegd als ik het voorbeeld bekijk. (Ik ben sowieso een gigantisch voorstander van (praktijk)voorbeelden.)
 
-![](pandaqi-voorbeeld-result.webp)
+![Een uitgewerkt codevoorbeeld in een tutorial](pandaqi-voorbeeld-result.webp)
 
 ### Quizjes
 
 Later kreeg ik ook nog het lumineuze idee om een **quiz** toe te voegen aan tutorials. Dus toen heb ik een heel systeem ingebouwd waarmee je makkelijk quizjes kon toevoegen aan tutorials. (Uiteindelijk heb ik 'm alleen gebruikt voor de "Drawing" tutorial, omdat ik verder nog niet direct veel mogelijkheden zag bij de huidige tutorials. Daarover later meer.)
 
-![](pandaqi-quiz.webp)
+![Een quizvraag aan het einde van een tutorial](pandaqi-quiz.webp)
 
 ### Overig
 

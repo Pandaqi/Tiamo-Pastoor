@@ -45,7 +45,7 @@ Deze film---zoals de meeste Nolan films, overigens---gebruikt dat op alle manier
 
 ### Het eerste shot
 
-![](prestige-opening-shot.webp)
+![Het eerste shot van de film The Prestige](prestige-opening-shot.webp)
 
 Het eerste shot is mysterieus en zet de toon. Tegelijkertijd is het _het antwoord op één van de grote mysteries in het verhaal_. Maar dat weet je als kijker op dat moment niet. Ik vind dit geniaal.
 

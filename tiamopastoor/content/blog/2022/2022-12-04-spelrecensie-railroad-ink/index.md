@@ -28,7 +28,7 @@ Na acht rondes heb je dus een redelijk ingevulde wereld en tel je jouw punten: l
 
 De persoon met de meeste punten wint!
 
-![](railroad-ink-game.webp)
+![Ingevuld speelveld van Railroad Ink met spoorlijnen en stations](railroad-ink-game.webp)
 
 ## De pluspunten
 

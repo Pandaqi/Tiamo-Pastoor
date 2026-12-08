@@ -25,7 +25,7 @@ links:
   - key: E-book / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/maths/the-sort-stork/
   - key: E-book / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+    value: "https://www.amazon.com/Sort-Stork-Tiamo-Pastoor/dp/B0GPWQF9SM"
   - key: E-book / Paperback (andere grote winkels)
     value: https://books2read.com/u/3n0MnB
 

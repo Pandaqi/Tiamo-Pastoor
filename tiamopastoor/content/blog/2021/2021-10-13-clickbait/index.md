@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h4-clickbait-result.webp) 
+![Cartoon: Clickbait](h4-clickbait-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

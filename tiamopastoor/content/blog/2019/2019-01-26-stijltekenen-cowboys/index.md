@@ -8,7 +8,7 @@ categories:
 
 ---
 
-![](cowboy-stylizations-1.webp)
+![Eerste poging tot gestileerde cowboytekeningen](cowboy-stylizations-1.webp)
 
 Ik ben op zoek naar een cowboy (en tekenstijl) voor een nieuw spel dat ik aan het ontwikkelen ben. Dit was de eerste poging. Ik vind ze wel leuk geworden 🙂 Ik vind die hoekige nog het meest bijzonder en veelbelovend, hoewel die niet helemaal goed gelukt was. (Hoe teken je hoekig haar!?)
 

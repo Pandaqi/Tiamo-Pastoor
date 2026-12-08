@@ -24,8 +24,8 @@ price:
 links: 
   - key: E-book / PDF (The Wayward Melody)
     value: https://thewaywardmelody.com/explorers/level-1/language/once-upon-a-rhyme/
-  - key: E-book / Paperback / Hardcover (Amazon)
-    value: "@TODO"
+  - key: "E-book (Bol.com)"
+    value: "https://www.bol.com/nl/nl/p/once-upon-a-rhyme-ebook/9300000263293390/"
   - key: E-book / Paperback (andere grote winkels)
     value: https://books2read.com/u/b5yRpl
 

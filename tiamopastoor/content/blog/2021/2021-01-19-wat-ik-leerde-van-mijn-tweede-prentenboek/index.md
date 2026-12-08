@@ -27,7 +27,7 @@ Máár ... het is een prentenboek. Door de overvloed aan tekst, was er soms wein
 
 Dus voor mijn volgende boek? Grotere pagina's en iets minder tekst.
 
-![](prentenboek-1-result.webp)
+![Pagina uit het prentenboek met veel tekst](prentenboek-1-result.webp)
 
 
 ### Geen detail achter de tekst
@@ -38,7 +38,7 @@ Dit had beter gekund. Nu tekende ik soms héél veel detail ... dat je toch niet
 
 Dus voor mijn volgende boek? Van tevoren precies bepalen waar de tekst komt. En dan _tijdens het hele proces_ hier rekening mee houden en er geen detail achter tekenen.
 
-![](prentenboek-2-result.webp)
+![Pagina waarop details achter de tekst verdwijnen](prentenboek-2-result.webp)
 
 ### Geen onregelmatige "vorm"
 
@@ -50,7 +50,7 @@ Maar dat was niet altijd het geval. Soms had ik een vers van 4 regels, waarvan d
 
 Dus voor mijn volgende boek? Van te voren uitmeten hoe lang de zinnen zijn (in mijn gekozen lettertype en plaatsing) en een mooie vorm maken.
 
-![](prentenboek-3-result.webp)
+![Pagina met tekstregels van ongelijke lengte](prentenboek-3-result.webp)
 
 ### Meer visuele trucjes
 
@@ -64,7 +64,7 @@ Hier speelde ik al wel een _beetje_ mee in dit boek. Als iemand iets spreekt, kr
 
 Dus voor mijn volgende boek? De _tekst_ echt zien als een extra visueel element in het ontwerp, in plaats van alleen te kijken naar de _betekenis_ van de woorden zelf.
 
-![](prentenboek-4-result.webp)
+![Pagina met een gekleurde tekstballon als visueel element](prentenboek-4-result.webp)
 
 ## Opzet
 
@@ -80,7 +80,7 @@ Nou, dat was een slecht idee. Het is véél beter om in het moment zelf een rand
 
 Dus voor mijn volgende boek? Zet meteen de bleed als je een nieuw document begint.
 
-![](prentenboek-5-result.webp)
+![Pagina zonder bleed-rand aan de buitenkant](prentenboek-5-result.webp)
 
 ### Kleurruimtes
 
@@ -106,7 +106,7 @@ Dus voor mijn volgende boek? Het liefst bedenk je van te voren wat je doet, door
 
 (Vraag: _waarom ga je niet terug om die eerste tekeningen te veranderen?_ Omdat het een eindeloze cirkel is. Tegen de tijd dat de eerste tekening een "upgrade" hebben gekregen, ben ik weer ietsje beter en vind ik dat de _laatste_ tekeningen een upgrade moeten krijgen. Zolang het er goed uitziet, moet je op een gegeven moment zeggen: nu is het af. Bovendien past het eigenlijk best goed bij het verhaal dat de tekenstijl zo veranderd.)
 
-![](prentenboek-6-result.webp)
+![Vergelijking van tekenstijlen binnen hetzelfde boek](prentenboek-6-result.webp)
 
 ## Tekenen
 
@@ -142,7 +142,7 @@ Maar probeer bij de grootste voorwerpen, die het meeste aandacht eisen, zelf je 
 
 Dus voor mijn volgende boek? Waarschijnlijk ga ik in elk plaatje een _grondlaag_ maken met bovenstaande methode, maar de echte gedetailleerde schaduw handmatig tekenen.
 
-![](prentenboek-7-result.webp)
+![Tekening met schaduwen die met een brush zijn aangebracht](prentenboek-7-result.webp)
 
 ### Schaduwen II
 
@@ -158,7 +158,7 @@ Met elk boek leer ik opnieuw: _meer contrast! Meer!_
 
 Oftewel: wees niet bang om schaduwen héél donker te maken, en highlights héél licht. (Iets dat ik nog steeds veel moet oefenen.)
 
-![](prentenboek-8-result.webp)
+![Tekening met sterk contrast tussen licht en donker](prentenboek-8-result.webp)
 
 ### Suggestieve textuur
 
@@ -172,7 +172,7 @@ Dus ik leerde om vrij "willekeurig" donkere en lichte strepen te zetten, om die 
 
 Hier zit geen "logica" achter. Dit is puur werken met je ogen en dingen proberen, nieuwe lijnen en kleuren toevoegen, totdat je tevreden bent.
 
-![](prentenboek-9-result.webp)
+![Tekening van water met gemengde lichte en donkere strepen](prentenboek-9-result.webp)
 
 ### Back to Front
 
@@ -188,7 +188,7 @@ Dus voor mijn volgende boek? Begin met de achtergrond. Begin met de grote blokke
 
 Dit helpt _enorm_ om de algemene kleuren en perspectieven kloppend te maken. Daarna kan je er naar hartenlust overheen tekenen (in een andere laag!) voor de details in de voorgrond.
 
-![](prentenboek-10-result.webp)
+![Tekening met een kleurverloop als achtergrond](prentenboek-10-result.webp)
 
 ### Verschillende locaties
 

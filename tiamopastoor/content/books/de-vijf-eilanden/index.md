@@ -56,8 +56,8 @@ The book finished in 11th place. With the feedback from the jury I could improve
 Below are a few photos of my own proof copy of the book. The book was published independently, and I have noticed that people like to see "proof" of what the book looks like!
 
 {{% image-gallery %}}
-![](de-vijf-eilanden-voorkant.webp)
-![](de-vijf-eilanden-achterkant.webp)
-![](de-vijf-eilanden-bijzondere-plaatjes-hoofdstukken.webp)
-![](de-vijf-eilanden-binnenkant.webp)
+![Front cover of The Five Islands](de-vijf-eilanden-voorkant.webp)
+![Back cover of The Five Islands](de-vijf-eilanden-achterkant.webp)
+![Interior pages with the special illustrations for each chapter](de-vijf-eilanden-bijzondere-plaatjes-hoofdstukken.webp)
+![Interior spread of The Five Islands](de-vijf-eilanden-binnenkant.webp)
 {{% /image-gallery %}}

@@ -33,7 +33,7 @@ De korte versie? Het is een soort _air hockey_ of _tafelvoetbal_, maar dan met m
 
 De lange versie? Lees verder.
 
-![](klask-2.webp) 
+![Klask-bord met magnetische poppetjes en witte magneetjes](klask-2.webp) 
 
 Klask bestaat uit een plat houten bord en een hele rits sterke magneten.
 

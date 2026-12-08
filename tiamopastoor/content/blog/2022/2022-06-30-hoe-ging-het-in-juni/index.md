@@ -74,7 +74,7 @@ Ik zal een voorbeeld geven. Zoals meestal, maak ik deze spellen als "One Paper G
 
 Linksboven zie je een rijtje hints. Deze worden (in het geheim) _verspreid_ over de spelers, dus iedereen krijgt er maar één of twee. Maar als je ze allemaal weet? Dan wijzen ze precies naar één vakje op deze kaart. Daar ligt dan de "schat".
 
-![](treasure-hunt-ndhu-webp.webp) 
+![Voorbeeldkaart van een One Paper Game met de hints linksboven](treasure-hunt-ndhu-webp.webp) 
 
 Maar dit is slechts de saaiste, meest simpele toepassing!
 

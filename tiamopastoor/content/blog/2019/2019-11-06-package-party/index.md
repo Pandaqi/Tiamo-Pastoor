@@ -13,9 +13,9 @@ Jaja, het is weer die tijd van het jaar: ik ben druk bezig geweest met een groot
 Deze keer is het een gezellig computerspel genaamd **Package Party**. (Hoewel die naam eventueel nog gaat veranderen.)
 
 {{% image-gallery %}}
-![](for-ndhu-result.webp)
-![](for-ndhu-2-result.webp)
-![](for-ndhu-3-result.webp)
+![Screenshot van het computerspel Package Party](for-ndhu-result.webp)
+![Screenshot van het spel Package Party](for-ndhu-2-result.webp)
+![Screenshot van het speelveld van Package Party](for-ndhu-3-result.webp)
 {{% /image-gallery %}}
 
 Het is een **couch co-op** spel, wat betekent dat

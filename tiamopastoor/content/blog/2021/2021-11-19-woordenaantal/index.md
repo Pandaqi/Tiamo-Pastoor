@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h6-woordenaantallen-result.webp) 
+![Cartoon: Woordenaantal](h6-woordenaantallen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

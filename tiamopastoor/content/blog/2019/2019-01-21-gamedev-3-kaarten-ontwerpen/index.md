@@ -104,7 +104,7 @@ Het leek me leuk om de interface van de TomTom na te maken, omdat dat precies is
 
 In die interface staat doorgaans de _tijd_, hoeveel _kilometer_ men nog moet, etc. Deze heb ik allemaal niet nodig en hoef ik dus niet op de kaart te zetten. Dat scheelt weer ruimte en complexiteit! Hieronder heb ik een kale (snelle) representatie getekend van zo'n TomTom interface:
 
-![](naivigation-navigationcards-02-result.webp)
+![Kale snelle schets van een TomTom-navigatiescherm](naivigation-navigationcards-02-result.webp)
 
 Natuurlijk moet deze kaart "rechtdoor op dezelfde weg" voorstellen.
 
@@ -121,7 +121,7 @@ Ik mis nog een aantal cruciale onderdelen:
 
 De volgende iteratie van het ontwerp zag er als volgt uit:
 
-![](naivigation-navigationcards-version2-02-result.webp)
+![Tweede versie van de navigatiekaart met rand en pijlen](naivigation-navigationcards-version2-02-result.webp)
 
 Dit zijn de belangrijkste veranderingen:
 
@@ -139,7 +139,7 @@ Misschien heb ik liever een lijn over de weg die de route aangeeft, alsof je een
 
 Dit is de derde iteratie van het ontwerp:
 
-![](naivigation-navigationcards-version3-02-result.webp)
+![Derde versie van de navigatiekaart met route over de weg](naivigation-navigationcards-version3-02-result.webp)
 
 Ten eerste: de verkleinde hoeksymbooltjes vind ik geen succes. Toegegeven, de rest krijgt nu meer ruimte en de kaart is minder druk. Maar de grootte klopt niet meer en deze symbolen staan niet meer op dezelfde lijn als de andere objecten. Mede daardoor ziet het er gewoon onhandig en chaotisch uit. (Ik vind de symbooltjes wel heel schattig, zo klein.) Dus ik ga waarschijnlijk terug naar de oude symbolen, zorg dat ze mooi op één lijn staan met de rest, en kijk waar ik ruimte vandaan kan toveren.
 
@@ -180,7 +180,7 @@ In het midden van de kaart zet ik datzelfde symbool, maar dan veel groter. Waars
 
 Aangezien deze kaart bijna compleet bestaat uit symbolen, maakte ik eerst de symbolen. (Zo wist ik de afmetingen, kleuren en andere restricties voordat ik de gehele kaart begon te ontwerpen.)
 
-![](naivigation-drivingcards-result.webp)
+![Symbolen voor de autokaarten: pijlen voor vooruit, achteruit en draaien](naivigation-drivingcards-result.webp)
 
 Een paar opmerkingen:
 
@@ -196,7 +196,7 @@ Veel van ons werk is al gedaan (toen ik hiervoor de navigatiekaarten ontwierp). 
 
 De grootste uitdaging is: symbolen op de vier hoeken plaatsen. Mijn idee was om een soort "autootje" van bovenaf te tekenen, die op elke hoek te plaatsen, en daarin het symbool (in het klein, natuurlijk) te plaatsen. Laten we kijken hoe dat eruit ziet.
 
-![](naivigation-drivingcards-version2-result.webp)
+![Tweede versie van de autokaart met autootjes in de hoeken](naivigation-drivingcards-version2-result.webp)
 
 Zoals je ziet heb ik enkele van de "draaipijlen" veranderd. Ik was benieuwd of dit mooier en/of duidelijker was dan alleen een groene/rode kop van de pijl. Het eerste ontwerp (groene rand) is mooi consistent met de andere kaarten, maar het tweede ontwerp (helemaal groene pijl) vind ik iets sterker. In het algemeen kun je dan het beste _beide werelden combineren_: ik kleur alle pijlen helemaal in (ipv alleen de rand), zelfs bij de "vooruit"pijlen die ik zo ook wel goed vond.
 
@@ -208,7 +208,7 @@ Het enige kritiekpuntje is dat de draaisymbooltjes teveel op elkaar lijken én t
 
 Dit is de uiteindelijke versie voor alle kaarten:
 
-![](naivigation-drivingcards-version3-result.webp)
+![Definitieve autokaarten met groene en rode pijlen](naivigation-drivingcards-version3-result.webp)
 
 Wederom, natuurlijk is dit niet perfect of "100% af". Maar dit artikel gaat dan ook over het ontwerpen van bruikbare, leesbare kaarten. In dit geval ben ik tevreden omdat:
 
@@ -226,7 +226,7 @@ _Wat bedoel je met "losser_/_speelser"?_ De kaarten hierboven zijn vrij strak en
 
 Dit zijn de eerste pogingen/iteraties met het papieren vliegtuigje:
 
-![](naivigation-actioncards-result.webp)
+![Eerste versie van de actiekaart met een papieren vliegtuigje](naivigation-actioncards-result.webp)
 
 In eerste instantie wilde ik de kaart blauw maken. Want papieren vliegtuigje = lucht = blauw. Maar toen zag ik dat ik bij de routetegels al blauw had gebruikt (voor water) én een donkerpaars (voor stenen). Ik wilde niet dat spelers dachten dat deze actiekaart iets te maken had met water/steen. Het zou alleen maar verwarring veroorzaken, omdat spelers onbewust dat patroon denken te zien.
 

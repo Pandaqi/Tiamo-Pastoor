@@ -29,9 +29,9 @@ In dit artikel wil ik uitleggen waarom ik uiteindelijk _toch_ de website heb bew
 
 Hieronder wat voorbeelden van hoe de oude website eruitzag.
 
-![](pandaqi-header-clicked.webp) 
+![Screenshot van de oude Pandaqi-startpagina met uitgeklapt menu](pandaqi-header-clicked.webp) 
 
-![](pandaqi-tutorial-heading-and-quick-contents.webp) 
+![Screenshot van een oude tutorialpagina met kop en snelle inhoudsopgave](pandaqi-tutorial-heading-and-quick-contents.webp) 
 
 ## Stap 1: objectief kijken
 
@@ -129,7 +129,7 @@ Ik had echt _veel_ tijd gestoken in het menu bovenaan. Het was een golvend grid 
 
 In de praktijk betekende dit duizenden regels code. Zodat ik een groot blok bovenaan de website had dat constant in de weg zat en ruimte opnam. En grotendeels leeg was, omdat niet alle categorieën (veel) inhoud hadden. Als ik zelf de website gebruikte, sloeg ik het menu ook altijd over.
 
-![](pandaqi-header.webp) 
+![Het oude hexagonen-hoofdmenu bovenaan de website](pandaqi-header.webp) 
 
 Kortom: ik bouwde de website helemaal opnieuw. Dankzij moderne technologie kon de code nu veel korter en beter. Alle onderdelen die achteraf gezien achterlijk waren, gingen weg. En waar mogelijk voegde ik verbeteringen toe.
 
@@ -140,9 +140,9 @@ Kortom: ik bouwde de website helemaal opnieuw. Dankzij moderne technologie kon d
   * Elke categorie had z'n eigen kleurenschema. Maar ... die werd alleen gebruikt op _drie_ plekken en verder niet! De nieuwe website gebruikt subtiel het kleurenschema van je huidige tutorial over de _hele_ lay-out.
   * Op dezelfde manier kwam dat _zeshoekenthema_ eigenlijk nergens meer terug. Nu zit het voor kopjes, subtiel in de achtergrond, achter icoontjes. Ik wist zelfs de voorpagina een _zeshoekig grid_ te maken! (Met wat kunst- en vliegwerk, dat wel.)
 
-![](pandaqi-general-article.webp) 
+![Nieuwe tutorialpagina met artikel, kaders en icoontjes](pandaqi-general-article.webp) 
 
-![](pandaqi-special-boxes-inside.webp) 
+![Speciale kaders en boxen binnen een nieuwe tutorial](pandaqi-special-boxes-inside.webp) 
 
 De conclusie? 
 
@@ -151,9 +151,9 @@ De conclusie?
   * Ik kan alles bereiken met simpele tags in de Markdown. (Bijvoorbeeld, code+plaatje naast elkaar krijg ik door `{{/*< double-view >*/}}` te typen. Met eventueel wat argumenten daarna om dingen aan te passen.)
   * De website is veel schoner, professioneler, strakker. Het maakt het een beetje "kaal", dat wel. Maar aan het einde van de dag zullen mensen die de tutorials zoeken vooral de _informatie_ willen, zo duidelijk en snel mogelijk. Dat zou ik nu willen, in ieder geval. Dat de website mooi en levendig is ... dat is een bijzaak.
 
-![](pandaqi-double-view.webp) 
+![Code en afbeelding naast elkaar in de nieuwe lay-out](pandaqi-double-view.webp) 
 
-![](pandaqi-image-and-sidenote.webp) 
+![Afbeelding met zijnotitie in de nieuwe lay-out](pandaqi-image-and-sidenote.webp) 
 
 ## Stap 4: schrijven kan altijd beter
 

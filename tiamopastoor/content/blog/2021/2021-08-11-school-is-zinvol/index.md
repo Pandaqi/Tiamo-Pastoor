@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h0-zinlozefeitjes-result.webp) 
+![Cartoon met zinloze feitjes die je op school leert](h0-zinlozefeitjes-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 

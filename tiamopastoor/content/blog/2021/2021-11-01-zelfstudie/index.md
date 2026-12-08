@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](h7-zelfstudie-1-result.webp) 
+![Cartoon: Zelfstudie](h7-zelfstudie-1-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
