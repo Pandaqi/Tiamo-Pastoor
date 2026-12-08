@@ -3,7 +3,7 @@ title: 'Timely Transports: Versie 2.0!'
 author: tiamopastoor
 date: 2021-02-22T15:00:56+00:00
 language: nl
-thumb: /uploads/2020/08/NameLogo_result.webp
+thumb: namelogo-result.webp
 categories:
   - Games
 

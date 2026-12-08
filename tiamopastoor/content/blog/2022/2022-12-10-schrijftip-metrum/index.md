@@ -31,7 +31,7 @@ Zie hieronder een voorbeeld van een zin dialoog die ik verbeterde. Onderstreepte
 
 > **Origineel:** "Geef mij een reden voor oorlog"
 
-**Metrum:** "<span style="text-decoration: underline;">Le</span>ver <span style="text-decoration: underline;">mij</span> een <span style="text-decoration: underline;">re</span>den <span style="text-decoration: underline;">om</span> te <span style="text-decoration: underline;">vech</span>ten"
+**Metrum:** "<span class="text-underline">Le</span>ver <span class="text-underline">mij</span> een <span class="text-underline">re</span>den <span class="text-underline">om</span> te <span class="text-underline">vech</span>ten"
 
 Het klinkt poëtischer, deftiger, met meer zorgvuldigheid uitgesproken of opgeschreven. Als je de moeite erin steekt om je zinnen dus constant net wat aan te passen.
 
@@ -47,7 +47,7 @@ Het patroon kan in principe alles zijn, maar er zijn vijf bekende types die het 
   * **Anapest:** zwak---zwak---sterk
   * **Fibrachus:** zwak---sterk---zwak
 
-Deze kan je onthouden doordat het woord _zelf_ volgens het metrum gaat. (<span style="text-decoration: underline;">Jam</span>be, tro<span style="text-decoration: underline;">chee</span>, enzovoort.)
+Deze kan je onthouden doordat het woord _zelf_ volgens het metrum gaat. (<span class="text-underline">Jam</span>be, tro<span class="text-underline">chee</span>, enzovoort.)
 
 Ik heb de jambe en trochee _omgedraaid_ qua betekenis, zodat deze makkelijke regel geldt. Officieel zijn deze dus andersom: jambe is zwak-sterk, trochee is sterk-zwak. Maar dat is onnodig verwarrend. Blijkbaar ben ik het soort persoon dat het leven liever simpel houdt dan technisch correct.
 
@@ -69,7 +69,7 @@ Woorden met één lettergreep zijn natuurlijk handig om het uit te laten komen. 
 
 Je kan het patroon **breken**, maar eigenlijk alleen op het einde. Dus de hele zin volgt een patroon, maar de _laatste_ keer verandert het. Dat deden die gekke Romeinen vroeger ook, zoals bij de Hendecasyllabus: een vers met elf lettergrepen. De zin bestond uit 4 stukjes metrum van _twee lettergrepen_, maar voor het einde pakten ze één van de types met _drie lettergrepen_ => 4*2 + 3 = 11.
 
-Bijvoorbeeld: "Je <span style="text-decoration: underline;">weet</span> | de <span style="text-decoration: underline;">weg</span> | is <span style="text-decoration: underline;">lang</span> | maar <span style="text-decoration: underline;">het</span> | is <span style="text-decoration: underline;">no</span>dig"
+Bijvoorbeeld: "Je <span class="text-underline">weet</span> | de <span class="text-underline">weg</span> | is <span class="text-underline">lang</span> | maar <span class="text-underline">het</span> | is <span class="text-underline">no</span>dig"
 
 ## Enkele voorbeelden
 
@@ -77,19 +77,19 @@ Om het af te maken zal ik nog wat voorbeelden geven van zinnen dialoog die ik an
 
 In _de levenssaga_ spreken enkele goden meestal volgens metrum, want het geeft hen een soort deftige en bovennatuurlijke sfeer.
 
-> **Origineel: **"<span style="text-decoration: underline;">Wie</span> van <span style="text-decoration: underline;">jul</span>lie <span style="text-decoration: underline;">is</span> <span style="text-decoration: underline;">Le</span>on?"
+> **Origineel: **"<span class="text-underline">Wie</span> van <span class="text-underline">jul</span>lie <span class="text-underline">is</span> <span class="text-underline">Le</span>on?"
 
-**Metrum:** "<span style="text-decoration: underline;">Wie</span> van <span style="text-decoration: underline;">jul</span>lie <span style="text-decoration: underline;">noemt</span> zich <span style="text-decoration: underline;">Le</span>on?"
+**Metrum:** "<span class="text-underline">Wie</span> van <span class="text-underline">jul</span>lie <span class="text-underline">noemt</span> zich <span class="text-underline">Le</span>on?"
 
-> **Origineel:** "Het <span style="text-decoration: underline;">is</span> de <span style="text-decoration: underline;">e</span>ni<span style="text-decoration: underline;">ge</span> <span style="text-decoration: underline;">hint</span> <span style="text-decoration: underline;">die</span> we <span style="text-decoration: underline;">heb</span>ben." (een rotzooitje als je het zo ziet)
+> **Origineel:** "Het <span class="text-underline">is</span> de <span class="text-underline">e</span>ni<span class="text-underline">ge</span> <span class="text-underline">hint</span> <span class="text-underline">die</span> we <span class="text-underline">heb</span>ben." (een rotzooitje als je het zo ziet)
 
-**Metrum:** "Het <span style="text-decoration: underline;">is</span> de <span style="text-decoration: underline;">eer</span>ste <span style="text-decoration: underline;">hint</span> die <span style="text-decoration: underline;">ons</span> be<span style="text-decoration: underline;">reikt</span>."
+**Metrum:** "Het <span class="text-underline">is</span> de <span class="text-underline">eer</span>ste <span class="text-underline">hint</span> die <span class="text-underline">ons</span> be<span class="text-underline">reikt</span>."
 
 Maar het wordt niet altijd "deftiger". Het voorbeeld hieronder is juist simpeler dankzij het metrum.
 
-> **Origineel: **"<span style="text-decoration: underline;">Waa</span>rom <span style="text-decoration: underline;">zou</span>den die ont<span style="text-decoration: underline;">voer</span>ders <span style="text-decoration: underline;">dit</span> aan <span style="text-decoration: underline;">jou</span> <span style="text-decoration: underline;">ge</span>ven?" (gaat lang goed, tot het einde)
+> **Origineel: **"<span class="text-underline">Waa</span>rom <span class="text-underline">zou</span>den die ont<span class="text-underline">voer</span>ders <span class="text-underline">dit</span> aan <span class="text-underline">jou</span> <span class="text-underline">ge</span>ven?" (gaat lang goed, tot het einde)
 
-**Metrum:** "<span style="text-decoration: underline;">Waa</span>rom <span style="text-decoration: underline;">ga</span>ven <span style="text-decoration: underline;">die</span> ont<span style="text-decoration: underline;">voer</span>ders <span style="text-decoration: underline;">dit</span> aan <span style="text-decoration: underline;">jou</span>?"
+**Metrum:** "<span class="text-underline">Waa</span>rom <span class="text-underline">ga</span>ven <span class="text-underline">die</span> ont<span class="text-underline">voer</span>ders <span class="text-underline">dit</span> aan <span class="text-underline">jou</span>?"
 
 _De levenssaga_ zijn universele verhalen, dus ook voor kinderen, en daarom gebruik ik vooral het korte metrum voor simpele zinnen. De langere variant levert automatisch langere zinnen op met woorden die een klein kind misschien niet kent.
 

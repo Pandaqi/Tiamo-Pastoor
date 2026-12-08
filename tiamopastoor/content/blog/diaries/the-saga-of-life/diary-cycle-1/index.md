@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-10-22T08:21:58+00:00
 language: nl
 categories: ["Diary"]
-thumb: levenssaga_portrait_logo.webp
+thumb: levenssaga-portrait-logo.webp
 layout: horizontal
 
 ---
@@ -547,7 +547,7 @@ Hier, ik zal het laten zien. De bovenste drie versies zijn best mooi ... in het 
 
 De uiteindelijke versie (midden onder) is veel simpeler dan de rest en laat meer zien van een buitenaards wezen. Maar op de website, op klein formaat, is dit véél mooier en duidelijker.
 
-![Moeite met icoontjes](/uploads/2022/10/levenssaga_icoontjes_trouble-1.webp)
+![Moeite met icoontjes](levenssaga-icoontjes-trouble-1.webp)
 
 (Op diezelfde manier zijn de meeste icoontjes wel een paar keer veranderd, want eerst maakte ik de lijnen te dik, en toen te dun en gedetailleerd, totdat ik eindelijk ongeveer de juiste groottes vond.)
 

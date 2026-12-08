@@ -5,7 +5,7 @@ date: 2023-12-16
 language: en
 categories: ["Reviews", "Book Reviews"]
 layout: "horizontal"
-thumb: percy_jackson_header.webp
+thumb: percy-jackson-header.webp
 ---
 
 Many moons ago I bought my first computer and an iPod Nano. Seriously unimpressive today, but at that time, the best thing Apple had to offer. After listening to music for months, I figured out how to put _movies_ onto that iPod.

@@ -3,7 +3,7 @@ title: 'Carving Pumpkins & Dwarfing Dumplings'
 author: tiamopastoor
 date: 2022-01-30T15:00:00+00:00
 language: nl
-thumb: /uploads/2022/01/carvingpumpkins_header.webp
+thumb: carvingpumpkins-header.webp
 categories:
   - Games
 

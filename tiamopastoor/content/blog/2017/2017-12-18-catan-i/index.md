@@ -34,7 +34,7 @@ Als je niet hoeft te weten wat ik precies heb gedaan, maar alleen de resultaten 
 
 ... zijn lang. Hier is een incomplete samenvatting. Ter herinnering, zo ziet het zeshoekige bord eruit:
 
-![Hoewel blauw heel lang leek te winnen, heeft geel dit potje op het laatste moment binnengesleept. Way to go, yellow. Rood was hopeloos.](/uploads/2017/12/output_state_000.png)
+![Hoewel blauw heel lang leek te winnen, heeft geel dit potje op het laatste moment binnengesleept. Way to go, yellow. Rood was hopeloos.](output-state-000.webp)
 
 Om de beurt doet elke speler het volgende:
 

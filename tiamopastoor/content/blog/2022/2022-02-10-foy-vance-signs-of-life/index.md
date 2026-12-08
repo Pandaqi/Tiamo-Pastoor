@@ -7,7 +7,7 @@ categories:
   - Miscellaneous
 
 layout: horizontal
-thumb: signs_of_life.webp
+thumb: signs-of-life.webp
 ---
 
 Welkom bij het volgende artikel in de reeks "dingen die niet de aandacht krijgen die ze verdienen"

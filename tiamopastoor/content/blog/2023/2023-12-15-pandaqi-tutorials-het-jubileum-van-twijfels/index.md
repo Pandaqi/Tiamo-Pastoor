@@ -29,9 +29,9 @@ In dit artikel wil ik uitleggen waarom ik uiteindelijk _toch_ de website heb bew
 
 Hieronder wat voorbeelden van hoe de oude website eruitzag.
 
-![](/uploads/2022/11/pandaqi_header_clicked.webp) 
+![](pandaqi-header-clicked.webp) 
 
-![](/uploads/2022/11/pandaqi_tutorial_heading_and_quick_contents.webp) 
+![](pandaqi-tutorial-heading-and-quick-contents.webp) 
 
 ## Stap 1: objectief kijken
 
@@ -129,7 +129,7 @@ Ik had echt _veel_ tijd gestoken in het menu bovenaan. Het was een golvend grid 
 
 In de praktijk betekende dit duizenden regels code. Zodat ik een groot blok bovenaan de website had dat constant in de weg zat en ruimte opnam. En grotendeels leeg was, omdat niet alle categorieën (veel) inhoud hadden. Als ik zelf de website gebruikte, sloeg ik het menu ook altijd over.
 
-![](/uploads/2022/11/pandaqi_header.webp) 
+![](pandaqi-header.webp) 
 
 Kortom: ik bouwde de website helemaal opnieuw. Dankzij moderne technologie kon de code nu veel korter en beter. Alle onderdelen die achteraf gezien achterlijk waren, gingen weg. En waar mogelijk voegde ik verbeteringen toe.
 
@@ -140,9 +140,9 @@ Kortom: ik bouwde de website helemaal opnieuw. Dankzij moderne technologie kon d
   * Elke categorie had z'n eigen kleurenschema. Maar ... die werd alleen gebruikt op _drie_ plekken en verder niet! De nieuwe website gebruikt subtiel het kleurenschema van je huidige tutorial over de _hele_ lay-out.
   * Op dezelfde manier kwam dat _zeshoekenthema_ eigenlijk nergens meer terug. Nu zit het voor kopjes, subtiel in de achtergrond, achter icoontjes. Ik wist zelfs de voorpagina een _zeshoekig grid_ te maken! (Met wat kunst- en vliegwerk, dat wel.)
 
-![](/uploads/2022/11/pandaqi_general_article.webp) 
+![](pandaqi-general-article.webp) 
 
-![](/uploads/2022/11/pandaqi_special_boxes_inside.webp) 
+![](pandaqi-special-boxes-inside.webp) 
 
 De conclusie? 
 
@@ -151,9 +151,9 @@ De conclusie?
   * Ik kan alles bereiken met simpele tags in de Markdown. (Bijvoorbeeld, code+plaatje naast elkaar krijg ik door `{{/*< double-view >*/}}` te typen. Met eventueel wat argumenten daarna om dingen aan te passen.)
   * De website is veel schoner, professioneler, strakker. Het maakt het een beetje "kaal", dat wel. Maar aan het einde van de dag zullen mensen die de tutorials zoeken vooral de _informatie_ willen, zo duidelijk en snel mogelijk. Dat zou ik nu willen, in ieder geval. Dat de website mooi en levendig is ... dat is een bijzaak.
 
-![](/uploads/2022/11/pandaqi_double_view.webp) 
+![](pandaqi-double-view.webp) 
 
-![](/uploads/2022/11/pandaqi_image_and_sidenote.webp) 
+![](pandaqi-image-and-sidenote.webp) 
 
 ## Stap 4: schrijven kan altijd beter
 

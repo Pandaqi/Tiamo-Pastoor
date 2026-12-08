@@ -6,7 +6,7 @@ language: nl
 categories:
   - Releases
 layout: horizontal
-thumb: /uploads/2023/03/jmhez_voorkant.webp
+thumb: jmhez-voorkant.webp
 ---
 
 Vandaag is mijn nieuwe jongerenroman uitgekomen: **Jij moet het eerst zeggen**! 

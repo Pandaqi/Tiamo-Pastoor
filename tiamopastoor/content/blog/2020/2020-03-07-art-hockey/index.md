@@ -3,7 +3,7 @@ title: Art Hockey!
 author: tiamopastoor
 date: 2020-03-07T17:39:49+00:00
 language: nl
-thumb: /uploads/2020/03/art_hockey_namelogo_result.webp
+thumb: art-hockey-namelogo-result.webp
 categories:
   - Games
 

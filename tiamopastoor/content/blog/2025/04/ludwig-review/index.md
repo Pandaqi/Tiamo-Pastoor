@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2025-04-01
 language: en
 categories: ["Reviews", "Series Reviews"]
-thumb: ludwig_header.webp
+thumb: ludwig-header.webp
 layout: "horizontal"
 ---
 

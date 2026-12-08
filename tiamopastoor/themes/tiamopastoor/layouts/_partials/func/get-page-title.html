@@ -1,0 +1,24 @@
+{{- $title := .Title -}}
+{{- $site := site.Title -}}
+
+{{- if .IsHome -}}
+  {{- $title = site.Params.homeTitle | default (printf "%s | Author Website" $site) -}}
+{{- else -}}
+  {{- $parts := slice $title -}}
+  {{- $section := .CurrentSection -}}
+  {{- if and $section (ne $section.Title $title) (ne $section.Kind "home") -}}
+    {{- $parts = $parts | append $section.Title -}}
+  {{- end -}}
+  {{- $parts = $parts | append $site -}}
+  {{- $title = delimit $parts " | " -}}
+
+  {{- if .IsNode -}}
+    {{- with .Paginator -}}
+      {{- if gt .PageNumber 1 -}}
+        {{- $title = printf "%s (Page %d)" $title .PageNumber -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $title -}}

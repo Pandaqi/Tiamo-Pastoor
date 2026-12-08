@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Book Reviews
 
-thumb: /uploads/2022/07/the-greatcoats-series-1.webp
+thumb: the-greatcoats-series-1.webp
 ---
 
 Ik was heel positief over mijn vorige boekenreeks die ik had gelezen: [De Openbaringen van Riyria](/blog/2021/2021-12-24-boekrecensie-de-openbaringen-van-riyria/).

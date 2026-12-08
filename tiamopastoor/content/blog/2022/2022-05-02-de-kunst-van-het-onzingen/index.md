@@ -6,37 +6,37 @@ language: nl
 enclosure:
   - |
     |
-        /uploads/2022/04/Keeping-the-Sunset.mp3
+        keeping-the-sunset.mp3
         833280
         audio/mpeg
         
   - |
     |
-        /uploads/2022/04/Hannibal-Lecter.mp3
+        hannibal-lecter.mp3
         1505160
         audio/mpeg
         
   - |
     |
-        /uploads/2022/04/Play-this-mess.ogg
+        play-this-mess.ogg
         0
         audio/ogg
         
   - |
     |
-        /uploads/2022/04/Set-Sail.ogg
+        set-sail.ogg
         0
         audio/ogg
         
   - |
     |
-        /uploads/2022/04/I-love-the-way-you.mp3
+        i-love-the-way-you.mp3
         1718330
         audio/mpeg
         
   - |
     |
-        /uploads/2022/04/The-Banjo-Song.mp3
+        the-banjo-song.mp3
         1534280
         audio/mpeg
         
@@ -82,7 +82,7 @@ En ik heb er een paar geselecteerd die de kunst van het onzingen goed illustrere
 
 **Keeping the Sunset on my Side---Keeping the Sunset**: 
 
-{{% audio src="/uploads/2022/04/Keeping-the-Sunset.mp3" %}}
+{{% audio src="keeping-the-sunset.mp3" %}}
 
 _Wat zeg ik in hemelsnaam?_ Ik heb geen idee. 
 
@@ -98,7 +98,7 @@ Maar het klinkt goed, toch? Dat is het punt. Het _idee_ vastleggen en iets meer 
 
 **Is it Too Much to Ask?---In The Meadow:**
 
-{{% audio src="/uploads/2022/04/Hannibal-Lecter.mp3" %}}
+{{% audio src="hannibal-lecter.mp3" %}}
 
 _Wat zeg ik in hemelsnaam?_ Tja, deze keer is het nog onduidelijker. Soms komt er een woord, soms is het meer een klank.
 
@@ -110,7 +110,7 @@ Tevens mijn excuses voor de valse gitaar. Ik had op dit moment (volgens mij) all
 
 **Feast your Eyes on Me---Play This Mess:** 
 
-{{% audio src="/uploads/2022/04/Play-this-mess.ogg" %}}
+{{% audio src="play-this-mess.ogg" %}}
 
 Al vanaf de eerste zin hoor je dat dit de demoversie is :p "Hey lady from my memory" (de tekst van het officiële nummer) is hier "Hey lady in the backseat"
 
@@ -128,7 +128,7 @@ En na ongeveer 2 minuten begin ik ineens aan een heel ander stuk! Iets dat prima
 
 **Don't Give Me Up---Set Sail**: 
 
-{{% audio src="/uploads/2022/04/Set-Sail.ogg" %}}
+{{% audio src="set-sail.ogg" %}}
 
 Dit album bestond uit zo'n beetje de oudste 4 nummers die ik van mezelf terugvond. Dus deze opname is echt héél oud. (En begint niet al te zuiver, sorry.)
 
@@ -142,7 +142,7 @@ De uiteindelijke tekst lijkt er redelijk op, maar is iets minder repetitief en, 
 
 **A Ship to Something---The Way You:**
 
-{{% audio src="/uploads/2022/04/I-love-the-way-you.mp3" %}}
+{{% audio src="i-love-the-way-you.mp3" %}}
 
 Deze tekst is echt _compleet_ anders dan het eindproduct. En zeker als we bij het refrein komen, waar de tekst heel snel gaat, ben ik meer aan het mompelen en willekeurige gedachtes/klanken aan het produceren.
 
@@ -156,7 +156,7 @@ Nog een probleem als je neuriet? De titel van het bestand. Ik had op een gegeven
 
 **Don't Forget Me---As the Banjo Plays:**
 
-{{% audio src="/uploads/2022/04/The-Banjo-Song.mp3" %}}
+{{% audio src="the-banjo-song.mp3" %}}
 
 Dit album komt nog 🙂 Maar hier alvast een demo ervan. Het zingen begint pas laat in de opname, rond 50 seconden.
 

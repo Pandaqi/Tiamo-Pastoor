@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H3-VeiligheidsExpert_result.webp) 
+![](h3-veiligheidsexpert-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ En het vervolgens ergens in een agenda schrijven en die in een lade stoppen, als
 
 Maar in het "Boek Tegen School" gaat deze cartoon vooral over het feit dat je niet automatisch volwassenen moet geloven. Al helemaal niet als ze zichzelf een "expert" noemen en gastlessen geven op scholen. Dat betekent meestal niets anders dan dat ze niet goed genoeg waren om daadwerkelijk een uitdagende baan te vinden in hun vakgebied.
 
- [1]: /uploads/2021/07/H3-VeiligheidsExpert.jpg
+ [1]: h3-veiligheidsexpert-result.webp
  [2]: /books/het-boek-tegen-school/

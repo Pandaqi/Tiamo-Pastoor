@@ -1,0 +1,126 @@
+@use "../tokens/tokens" as *;
+
+.home-search {
+	max-width: 40em;
+	margin: $s-14 auto $s-18;
+}
+
+.search-form {
+	display: block;
+}
+
+.search-input {
+	width: 100%;
+	padding: $s-8 $s-10;
+	font-family: inherit;
+	font-size: 1em;
+	border-radius: $radius-m;
+
+	background-color: var(--def-near-white);
+	color: var(--def-near-black);
+	border: $border-button solid var(--def-near-black);
+}
+
+.search-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: $s-9;
+	justify-content: center;
+	margin-top: $s-12;
+}
+
+.search-filter {
+	width: auto;
+}
+
+.search-filter[aria-pressed="true"] {
+	border-color: var(--color-banners-foreground);
+	filter: brightness($brightness-button-hover);
+}
+
+.search-status {
+	min-height: 1.5em;
+	text-align: center;
+	font-style: italic;
+}
+
+.search-results {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: $s-19;
+}
+
+.search-result {
+	min-width: 0;
+}
+
+// The title keeps the site's normal banner heading; only its size is tighter.
+.search-result-title {
+	font-size: 1.4em;
+	margin: 0;
+}
+
+.search-result-card {
+	display: flex;
+	align-items: flex-start;
+	gap: $s-14;
+	padding: $s-12;
+}
+
+.search-result-media {
+	flex: 0 0 12em;
+	max-width: 40%;
+}
+
+.search-result-media img {
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	border-radius: $radius-m;
+}
+
+.search-result-body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.search-result-meta {
+	margin: 0 0 $s-6;
+	font-size: $s-13;
+	font-style: italic;
+	opacity: $opacity-caption;
+	overflow-wrap: anywhere;
+}
+
+.search-result-excerpt {
+	margin: 0;
+}
+
+.search-more {
+	width: auto;
+	margin: $s-14 auto;
+}
+
+// The striped-link display rule would otherwise defeat the hidden attribute.
+.search-more[hidden] {
+	display: none;
+}
+
+@media all and (max-width: $width-small)
+{
+	.search-result-card {
+		flex-wrap: wrap;
+	}
+
+	.search-result-media {
+		flex: 0 0 100%;
+		max-width: 100%;
+	}
+
+	.search-result-media img {
+		aspect-ratio: 16 / 9;
+	}
+}

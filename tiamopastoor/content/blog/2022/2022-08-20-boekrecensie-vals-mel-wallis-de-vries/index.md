@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2022/08/vals_mel_wallis_de_vries-1.webp
+thumb: vals-mel-wallis-de-vries-1.webp
 ---
 
 In mijn onderzoek getiteld "waarom is Mel Wallis de Vries in hemelsnaam zo populair" en "wat kan ik daarvan leren", was dit het tweede boek. De eerste was [Wild](/blog/2022/2022-07-25-boekrecensie-wild-mel-wallis-de-vries/). Ik was er niet zo positief over, maar we geven haar nog een paar kansen.

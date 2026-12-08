@@ -23,14 +23,14 @@ Na lang titels verzinnen koos ik uiteindelijk voor: "Naïvigatie". Een combinati
 
 Het spel bestaat vooral uit wegen en routes. Alle ontwerpen voor de andere kaarten waren dan ook vrij rechthoekig en strak. Zodoende koos ik voor een modern, rechthoekig, sans-serif lettertype als basis. (Dit lettertype heet _Proxima Nova_ en is heel fijn.)
 
-![](/uploads/2019/02/Naivigation-LOGO-AlleenTekst.png
+![](naivigation-logo-alleentekst.webp
 
 ## Stap 2: Een goede basis
 
 
 Met alleen deze letters kun je al heel veel. Je hoeft de letters bijvoorbeeld niet netjes op een lijn te zetten. Kijk maar eens naar het logo hieronder (van het spel "Lost Cities").
 
-![](lost_cities_het_kaartspel.webp)
+![](lost-cities-het-kaartspel.webp)
 
 Als je een hele tekst lang de letters zo op en neer doet, wordt iedereen gillend gek. Maar voor zo'n naamlogo werkt het heel goed. Het geeft het iets dynamisch, speels, interactiefs.
 
@@ -42,7 +42,7 @@ Mijn oog zag de mogelijkheid om van de "v" een brug te maken. (Dat soort visuele
 
 Dit gaf het volgende resultaat:
 
-![](naivigation_logo_01.webp)
+![](naivigation-logo-01.webp)
 
 ## Stap 3: Versiersels & Leesbaarheid
 
@@ -62,7 +62,7 @@ Het is nog niet perfect. Maar deze eerste poging was een experiment, en dat expe
 
 Ten derde realiseerde ik dat ik eigenlijk weinig variatie had in de tekeningen van dit spel. Nog erger: de symbooltjes die ik wél had, was ik vergeten te gebruiken in het logo. (Zo had ik een papieren vliegtuigje getekend voor de actiekaarten. Zoiets kan ik makkelijk ergens in het logo verstoppen, zonder de leesbaarheid te verminderen.)
 
-![](naivigation_logo_v2_01.webp) 
+![](naivigation-logo-v2-01.webp) 
 
 Het logo wordt nu wel steeds drukker. De letters verdwijnen een beetje achter de versierseltjes. Hoe lossen we dit op? Ik heb geen idee. Ik heb nog nooit zoveel gestoeid met een ontwerp. (Het helpt ook niet dat dit zo'n beetje de eerste keer was dat ik zo'n naamlogo ontwierp.)
 
@@ -78,9 +78,9 @@ Hieronder staat het logo "in zijn volste vorm" (met alle verbeteringen uit de vo
 
 (Ik probeerde ook een logo met een witte rand om de letters. Dit verhoogde de leesbaarheid, zeker op kleine grootte, maar ik kon het niet mooi verbinden met de andere elementen. Op diezelfde manier lukte het mij niet om de letters meer schaduwen en highlights te geven, terwijl het nog steeds op wegen leken. Dus toen heb ik de letters dikker gemaakt en nog meer perspectief gegeven.)
 
-![](naivigation_logo_v3_01.webp)
+![](naivigation-logo-v3-01.webp)
 
-![](naivigation_logo_v3_white_outlines.webp)
+![](naivigation-logo-v3-white-outlines.webp)
 
 Maar is het leesbaar? Ik zoom in, ik zoom uit, ik gooi het logo op verschillende achtergronden, ik kijk weg en dan heel snel terug, en ik concludeer: het kan beter. Dus ik verander elementen totdat leesbaarheid voorop staat, in plaats van drukte of visuele trucjes.
 
@@ -95,7 +95,7 @@ Dit waren de laatste veranderingen:
 
 Uiteindelijk was dit het logo dat ik op de spelregels heb gestopt:
 
-![](naivigation_logo_v4_01.webp) 
+![](naivigation-logo-v4-01.webp) 
 
 Natuurlijk is het niet perfect, maar ik vind het meer dan goed genoeg voor een zelfgemaakt bordspel!
 
@@ -121,4 +121,4 @@ Dus, om eerlijk te zijn, ik zie dit ontwerp nu als "afgerond" omdat ik niet bete
 
 _Waarom vertel je dit?_ Om een eerlijk en compleet beeld te schetsen van creatief werk. Als ik alleen het eindproduct laat zien zullen sommige mensen denken "pff wat lelijk, hij kan er echt niks van", terwijl anderen denken "dit is beter dan ik ooit ga worden! ik geef het op :(" En dat terwijl geen van beide waar is. Het is zwaar---dingen creëren---en er zijn veel drempels op de weg die je nou eenmaal moet nemen om te verbeteren.
 
- [1]: /uploads/2019/02/Naivigation-LOGO-AlleenTekst.png
+ [1]: naivigation-logo-alleentekst.webp

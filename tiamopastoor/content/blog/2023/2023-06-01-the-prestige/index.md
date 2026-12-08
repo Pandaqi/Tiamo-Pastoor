@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2023/05/the_prestige_cover.webp
+thumb: the-prestige-cover.webp
 ---
 
 Dit is geen filmrecensie over een onlangs verschenen film, want _The Prestige_ is inmiddels al meer dan vijftien jaar oud. Het is een kort artikel over waarom ik dit zo'n geweldige film vind. En wat je ervan kunt leren als je zelf verhalen / scripts schrijft.
@@ -45,7 +45,7 @@ Deze film---zoals de meeste Nolan films, overigens---gebruikt dat op alle manier
 
 ### Het eerste shot
 
-![](/uploads/2023/05/prestige_opening_shot.webp)
+![](prestige-opening-shot.webp)
 
 Het eerste shot is mysterieus en zet de toon. Tegelijkertijd is het _het antwoord op één van de grote mysteries in het verhaal_. Maar dat weet je als kijker op dat moment niet. Ik vind dit geniaal.
 

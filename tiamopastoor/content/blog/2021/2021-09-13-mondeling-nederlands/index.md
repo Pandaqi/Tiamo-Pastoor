@@ -9,7 +9,7 @@ categories:
 ---
  
 
-![](/uploads/2021/07/H2-Mondeling_result.webp)
+![](h2-mondeling-result.webp)
 
 Deze cartoon komt uit [Het Boek Tegen School][1]!
 

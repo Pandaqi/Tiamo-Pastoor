@@ -8,7 +8,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2021/12/klask_1.webp
+thumb: klask-1.webp
 ---
 
 Een hele tijd geleden schreef ik een grappig kort stukje over de marketingfoto's bij Bol.com: [Soms snap ik Bol.com niet](/blog/2020/2020-02-12-soms-snap-ik-bol-com-niet/)
@@ -33,7 +33,7 @@ De korte versie? Het is een soort _air hockey_ of _tafelvoetbal_, maar dan met m
 
 De lange versie? Lees verder.
 
-![](/uploads/2021/12/klask_2.webp) 
+![](klask-2.webp) 
 
 Klask bestaat uit een plat houten bord en een hele rits sterke magneten.
 

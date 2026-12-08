@@ -3,7 +3,7 @@ title: 'Keebble: Domino'
 author: tiamopastoor
 date: 2023-06-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/06/keebble_domino-header.webp
+thumb: keebble-domino-header.webp
 categories:
   - Games
 

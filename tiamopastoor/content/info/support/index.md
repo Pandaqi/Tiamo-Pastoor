@@ -3,7 +3,7 @@ title: "Support"
 notoc: true
 date: 2023-08-09
 layout: horizontal
-thumb: info_support.webp
+thumb: info-support.webp
 ---
 
 Most of my work is completely free and accessible to anyone. In fact, I made a promise long ago to never use ads, or require accounts, or do any other (nasty) tricks. And I keep my promises! 
@@ -34,12 +34,7 @@ After a few messy years, I settled on Patreon as my main **donation source** and
 
 I post all new releases and updates there. You can follow for free, as long as you have an account. You can also subscribe to one of several tiers to give me a small monthly donation.
 
-<p>
-    <a href="https://patreon.com/tiamopastoor" class="striped-link">
-        <img decoding="async" style="float:left; width: 2.25em;" src="/css/patreon logo.png" loading="lazy">
-        <span>Support me on Patreon!</span>
-    </a>
-</p>
+{{< support-link "patreon" >}}
 
 _Why was it messy before?_ Because I do so many different things, I had 5 different systems at one time, all of which didn't communicate with each other. Once I cleaned it up and used one newsletter provider ... it went out of business. And so did the next one I used.
 
@@ -51,18 +46,8 @@ I also have accounts on the other two "big artist support websites".
 
 You can support me on Ko-Fi.
 
-<p>
-    <a href="https://ko-fi.com/tiamopastoor" class="striped-link">
-        <img decoding="async" style="float:left; width: 2.25em;" src="/css/kofi_logo.png" loading="lazy">
-        <span>Support me on Ko-Fi!</span>
-    </a>
-</p>
+{{< support-link "kofi" >}}
 
 Or maybe you want to support me on Buy me a Coffee.
 
-<p>
-    <a href="https://www.buymeacoffee.com/tiamopastoor" class="striped-link">
-        <img decoding="async" style="float:left; width: 1.25em; margin-top: 0.25em; margin-left: 0.25em;" src="/css/bmac_logo.png" loading="lazy">
-        <span>Buy me a Coffee!</span>
-    </a>
-</p>
+{{< support-link "bmac" >}}

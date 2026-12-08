@@ -38,9 +38,9 @@ Je kunt het spel niet met één persoon spelen. Maar dat leek me logisch.
 
 Zo, alle negatieve kanten terzijde, laat mij uitleggen hoe het werkt! (Hieronder zijn plaatjes van een testpotje dat ik tegen mezelf speelde. Ik heb jammer genoeg geen plaatjes gemaakt van toen ik het met anderen speelde. Haalt je ook een beetje uit de gezelligheid natuurlijk.)
 
-![](/uploads/2018/11/Screenshot-11_7_2018-7_46_26-PM_result.webp)
+![](screenshot-11-7-2018-7-46-26-pm-result.webp)
 
-![](/uploads/2018/11/Screenshot-11_7_2018-7_48_16-PM_result.webp)
+![](screenshot-11-7-2018-7-48-16-pm-result.webp)
 
 ## Hoe speel je het?
 

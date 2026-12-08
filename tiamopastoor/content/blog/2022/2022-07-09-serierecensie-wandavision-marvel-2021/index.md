@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/wandavision-banner-1.webp
+thumb: wandavision-banner-1.webp
 ---
 
 Ik krijg al een jaar lang van iedereen te horen dat ik toch écht WandaVision moet kijken, dus dat heb ik toch maar gedaan.

@@ -7,7 +7,6 @@
 {{ $thumb := $context.Params.thumb }}
 {{ $using_default_thumbnail := false }}
 {{ if not $thumb }}
-    <!-- @TODO: allow selection out of multiple options? How do I easily program that? -->
     {{ $thumb = partial "func/get-default-thumbnail.html" $context }}
     {{ $using_default_thumbnail = true }}
 {{ end }}

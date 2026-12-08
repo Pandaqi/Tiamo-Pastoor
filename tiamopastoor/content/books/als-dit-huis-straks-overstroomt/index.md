@@ -3,7 +3,7 @@ title: Als dit huis straks overstroomt
 author: tiamopastoor
 date: 2022-07-14T14:02:31+00:00
 dateReleased: 2022-07-20
-thumb: als_dit_huis_cover
+thumb: als-dit-huis-cover.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -76,8 +76,8 @@ Ik weet zeker dat ik het niet allemaal even goed heb uitgewerkt. Geef me feedbac
 Bij deze enkele foto's van een fysiek exemplaar. Ja, deze zijn genomen op een piano, want het was een héle warme en zonnige dag en elke andere plek had te veel licht, of lag juist te diep in schaduw. Ironisch eigenlijk.
 
 {{% image-gallery %}}
-![](als_dit_huis_copy_1.webp)
-![](als_dit_huis_copy_4.webp) 
-![](als_dit_huis_copy_2.webp) 
-![](als_dit_huis_copy_3.webp) 
+![](als-dit-huis-copy-1.webp)
+![](als-dit-huis-copy-4.webp) 
+![](als-dit-huis-copy-2.webp) 
+![](als-dit-huis-copy-3.webp) 
 {{% /image-gallery %}}

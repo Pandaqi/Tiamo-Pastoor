@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2023/05/happy_little_dinosaurs.webp
+thumb: happy-little-dinosaurs.webp
 ---
 
 Dit is niet zozeer een spelrecensie, maar vooral een korte analyse over de goede en slechte kanten van het spel. Ik vind dat als spellenmaker interessant---hopelijk is het voor jou ook leerzaam!

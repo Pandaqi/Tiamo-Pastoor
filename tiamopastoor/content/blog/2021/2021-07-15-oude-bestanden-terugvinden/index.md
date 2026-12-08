@@ -27,7 +27,7 @@ Hieronder een greep uit de plaatjes die ik vond.
 
 ### Worlds We Used To Own
 
-![](/uploads/2021/06/worlds-we-used-to-own_result.webp) 
+![](worlds-we-used-to-own-result.webp) 
 
 Dit is een computerspel waaraan ik _maandenlang_ superhard heb gewerkt, met de projecttitel "Worlds We Used To Own". 
 
@@ -47,7 +47,7 @@ Soort van ...
 
 ### In The Same Boat
 
-![](/uploads/2019/06/playInterfaces_result.webp) 
+![](playinterfaces-result.webp) 
 
 Zo'n twee jaar later. Ik begin een ander project genaamd "In The Same Boat". Het idee? Je verbindt je smartphone met de computer, vervolgens wordt iedereen in teams van 2 of 3 in een boot gestopt, en het doel is natuurlijk om samen te werken en de andere boten te laten zinken 🙂
 
@@ -65,19 +65,19 @@ In zekere zin is, na al deze projecten, de angst voor tijdverspilling er flink i
 
 ### Willekeurige grapjes
 
-![](/uploads/2021/06/great-recommendation-youtube_result.webp) 
+![](great-recommendation-youtube-result.webp) 
 
 Deze is vrij recent. De naam was "GREaT RECOMMENDATION YOUTUBE". Ik was op zoek naar digitale piano's, maar voor elke recensie die ik keek ("deze piano is geweldig!") was de aanbeveling een video die het tegenovergestelde beweerde ("deze piano is een complete faal!")
 
 Dus op een gegeven moment heb ik een lijst gemaakt van piano's in mijn prijsklasse ... en heb inmiddels nog steeds geen piano gekocht. Het nadeel van dat _alles_ op het internet staat en _alles_ een recensie krijgt (en _iedereen_ een mening heeft).
 
-![](/uploads/2021/06/GoogleAnalyticsRaarAfgebroken_result.webp) 
+![](googleanalyticsraarafgebroken-result.webp) 
 
 Foto van mijn overzicht in "Google Analytics" (dus statistieken van mijn websites).
 
 Ja, ik wil graag zoeken in rapporten en de HEL.
 
-![](/uploads/2021/06/ja-hoor-net-geen-acht-gemiddeld.png) 
+![](ja-hoor-net-geen-acht-gemiddeld.webp) 
 
 Oké, ondanks het feit dat ik dus mijn studie HAATTE, vond ik het een jaar geleden blijkbaar wel nodig om een screenshot te maken van mijn eindresultaat met de titel "jahoor natuurlijk net geen 8 gemiddeld". En om eerlijk te zijn, nu ik het weer zie, snap ik het sentiment en ben ik een beetje gefrustreerd dat ik gemiddeld een 7,46 heb.
 
@@ -85,13 +85,13 @@ Ik bedoel, stel je voor. Mijn diploma, en de punten daarop, worden ooit belangri
 
 Conclusie: doe geen moeite voor school. Je zal altijd bedrogen uitkomen en een leugenachtig cijfer op je diploma krijgen.
 
-![](/uploads/2021/06/IKHEBEENNUTELLAPOT_result.webp) 
+![](ikhebeennutellapot-result.webp) 
 
 Deze is heel oud, van een paar maanden nadat ik de laptop had. De titel? "IKHEBEENNUTELLAPOT"
 
 Ja, jazeker, dat is iets om een screenshot van te maken en van de daken te schreeuwen. Goed zo, jongere Tiamo.
 
-![](/uploads/2021/06/linkedin-wordt-serieus.png) 
+![](linkedin-wordt-serieus.webp) 
 
 "Wat heb jij deze zomer gedaan?"
 
@@ -117,7 +117,7 @@ Gedaan met dezelfde persoon als wiens vinger ik lek had geprikt, zie het artikel
 
 Wat een onzin was dat. Hele schoolperiode allerlei grootste dingen gehoord over "hét profielwerkstuk", maar toen het onze tijd was bleek het gewoon een normaal werkstukje te zijn, maar nu telt hij zwaarder mee!
 
-![](/uploads/2021/06/ProfielWerkstukschione.png)
+![](profielwerkstukschione.webp)
 
 Hoe dan ook, ik had een voorkant getekend, die verrassend goed was geworden. (Ter herinnering, ik had nog nauwelijks geoefend met tekenen in die tijd, dus ik was net zo verbaasd als al mijn vrienden/klasgenoten toen er iets acceptabels uitkwam.)
 
@@ -171,7 +171,7 @@ Ook veel daarvan heb ik ooit gemaild naar mijn vrienden, hoewel dat steeds minde
 
 Hoe dan ook, dit is het laatste dat ik ooit heb doorgestuurd (op de middelbare school). Het is letterlijk een improvisatie, achter mijn iMac, zowel qua tekst als melodie. En ik heb geen idee wat ik zing, en wat voor raar accent ik opzet, maar sommige stukjes klinken nog best leuk.
 
-{{% audio src="/uploads/2021/06/MOon-mixdown1.mp3" %}}
+{{% audio src="moon-mixdown1.mp3" %}}
 
 Dit is trouwens ook een herinnering aan mezelf dat mensen heel slecht zijn in _geleidelijke verandering_ inschatten.
 
@@ -183,7 +183,7 @@ Toentertijd dacht ik dat _dit_ het waard was om aan al mijn vrienden te laten ho
 
 Maar, bijvoorbeeld, onderstaande heb ik blijkbaar drie jaar geleden uit de losse pols opgenomen 's avonds achter mijn laptop. (Nadat ik die dag een oud-klasgenote had geïnterviewd en daar een goed gevoel aan had overgehouden. Dat herinner ik dan wel weer.)
 
-{{% audio src="/uploads/2021/06/Own-Song-Morgen-zijn-we-allemaal.mp3" %}}
+{{% audio src="own-song-morgen-zijn-we-allemaal.mp3" %}}
 
 En---dit wordt onderhand een patroon---dit frustreert me eindeloos. Ik vind het echt een heel goed nummer. Waarom moest ik zo lang wachten voordat ik muziek kon gaan opnemen? Waarom moest ik eerst twintig jaar wegzwoegen in een mislukt schoolsysteem, als ik zonder moeite dit soort nummers eruit kan pompen als ik eventjes een vrije dag heb? WAAROM!?
 
@@ -257,10 +257,10 @@ En toch. In een mail naar mijn mentor, verstuurd een maand voor de centrale exam
 
 > "Als ik tot in de eeuwigheid met deze mensen de 6e kon blijven doen, zou ik dat perfect vinden, maar jammer genoeg willen alle andere mensen aan hun toekomst werken, en ik heb die drang totaal niet meer."
 
- [1]: /uploads/2021/06/worlds-we-used-to-own_result.webp
- [2]: /uploads/2019/06/playInterfaces_result.webp
- [3]: /uploads/2021/06/great-recommendation-youtube_result.webp
- [4]: /uploads/2021/06/GoogleAnalyticsRaarAfgebroken_result.webp
- [5]: /uploads/2021/06/ja-hoor-net-geen-acht-gemiddeld.png
- [6]: /uploads/2021/06/IKHEBEENNUTELLAPOT_result.webp
- [7]: /uploads/2021/06/linkedin-wordt-serieus.png
+ [1]: worlds-we-used-to-own-result.webp
+ [2]: playinterfaces-result.webp
+ [3]: great-recommendation-youtube-result.webp
+ [4]: googleanalyticsraarafgebroken-result.webp
+ [5]: ja-hoor-net-geen-acht-gemiddeld.webp
+ [6]: ikhebeennutellapot-result.webp
+ [7]: linkedin-wordt-serieus.webp

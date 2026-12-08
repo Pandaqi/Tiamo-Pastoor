@@ -53,9 +53,9 @@ Dat zijn veel rondes. Ik kan me oprecht geen enkel potje Monopoly herinneren dat
   * Daar tussenin hebben alle vakjes iets van een halve procent meer kans.
   * Maar, we zien duidelijk een piek rond de vakjes 18, 19 en 20.
 
-![Eerste keer simuleren](/uploads/2017/02/monopoly_visits.png)
+![Eerste keer simuleren](monopoly-visits.webp)
 
-![Tweede keer simuleren](/uploads/2017/02/monopoly_visits_two.png)
+![Tweede keer simuleren](monopoly-visits-two.webp)
 
 Dit is op zich niet verrassend. De middelste vakjes worden immers het meest bezocht. Maar het is wel sneaky, want, "vrij parkeren" is vakje 21. Dus je hebt een hele grote kans om op vakje 20 te komen, maar je kunt met twee dobbelstenen nooit één gooien, dus de kans dat je vrij mag parkeren is relatief klein (zoals te zien is als je naar het bolletje bij nummer 21 kijkt).
 
@@ -75,9 +75,9 @@ Gewoon voor de grap heb ik het ook geprobeerd met een 12-speler spel; dan heeft 
 
 Half. Het is niet per sé dat de speler die begint veruit de grootste kans heeft, maar meer dat het _groepje spelers dat als eerste mag_ een grotere winkans heeft dan _het groepje spelers dat steeds als laatste mag_.
 
-![Aantal winstpartijen spelers 1--4](/uploads/2017/02/monopoly_wins_4player.png)
+![Aantal winstpartijen spelers 1--4](monopoly-wins-4player.webp)
 
-![Aantal winstpartijen spelers 1--6](/uploads/2017/02/monopoly_wins_6player.png)
+![Aantal winstpartijen spelers 1--6](monopoly-wins-6player.webp)
 
 Het probleem is natuurlijk dat je volgens de spelregels niet echt kan _kiezen_ of je mag beginnen. (Iedereen gooit dobbelsteen, hoogste mag starten.) Maar je kunt het altijd proberen. ("Kijk, een paarse vogel!---Goh, wat raar, staat mijn poppetje ineens vooraan")
 
@@ -88,43 +88,43 @@ Ah, de meest belangrijke, spannende, intrigerende, alomvattende vraag! Hoe doen 
 Ik kies voor het vervolg speler 1 voor de speciale strategie, omdat het makkelijk is. Natuurlijk zal ik dan wel een beetje moeten corrigeren voor het feit dat speler 1 een kleine voorsprong heeft. De resultaten:
 
 {{% image-gallery %}}
-![Eerste keer simuleren strategie 2; een duidelijke voorsprong voor onze speler](/uploads/2017/02/monopoly_strategy_1.png)
+![Eerste keer simuleren strategie 2; een duidelijke voorsprong voor onze speler](monopoly-strategy-1.webp)
 
-![Tweede keer simuleren, de voorsprong blijft nadrukkelijk aanwezig.](/uploads/2017/02/monopoly_strategy_1_2.png)
+![Tweede keer simuleren, de voorsprong blijft nadrukkelijk aanwezig.](monopoly-strategy-1-2.webp)
 {{% /image-gallery %}}
 
 Oké, dus, geen miezerige treinstations en speciale dingetjes kopen lijkt voordelig. Strategie 3, echter, valt vies tegen:
 
 {{% image-gallery %}}
-![Eerste keer simuleren strategie 3; twee heeft zelfs zijn voordeel gedaan ten opzichte van speler 1!](/uploads/2017/02/monopoly_strategy_2.png)
+![Eerste keer simuleren strategie 3; twee heeft zelfs zijn voordeel gedaan ten opzichte van speler 1!](monopoly-strategy-2.webp)
 
-![Tweede keer simuleren; één komt nu wel als winnaar uit de bus, maar niet met veel verschil.](/uploads/2017/02/monopoly_strategy_2_2.png)
+![Tweede keer simuleren; één komt nu wel als winnaar uit de bus, maar niet met veel verschil.](monopoly-strategy-2-2.webp)
 {{% /image-gallery %}}
 
 Het is geen slechte strategie per sé, maar het levert ook weinig voordeel op. Wat wél een bagger strategie is, is de laatste: alleen maar dure dingen kopen. Achter de felbegeerde dure dingen aanjagen is de slechtste keuze die je kan maken.
 
 {{% image-gallery %}}
-![Eerste keer simuleren; het gaat slecht met numero 1.](/uploads/2017/02/monopoly_strategy_3.png)
+![Eerste keer simuleren; het gaat slecht met numero 1.](monopoly-strategy-3.webp)
 
-![Tweede keer simuleren; het gaat niet veel beter.](/uploads/2017/02/monopoly_strategy_3_2.png)
+![Tweede keer simuleren; het gaat niet veel beter.](monopoly-strategy-3-2.webp)
 {{% /image-gallery %}}
 
 Voor de grap laat ik speler 1 nu strategie 2 en 3 combineren: alleen de middelste dingen kopen, en géén speciale dingen (uit het midden). Het resultaat:
 
-![Meh, valt tegen. Houd het toch maar bij strategie 2.](/uploads/2017/02/monopoly_strategy_extra.png)
+![Meh, valt tegen. Houd het toch maar bij strategie 2.](monopoly-strategy-extra.webp)
 
 ## BONUS
 
 Voor wie het leuk vindt, heb ik grafiekjes van de hoeveelheid geld die elke speler heeft gedurende een spel:
 
 {{% image-gallery %}}
-![4 Spelers](/uploads/2017/02/monopoly_4player_overview.png)
+![4 Spelers](monopoly-4player-overview.webp)
 
-![6 Spelers](/uploads/2017/02/monopoly_6player_overview.png)
+![6 Spelers](monopoly-6player-overview.webp)
 
-![12 Spelers  (vergeef me, ik had geen zin om 12 kleuren te bedenken)](/uploads/2017/02/monopoly_12player_overview.png)
+![12 Spelers  (vergeef me, ik had geen zin om 12 kleuren te bedenken)](monopoly-12player-overview.webp)
 
-![3 Spelers](/uploads/2017/02/monpoly_3player_overview.png)
+![3 Spelers](monpoly-3player-overview.webp)
 {{% /image-gallery %}}
 
 ## De Code

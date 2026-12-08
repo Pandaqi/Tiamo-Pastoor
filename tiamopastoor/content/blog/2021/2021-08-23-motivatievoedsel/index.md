@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H1-MotivatiePizza_result.webp) 
+![](h1-motivatiepizza-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ En wat doet iedere puber direct wanneer ze thuiskomen? De koelkast helemaal leeg
 
 Het enige wat zulke regels veroorzaken, zijn eet- en gezondheidsproblemen. Het weghalen van eten gaat echt niet zorgen dat die 30 ongeïnteresseerde tieners ineens beter gaan opletten, of minder rotzooi maken.
 
- [1]: /uploads/2021/07/H1-MotivatiePizza_result.webp
+ [1]: h1-motivatiepizza-result.webp
  [2]: /books/het-boek-tegen-school/

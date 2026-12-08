@@ -3,7 +3,7 @@ title: 'Piraat Raadselbaard: mijn eerste poging tot fantasy kaarten'
 author: tiamopastoor
 date: 2023-05-15T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/03/piraat_raadselbaard-header.webp
+thumb: piraat-raadselbaard-header.webp
 layout: horizontal
 categories:
   - Miscellaneous
@@ -39,7 +39,7 @@ Veruit het beste beginpunt, in mijn ogen, is om je kaart een herkenbare algemene
 
 Bij dit project koos ik voor een typisch piratensymbool: een doodshoofd.
 
-![](/uploads/2022/09/v1.webp)
+![](v1.webp)
 
 De eilandjes eromheen zijn deels dingen uit het verhaal (zoals de "zwaardeilanden" linksboven), deels bedoeld als opvulling om de algemene vorm op te vullen.
 
@@ -57,7 +57,7 @@ _Waar komt het getal twintig vandaan?_ Dit boek is gebaseerd op _bordspellen_ di
 
 Ik probeerde symmetrie toe te voegen: precies 10 gebieden in de linkerhelft en 10 gebieden in de rechterhelft. Daarnaast doe ik weer hetzelfde trucje: de twee gebieden in het midden lijken _soort van_ op ogen van het doodshoofd :p
 
-![](/uploads/2022/09/v2.webp)
+![](v2.webp)
 
 Als je gebieden toevoegt aan een kaart, vind ik het altijd een goed idee om de grenzen duidelijk aan te geven en ze meteen een naam (of nummer) te geven. Dit kan met (stippel)lijntjes, zoals hier, maar als je een meer organische _look_ wilt, dan gebruik je bijvoorbeeld _bergen_ of _rivieren_ of _wegen_ om visueel grenzen aan te geven.
 
@@ -75,7 +75,7 @@ Deze punten kunnen van alles zijn:
   * Steden (voornamelijk de grote hoofdsteden)
   * Rivieren / wegen
 
-![](/uploads/2022/09/v3.webp)
+![](v3.webp)
 
 Ik zie geen overduidelijke _volgorde_ hierin. Volg wat prioriteit heeft voor jouw verhaal, laat de onderdelen elkaar beïnvloeden. 
 
@@ -104,7 +104,7 @@ Dat vermindert de leesbaarheid. Veruit de beste manier om dat op te lossen is do
 
 Kies een kleur voor je tekst, kies een outlinekleur die dat flink contrasteert, maak het dik genoeg, en alles is leesbaar.
 
-![](/uploads/2022/09/v4.webp)
+![](v4.webp)
 
 Het belangrijke is dat je een _hiërarchie van informatie_ maakt. (Dat is wat visueel ontwerpen inhoudt: je ordent informatie, geeft aan wat het belangrijkste is en wat minder belangrijk.)
 
@@ -146,7 +146,7 @@ Dit kan van alles zijn. Hints naar meer terrein (gras, planten, heuvels, rotsfor
 
 In mijn geval moest ik dus allerlei details toevoegen om de _hints_ mogelijk te maken. Als een hint praat over "hoeveel zeemonsters in het gebied zijn", moet het makkelijk zijn om zeemonsters te herkennen en tellen.
 
-![](/uploads/2022/09/v5.webp)
+![](v5.webp)
 
 In de meeste kaarten heb je deze restrictie niet. Dus dan kan je elke zeemonster op een andere manier tekenen. Je kan details subtiel laten verschijnen of laten overvloeien in de rest van de kaart. (Veel van mijn details zijn dus meer _icoontjes_ dan realistische tekeningen, zoals de zeesterren, vaak met een dikke rand eromheen. Dat moet je alleen doen als je er dus een goede reden voor hebt, als het past bij de stijl. In alle andere gevallen denk ik dat je beter meer realistisch en uniek kunt tekenen, en vooral details géén dikke omlijning geven.)
 
@@ -168,7 +168,7 @@ Dus op dit punt print ik het uit. Ik stuur het plaatje naar andere apparaten (zo
 
 {{% remark %}}
 Voor de Zwart-Wit versie gooi ik een _Black & White_ effect over het hele artboard. Vervolgens gooi ik het percentage blauw sterk omlaag, en het percentage groen/rood ietsje omlaag. Dit zorgt ervoor dat het contrast tussen de grote onderdelen wordt bewaard, waardoor de kaart er ongeveer hetzelfde uit blijft zien. Als de kaart voornamelijk, weet ik veel, uit _geel_ of _roze_ bestond, dan zou je met die waardes spelen.
-{{% /remark %}}![](/uploads/2022/09/piraat_raadselbaard_kaart_proefdruk_1.webp) 
+{{% /remark %}}![](piraat-raadselbaard-kaart-proefdruk-1.webp) 
 
 Zo maakte de proefdruk pijnlijk duidelijk dat ik _witruimte_ tussen de twee bladzijdes moest maken. Niet ideaal, om de kaart in twee te hakken, maar het is veel beter dan dat je het middelste stuk niet eens kunt zien. 
 
@@ -206,7 +206,7 @@ Het resultaat? Een kaart die niet prachtig is, verre van. Ik moet ook niet te ve
 
 Maar het is véél duidelijker en piraat-achtiger in zwart-wit dan hiervoor. Door het grote contrast, kan je elk stukje tekst en elk onderdeel veel beter zien. (In een boek is de resolutie veel hoger dan op deze website.)
 
-![](/uploads/2023/03/piraat_raadselbaard_kaart_final_zwart_wit-1.webp)
+![](piraat-raadselbaard-kaart-final-zwart-wit-1.webp)
 
 ## Conclusie
 

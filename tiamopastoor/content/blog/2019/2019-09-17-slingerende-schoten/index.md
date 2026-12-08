@@ -3,7 +3,7 @@ title: Slingerende Schoten!
 author: tiamopastoor
 date: 2019-09-17T16:00:29+00:00
 language: nl
-thumb: /uploads/2019/09/Slingerende-Schoten-Naamlogo-final-tinypng_result.webp
+thumb: slingerende-schoten-naamlogo-final-tinypng-result.webp
 categories:
   - Games
 

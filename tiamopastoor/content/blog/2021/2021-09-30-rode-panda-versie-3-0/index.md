@@ -3,7 +3,7 @@ title: 'Rode Panda: Versie 3.0!'
 author: tiamopastoor
 date: 2021-09-30T13:55:48+00:00
 language: nl
-thumb: /uploads/2021/09/rodepanda_header.webp
+thumb: rodepanda-header.webp
 categories:
   - Miscellaneous
 
@@ -18,7 +18,7 @@ Er komt binnenkort een diepgaand artikel aan over _wat_ ik precies heb gedaan en
 
 Oftewel, bezoek het portfolio hier: [Rode Panda | Portfolio | Freelance Artist][1]
 
-![](/uploads/2021/09/rodepanda_grid1.webp) 
+![](rodepanda-grid1.webp) 
 
 Net zoals hiervoor, is het beschikbaar in zowel Nederlands als Engels. (De knop om te switchen staat best groot onderaan de pagina. Ik twijfel nog of ik hem ook bovenaan moet zetten, voor de zekerheid)
 

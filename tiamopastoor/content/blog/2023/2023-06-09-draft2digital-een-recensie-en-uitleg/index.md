@@ -30,7 +30,7 @@ Ik kreeg nog een paar weken om de paar dagen "tips" van ze. Normaal gesproken vi
 
 ### Stap 2: begin een boek
 
-Als je naar je dashboard gaat, krijg je een lijst van al je boeken, en bovenaan een knop om een nieuwe toe te voegen.![](/uploads/2023/03/draft_2_digital_dashboard.webp) 
+Als je naar je dashboard gaat, krijg je een lijst van al je boeken, en bovenaan een knop om een nieuwe toe te voegen.![](draft-2-digital-dashboard.webp) 
 
 Klik daarop en je krijgt twee opties: **ebook** en **print.** 
 
@@ -38,7 +38,7 @@ In vrijwel alle gevallen wil je _allebei_ uitgeven. Hier komt het eerste punt wa
 
 Dat kan bij mijn eerdere services niet. Daar moest ik de hele tijd _meerdere projecten aanmaken_ (voor elke versie) en _steeds opnieuw dezelfde dingen typen_.
 
-Sterker nog, als je daarna je project opent krijg je makkelijke knoppen om het meteen om te zetten in andere types (zoals ebook en audiobook):![](/uploads/2023/03/draft_2_digital_easy_type_conversion.webp) 
+Sterker nog, als je daarna je project opent krijg je makkelijke knoppen om het meteen om te zetten in andere types (zoals ebook en audiobook):![](draft-2-digital-easy-type-conversion.webp) 
 
 Ik begin altijd met de printversie. Maar ik ben een fysiek persoon en prefereer altijd fysieke versies van dingen; je kan met elk type beginnen. Draft2Digital heeft automatische systemen waarbij het probeert om je ene type over te zetten in het andere.
 
@@ -52,9 +52,9 @@ Hier vul je de basale informatie in over je boek.
   * Auteur
   * Subtitel? Onderdeel van een reeks? 
   * Categorie? Genre? Tags?
-  * Voorkant van het boek![](/uploads/2023/03/draft_2_digital_new_book_a.webp) 
+  * Voorkant van het boek![](draft-2-digital-new-book-a.webp) 
 
-![](/uploads/2023/03/draft_2_digital_new_book_b.webp)
+![](draft-2-digital-new-book-b.webp)
 
 Ik was blij verrast met de hoeveelheid "tags" en hoe makkelijk je deze kon kiezen. Eindelijk hoef ik mijn boeken niet meer de vage noemer "jeugdboek" te geven zonder verdere specificatie, of te kiezen tussen de enige twee opties voor jeugdboeken: "spannend" en "meisjesboek" :p
 
@@ -76,7 +76,7 @@ Nu begint een 5-stappen-proces. (Vergelijkbaar met de zeven stappen bovenaan Mij
 
 Je kan dit op elk moment pauzeren. Je kan naadloos heen en weer: terug naar de vorige stap, weer terug naar de laatste stap, enzovoort. Dat heb ik meteen getest, want ik vind het belangrijk én ik had het dus nodig om mijn cover later nog aan te passen.
 
-### Stap 1: Details![](/uploads/2023/03/draft_2_digital_step_1a.webp) ![](/uploads/2023/03/draft_2_digital_step_1b.webp) 
+### Stap 1: Details![](draft-2-digital-step-1a.webp) ![](draft-2-digital-step-1b.webp) 
 
 Hier vul je de overige details in.
 
@@ -113,7 +113,7 @@ Dus zoek op welke formaten ze precies ondersteunen. Als je zelf een PDF aanlever
 
 ### Stap 2: Inside
 
-Hier krijg je een preview van de binnenkant van je boek. Ook heel fijn. Je kan er meteen doorheen bladeren en zien hoe het eruitziet. (Hoewel je alleen je veranderingen ziet als je op "Apply Changes" onderaan drukt!)![](/uploads/2023/03/draft_2_digital_step_2a.webp) 
+Hier krijg je een preview van de binnenkant van je boek. Ook heel fijn. Je kan er meteen doorheen bladeren en zien hoe het eruitziet. (Hoewel je alleen je veranderingen ziet als je op "Apply Changes" onderaan drukt!)![](draft-2-digital-step-2a.webp) 
 
 {{% remark %}}
 Dit kan dus niet bij al die andere services. Daar moet je de "drukklare PDF" opnieuw downloaden en zelf openen, wat tevens een inaccuraat beeld geeft, want jouw computer en gekozen software zal ietsje veranderen hoe de PDF wordt weergegeven.
@@ -129,7 +129,7 @@ _Maar, we hebben eerder al onze Cover moeten uploaden?_ Jup, daarom vond ik dat 
 
 Maar hier doen ze dat dus niet. In plaats daarvan krijg je een soort "mini Photoshop" (na onze "mini Word") om je omslag te maken, waarbij jouw eerder geüploade cover als basis wordt gebruikt.
 
-![](/uploads/2023/03/draft_2_digital_step_3a.webp)
+![](draft-2-digital-step-3a.webp)
 
 Zoals je ziet, zijn de standaardinstellingen niet geweldig. De tekst op de achterkant is natuurlijk véél te klein en breed. Het lettertype moet natuurlijk passen bij de voorkant. Maar ze doen een goede poging.
 
@@ -141,7 +141,7 @@ Het fijnste vind ik die knop eronder: "Download Blank Template". Dan krijg je ee
 
 Dus ik opende die template in mijn tekensoftware en maakte de échte omslag eroverheen.
 
-### Stap 4: Price![](/uploads/2023/03/draft_2_digital_step_4.webp) 
+### Stap 4: Price![](draft-2-digital-step-4.webp) 
 
 Hier krijg je een aanbevolen prijs en hoeveel royalties je per boek krijgt. Het plaatje laat de standaardinstelling zien, ik heb daar niks aan veranderd.
 
@@ -168,7 +168,7 @@ Zodra je hem publiceert, stopt dat natuurlijk. D2D is nog vrij genereus: je mag 
 
 Stel je geeft het boek uit en ontdekt dan dat er nog drie spelfouten in zitten en dat de voorkant mooier kan. Dan kan je dat allemaal veranderen en zodra je opnieuw op "publish" klikt, telt dit als één edit, en is dit gratis. Moet je vaker editen? Dan kost dat geld.
 
-Waarom noem ik dit genereus? Omdat bij 99% van de uitgeverijen je _niks_ mag aanpassen, of _niks gratis mag aanpassen_. Desondanks, zoals zij ook meermaals aangeven, is het aan te raden om alles perfect te krijgen voordat je het project uitgeeft. Dit scheelt gedoe, dit is professioneel, dit wint klanten (in plaats van ze te verliezen door afgeraffeld werk).![](/uploads/2023/03/draft_2_digital_step_5.webp) 
+Waarom noem ik dit genereus? Omdat bij 99% van de uitgeverijen je _niks_ mag aanpassen, of _niks gratis mag aanpassen_. Desondanks, zoals zij ook meermaals aangeven, is het aan te raden om alles perfect te krijgen voordat je het project uitgeeft. Dit scheelt gedoe, dit is professioneel, dit wint klanten (in plaats van ze te verliezen door afgeraffeld werk).![](draft-2-digital-step-5.webp) 
 
 Zodra je aankruist dat je alles accepteert en goedkeurt, en op "Submit" klikt, is je boek definitief gepubliceerd.
 
@@ -190,7 +190,7 @@ De statistieken zijn niet geweldig, maar ook niet de slechtste die ik ooit heb g
 
 ## Accountinstellingen
 
-Als je hiernaartoe gaat, zie je een hele _waslijst_ aan dingen om in te stellen. Ik zou ten zeerste aanraden om dit allemaal even goed te bekijken. Sommige dingen zullen niet op jou van toepassing zijn. Andere dingen zijn behoorlijk cruciaal ... maar D2D laat je dat niet even weten.![](/uploads/2023/03/draft_2_digital_account_settings.webp) 
+Als je hiernaartoe gaat, zie je een hele _waslijst_ aan dingen om in te stellen. Ik zou ten zeerste aanraden om dit allemaal even goed te bekijken. Sommige dingen zullen niet op jou van toepassing zijn. Andere dingen zijn behoorlijk cruciaal ... maar D2D laat je dat niet even weten.![](draft-2-digital-account-settings.webp) 
 
 Ik zal twee dingen belichten: **Payment Information** en **Amazon Checklist.**
 
@@ -279,7 +279,7 @@ Tot zover mijn recensie en uitleg van dit systeem. Hieronder geef ik ook kort wa
 
 Toen mijn printversie (grotendeels) was ingevoerd, hoefde ik dus alleen bij het boek op "start an ebook" te klikken. Het grootste deel was al ingevuld en dit is het eerste scherm dat je krijgt:
 
-### Stap 1: Details![](/uploads/2023/03/draft_2_digital_ebook_step_1a.webp) ![](/uploads/2023/03/draft_2_digital_ebook_step_1b.webp) 
+### Stap 1: Details![](draft-2-digital-ebook-step-1a.webp) ![](draft-2-digital-ebook-step-1b.webp) 
 
 Wat is er nieuw? De _short description_. Die legt zichzelf uit. Ik denk dat het je tijd en energie meer dan waard is om hier echt iets pakkends en sterks neer te zetten. Iets anders dan je lange beschrijving, misschien. Want hoe zullen de meesten jouw boek vinden en kopen? Op basis van je voorkant, titel, en een snelle scan van je korte beschrijving.
 
@@ -301,17 +301,17 @@ Dat betekent _niet_ dat ik het iedereen aanraadt. Ook deze keer had ik weer een 
 
 ### Stap 2: Layout
 
-Net zoals eerst, zorgt mijn vooraf gemaakte EPUB dat ik hun editors niet meer kan gebruiken. Echter, als ik mij EPUB in de vorige versie (EPUB 2) had gemaakt, had dat wel gekund.![](/uploads/2023/03/draft_2_digital_ebook_step_2.webp) 
+Net zoals eerst, zorgt mijn vooraf gemaakte EPUB dat ik hun editors niet meer kan gebruiken. Echter, als ik mij EPUB in de vorige versie (EPUB 2) had gemaakt, had dat wel gekund.![](draft-2-digital-ebook-step-2.webp) 
 
 ### Stap 3: Preview
 
 Hier krijg ik dezelfde melding opnieuw. In de toekomst wil ik echt wel mijn epub/pdf via hun website opmaken. Maar bij dit boek kon dat niet---en ik wilde dit artikel simpel houden---dus dat bewaar ik voor een volgende keer.
 
-Op deze pagina kan je jouw uiteindelijke boek op twee manieren downloaden: MOBI en EPUB. (Inclusief programma's waarmee je ze kunt previewen op je computer. Beetje jammer dat deze preview _niet_ in de website is ingebouwd, want dat is prima mogelijk. Ik gebruik al jarenlang Calibre voor het lezen/inzien van EPUBs.)![](/uploads/2023/03/draft_2_digital_ebook_step_3.webp) 
+Op deze pagina kan je jouw uiteindelijke boek op twee manieren downloaden: MOBI en EPUB. (Inclusief programma's waarmee je ze kunt previewen op je computer. Beetje jammer dat deze preview _niet_ in de website is ingebouwd, want dat is prima mogelijk. Ik gebruik al jarenlang Calibre voor het lezen/inzien van EPUBs.)![](draft-2-digital-ebook-step-3.webp) 
 
 ### Stap 4: Publish
 
-Net zoals bij het andere proces, is je boek op dit moment nog _niet_ gepubliceerd. Dat gebeurt pas definitief als je, op deze laatste stap, helemaal onderaan, op "Submit" klikt.![](/uploads/2023/03/draft_2_digital_ebook_step_4.webp) 
+Net zoals bij het andere proces, is je boek op dit moment nog _niet_ gepubliceerd. Dat gebeurt pas definitief als je, op deze laatste stap, helemaal onderaan, op "Submit" klikt.![](draft-2-digital-ebook-step-4.webp) 
 
 Hier kies je voor welke **prijs** en in welke **winkels** je het ebook wilt verkopen. In principe wil je altijd alles aankruisen, maar er kunnen redenen zijn om winkels uit te sluiten. (Je verkoopt het al in die winkel via een andere route, te weinig opbrengst, ethische bezwaren tegen die specifieke winkel, weet ik het.)
 

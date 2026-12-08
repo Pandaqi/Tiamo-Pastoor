@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H6-SportenTijdensToets_result.webp) 
+![](h6-sportentijdenstoets-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -15,5 +15,5 @@ Even serieus: elke dag flink sporten is het beste wat je kan doen voor je hersen
 
 Dus als dat niet genoeg reden is om actief te worden, weet ik het ook niet meer.
 
- [1]: /uploads/2021/07/H6-SportenTijdensToets.jpg
+ [1]: h6-sportentijdenstoets-result.webp
  [2]: /books/het-boek-tegen-school/

@@ -3,7 +3,7 @@ title: The Holy Treenity
 author: tiamopastoor
 date: 2019-11-11T11:09:29+00:00
 language: nl
-thumb: /uploads/2019/11/itch_logos_result.webp
+thumb: itch-logos-result.webp
 categories:
   - Games
 

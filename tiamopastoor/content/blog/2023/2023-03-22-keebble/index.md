@@ -3,7 +3,7 @@ title: Keebble
 author: tiamopastoor
 date: 2023-03-22T15:00:00+00:00
 language: nl
-thumb: /uploads/2023/02/keebble_header.webp
+thumb: keebble-header.webp
 categories:
   - Games
 

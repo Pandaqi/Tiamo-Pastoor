@@ -6,7 +6,7 @@ language: nl
 categories:
   - Games
 
-thumb: /uploads/2023/04/take-5-kaartspel.webp
+thumb: take-5-kaartspel.webp
 ---
 
 Laatst speelde ik toevallig het spel **Take 5.** Ik volg veel bordspellennieuws online en had dit spel keer op keer langs zien komen als "a great game everyone seems to ignore", maar nooit kans gehad om het te spelen. Nu was het eindelijk zo ver.
@@ -194,7 +194,7 @@ En het is misschien wel mijn beste en mooiste spel tot nog toe :p
 
 Dit is de officiële pagina: [Sixpack (on Pandaqi Games)][1]
 
-Hier is het [complete, Engelse dagboek over de ontwikkeling][2]. (Waarin je met wat meer uitleg/diepgang ziet wat ik allemaal heb veranderd en waarom, ten opzichte van mijn "tweede versie" hierboven.)![](/uploads/2023/04/sixpack_header.webp) 
+Hier is het [complete, Engelse dagboek over de ontwikkeling][2]. (Waarin je met wat meer uitleg/diepgang ziet wat ik allemaal heb veranderd en waarom, ten opzichte van mijn "tweede versie" hierboven.)![](sixpack-header.webp) 
 
 Dit zijn de meest interessante veranderingen voor de laatste versie:
 

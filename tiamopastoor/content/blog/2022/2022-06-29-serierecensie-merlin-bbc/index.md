@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/06/merlin_banner.jpg
+thumb: merlin-banner.webp
 ---
 
 Er was eens, in een land hier niet ver vandaan, een jochie dat nog televisie keek en zojuist in de krant had gelezen dat er een nieuwe fantasyserie op de BBC was. 
@@ -198,8 +198,8 @@ Ik deed vaak mijn stemoefeningen terwijl ik deze serie keek. Daardoor heb ik reg
 Ik deel twee dingen die ik grappig vond.
 
 {{% image-gallery %}}
-![](/uploads/2022/06/funny-credits-merlin-2.png)
-![](/uploads/2022/06/funny-credits-merlin.png)
+![](funny-credits-merlin-2.webp)
+![](funny-credits-merlin.webp)
 {{% /image-gallery %}}
 
 Wat is de "grip"?! Sterker nog, het is zo'n belangrijke baan dat je een assistent nodig hebt! Moet je acteurs vasthouden terwijl ze een moeilijke stunt doen? Moet je de camera vasthouden met je superieure grip?

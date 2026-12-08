@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/06/about-time_banner-1.webp
+thumb: about-time-banner-1.webp
 ---
 
 Welkom bij mijn volgende artikel in de reeks "dingen die niet de aandacht krijgen die ze verdienen".

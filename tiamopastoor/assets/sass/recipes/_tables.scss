@@ -1,0 +1,42 @@
+@use "../tokens/tokens" as *;
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: $s-19;
+    border: none;
+
+    tr:nth-child(2n), th {
+        background-color: var(--def-transparent-container);
+    }
+
+    th { 
+        font-weight: bold;
+    }
+
+    td:first-child {
+        font-style: italic;
+    }
+
+    td, th {
+        padding: $s-6;
+
+        border: $border-thin solid var(--def-near-black);
+    }
+
+    tr:first-child td, thead tr th {
+        border-top: none;
+    }
+      
+    tr:last-child td, th:last-child td {
+        border-bottom: none;
+    }
+      
+    tr td:first-child, tr th:first-child {
+        border-left: none;
+    }
+      
+    tr td:last-child, tr th:last-child {
+        border-right: none;
+    }
+}

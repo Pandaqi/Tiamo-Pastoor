@@ -1,0 +1,12 @@
+@use "../tokens/tokens" as *;
+
+code {
+	background-color: var(--color-tags-foreground);
+	color: var(--color-tags-background);
+	padding: $s-7;
+	border-radius: $radius-m;
+	white-space: nowrap;
+
+	font-family: $font-code;
+	font-weight: 500;
+}

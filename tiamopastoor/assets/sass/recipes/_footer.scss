@@ -1,0 +1,81 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+.footer-transition {
+	background-image: url(footer-graphic.webp);
+	margin-bottom: -$s-22;
+
+	min-height: $size-footer-min-height;
+	background-repeat: repeat-x;
+	background-position: center;
+	background-position-y: 0px;
+	background-size: contain;
+	
+	@media all and (max-width: $width-medium)
+	{
+		margin-bottom: -150px;
+	}
+
+	@media all and (max-width: $width-small)
+	{
+		margin-bottom: -50px;
+	}
+}
+
+footer {
+
+	color: var(--def-footer-color);
+	background-color: var(--def-footer-background);
+
+	// this is "sidebar" in old NDHU theme
+	.footer-content {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax($size-footer-icon-min, $size-footer-icon-column));
+		grid-gap: $s-18 $s-9;
+		justify-content: center;
+		margin: auto;
+	}
+
+	padding-bottom: $s-19;
+	font-size: $font-size-s;
+	line-height: $line-height-base;
+
+	h3 {
+		font-size: 1.66em;
+		padding-bottom: $s-16;
+		padding-top: $s-12;
+	}
+
+	.taxonomy-count {
+		opacity: $opacity-muted;
+	}
+
+	aside {
+		padding: $s-7;
+	}
+
+	.credits {
+		max-width: $width-content;
+		margin: auto;
+		text-align: center;
+		padding: $s-14;
+		margin-top: $s-21;
+
+		a, button {
+			font-weight: bold;
+			text-decoration: underline;
+			text-decoration-thickness: $border-link;
+			font-family: $font-body;
+			font-size: 1em;
+			background: none;
+			border: none;
+			cursor: pointer;
+			transition: color $duration-base;
+
+			color: var(--def-footer-color);
+			&:hover {
+				color: var(--color-links-footer-hover);
+			}
+		}
+	}
+}

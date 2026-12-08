@@ -9,7 +9,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/06/history-of-the-world-banner-1.webp
+thumb: history-of-the-world-banner-1.webp
 ---
 
 Ik herinner me vaag dat ik deze film hilarisch vond als (klein) kind. Familieleden van mij vinden dat ook, en mijn vader bevestigt dat we de film vroeger best vaak hebben gezien.

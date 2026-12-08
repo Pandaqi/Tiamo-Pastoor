@@ -3,7 +3,7 @@ title: Pandaqi Games! (v3)
 author: tiamopastoor
 date: 2021-10-11T12:59:48+00:00
 language: nl
-thumb: /uploads/2019/12/pandaqi_gamestudio_header_result.webp
+thumb: pandaqi-gamestudio-header-result.webp
 categories:
   - Miscellaneous
 
@@ -24,7 +24,7 @@ Toen ik enkele jaren geleden naar versie 2 ging, kon ik een stuk of 6 spellen la
 
 Dus nu zijn we bij versie 3. Meer dan twintig projecten, wat de website een stuk groter maakt en netjes opvult. (Nu lijkt het tenminste alsof ik al langer spellen maak. Bij de oude website zag je vrij snel dat het repertoire nogal gelimiteerd was.)
 
-![](/uploads/2021/10/pandaqigames.webp) 
+![](pandaqigames.webp) 
 
 Veel van het oude ontwerp is behouden gebleven, maar dan _beter_. 
 
@@ -35,7 +35,7 @@ Op plekken waar het oude ontwerp tekort schoot, heb ik het mooier gemaakt met ee
   * Alle knoppen hebben een "net-niet-perfecte vierkante vorm" => dit is veel speelser, unieker, passender dan de standaard rechthoekige of symmetrische knoppen
   * De website heeft een stuk of 10 kleurenschema's die het willekeurig inzet => dit maakt elke pagina ongelofelijk kleurrijk en divers, maar tegelijkertijd kan ik heel precies kleuren bij elkaar laten passen op de spelpagina's
 
-![](/uploads/2021/10/pandaqigames_footer.webp) 
+![](pandaqigames-footer.webp) 
 
 Daarnaast is er veel functionaliteit bijgekomen. 
 
@@ -46,7 +46,7 @@ Dit was _hoogst nodig_ en eigenlijk belachelijk dat de vorige website het niet h
 
 (Voor je het vraagt: ja, al die oude spellen overzetten naar dit nieuwe systeem was _dagenlang saai werk_. Maar er was geen andere manier. De oude inhoud _had simpelweg deze informatie niet_. Dus ik moest per spel nagaan met hoeveel spelers het ook alweer kon, hoe lang potjes duurden, of het coöperatief was of niet, etc.)
 
-![](/uploads/2021/10/pandaqigames_metadata.webp) 
+![](pandaqigames-metadata.webp) 
 
 Maar eigenlijk is de grootste verandering _behind the scenes_. 
 

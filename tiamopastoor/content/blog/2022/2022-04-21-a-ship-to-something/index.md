@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-04-21T14:00:00+00:00
 language: nl
 layout: horizontal
-thumb: /uploads/2022/04/a_ship_to_something.webp
+thumb: a-ship-to-something.webp
 categories:
   - Miscellaneous
 

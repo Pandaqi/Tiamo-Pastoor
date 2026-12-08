@@ -17,7 +17,7 @@ Zo nam ik een idee misschien wel netjes op, maar samen met _vier andere kleine i
 
 Dit is een screenshot van wat mij begroette toen ik mijn folder met oudste ideeën opende:
 
-![](/uploads/2022/01/NDHU-slechte-organisatie-muziekideeen.png) 
+![](ndhu-slechte-organisatie-muziekideeen.webp) 
 
 Of ik nam het idee op, maar met mijn plastic keyboard (zonder aanslaggevoeligheid in de toetsen), zonder terug te luisteren hoe het klonk, waardoor de opname zo blikkerig is dat ik _met grote moeite_ kan terugvinden wat de melodie was en waarom ik hem zo goed vond.
 

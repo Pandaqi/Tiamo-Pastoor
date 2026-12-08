@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2021/09/simpel-spel-7_result.webp
+thumb: simpel-spel-7-result.webp
 ---
 
 Dit spel stond al heel lang op onze _wishlist_. Maar we kochten hem steeds niet, want eerst was hij alleen verkrijgbaar bij de originele maker, wat héél duur was. Toen was hij uitverkocht. En toen zag ik dat het visuele ontwerp _behoorlijk teleurstellend was_ en wilde ik wachten op een nieuwe, mooiere versie.

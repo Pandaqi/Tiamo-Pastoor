@@ -3,7 +3,7 @@ title: Timely Transports
 author: tiamopastoor
 date: 2020-08-05T11:28:51+00:00
 language: nl
-thumb: /uploads/2020/08/NameLogo_result.webp
+thumb: namelogo-result.webp
 categories:
   - Games
 
@@ -30,7 +30,7 @@ Dus, voor dit eerste spel, koos ik voor een speelbord (_willekeurig gegenereerd_
 
 ## Dus, hoe werkt het spel?
 
-![](/uploads/2021/09/timely-transports-1_result.webp)
+![](timely-transports-1-result.webp)
 
 In **Timely Transports** speelt iedereen een transportbedrijf in de jungle!  
   
@@ -62,15 +62,15 @@ Dit is het tweede onderdeel dat dit spel een hybride maakt: dit spel heeft geen 
 
 Hier, deze heb ik net gemaakt (3 spelers, zonder uitbreidingen):
 
-![](/uploads/2021/09/timely-transports-2_result.webp)
+![](timely-transports-2-result.webp)
 
 Of wat dacht je van deze (4 spelers, alle uitbreidingen):
 
-![](/uploads/2021/09/timely-transports-3_result.webp)
+![](timely-transports-3-result.webp)
 
 Ik heb zelfs een optie om het "printvriendelijk" te maken, zodat je in zwart-wit kan printen (en zo min mogelijk inkt gebruikt). Deze is voor 6 spelers:
 
-![](/uploads/2021/09/timely-transports-4_result.webp)
+![](timely-transports-4-result.webp)
 
 Waarom is dit gaaf?
 

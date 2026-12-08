@@ -13,7 +13,7 @@ Ik vind het heel lief als mensen kaarten sturen, zeker in deze moderne tijd waar
 
 Dit is het legendarische ontwerp wat blijkbaar door de audities is gekomen en door het hele land op verjaardagskaarten staat gedrukt:
 
-![](/uploads/2021/09/IMG_20190224_190329-scaled_result.webp)
+![](img-20190224-190329-scaled-result.webp)
 
 Op dit moment heb je waarschijnlijk één van onderstaande reacties:
 
@@ -35,7 +35,7 @@ Daarnaast ben ik geen fan van vijf verschillende lettertypes door elkaar heen go
 
 Met deze algemene opmerkingen uit de weg, gaan we door naar bewijsstuk A t/m F.
 
-![](/uploads/2021/09/VerjaardagskaartVragen-01_result.webp)
+![](verjaardagskaartvragen-01-result.webp)
 
 **Bewijsstuk** **A:** Deze pijl is één van de meest prominente elementen. De schaduwen (en het 3D effect) zijn verrassend goed uitgewerkt ... het is alleen jammer dat de witte stippen de vorm niet bepaald volgen. Ze beginnen niet in het midden, vliegen daarna helemaal uit de bocht, maar eindigen dan wel weer in het midden. (Daarnaast zie ik nog een detail, maar dat is een beetje nitpicky. Als je goed kijkt bij de linkerrand van de bocht, zie je een knik. De bocht is niet helemaal netjes rond gemaakt.)
 

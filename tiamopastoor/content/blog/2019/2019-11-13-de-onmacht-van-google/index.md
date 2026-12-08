@@ -22,7 +22,7 @@ Op deze omgeving kun je zien hoeveel pagina's van jouw website zijn "geïndexeer
 
 Well, see for yourself:
 
-![](/uploads/2019/11/google-webmaster-tools_result.webp)
+![](google-webmaster-tools-result.webp)
 
 Er waren maar **60 pagina's** geïndexeerd, en **462 uitgesloten**. Toen ik de details ging bekijken, zag ik tot mijn schrik dat eigenlijk alleen de homepage en een paar onbelangrijke artikelen waren opgenomen in Google, en de rest van de website dus **compleet werd genegeerd.** (Dit zijn statistieken voor pandaqitutorials.com, wat in totaal zo'n 600 unieke pagina's hoort te hebben.)
 
@@ -40,7 +40,7 @@ Het gevolg? Google dacht dat ik de boel aan het belazeren was. Elk artikel stond
 
 Toen ging ik kijken bij mijn andere website (rodepanda.com):
 
-![](/uploads/2019/11/google-webmaster-tools-2_result.webp)
+![](google-webmaster-tools-2-result.webp)
 
 Wel potverdriedubbeltjes! Het overgrote deel van de website opnieuw genegeerd!
 

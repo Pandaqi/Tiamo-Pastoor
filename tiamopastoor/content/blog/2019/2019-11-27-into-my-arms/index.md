@@ -3,7 +3,7 @@ title: Into My Arms
 author: tiamopastoor
 date: 2019-11-27T12:23:06+00:00
 language: nl
-thumb: /uploads/2019/11/gamejolt_banner_result.webp
+thumb: gamejolt-banner-result.webp
 categories:
   - Games
 

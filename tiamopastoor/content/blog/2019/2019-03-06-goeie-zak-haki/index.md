@@ -9,7 +9,7 @@ categories:
 ---
 Onlangs ging ik met het gezin naar een museum. Onderweg daarnaartoe zag ik meerdere keren onderstaand reclamebord langs de weg staan.
 
-![De foto heb ik niet gemaakt, want ik had niks bij om foto's mee te maken Gelukkig had een internetvreemdeling wél een foto gemaakt.](/uploads/2019/03/goeie-zak-haki_result.webp)
+![De foto heb ik niet gemaakt, want ik had niks bij om foto's mee te maken Gelukkig had een internetvreemdeling wél een foto gemaakt.](goeie-zak-haki-result.webp)
 
 Van dichtbij is nog vrij duidelijk wat er staat: "GOEIE ZAK HAK!"
 
@@ -23,4 +23,4 @@ _Waarom is dit interessant?_ Ik vind het interessant. Te veel mensen kiezen een 
 
 _En wat als ik dat niet doe?_ Dan zeggen we: opgeruimd haat netjes.
 
-![Dit tijdschrift lag in de wachtkamer van het ziekenhuis. De rest van het ontwerp was verder hartstikke mooi en duidelijk, beter dan ik op dit moment kan waarschijnlijk. Maar dit vond ik gewoon grappig.](/uploads/2019/03/OPGERUIMD-HAAT-NETJES-1_result.webp)
+![Dit tijdschrift lag in de wachtkamer van het ziekenhuis. De rest van het ontwerp was verder hartstikke mooi en duidelijk, beter dan ik op dit moment kan waarschijnlijk. Maar dit vond ik gewoon grappig.](opgeruimd-haat-netjes-1-result.webp)

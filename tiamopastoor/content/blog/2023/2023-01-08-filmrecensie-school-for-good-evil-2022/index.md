@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/11/MV5BNzM1ODI4Y2UtMGYxMS00OTUxLWE4NzItNjgxMTM2NzRjZThkXkEyXkFqcGdeQXVyMTA1OTcyNDQ4._V1_-1-1.webp
+thumb: mv5bnzm1odi4y2utmgyxms00otuxlwe4nzitnjgxmtm2nzrjzthkxkeyxkfqcgdeqxvymta1otcyndq4-v1-1-1.webp
 ---
 
 Deze recensie is vooral een aanvulling op mijn [recensie van het boek][1]. Ik vergelijk het boek en de film met elkaar in een recensie vol **spoilers.** Alleen dit eerste stukje is algemeen en spoilervrij.

@@ -3,34 +3,33 @@
 	{{- $alt := or .alt ((replace $src ".webp" "") | humanize) -}}
 	{{- $class := or .class "" -}}
 	{{- $layout := or .layout "horizontal" -}}
-	{{- $no_click := or .noclick false -}}
+	{{- $no_click := or .noclick false -}}{{- $loading := "lazy" -}}{{- if eq .priority "high" }}{{ $loading = "eager" }}{{ end -}}
 	{{- if $no_click }}{{ $class = printf "%s no-click" $class -}}{{- end -}}
 	{{- $no_extension := not (in $src ".") -}}
 	{{- if $no_extension -}}{{- $src = printf "%s.webp" $src -}}{{- end -}}
-	{{- $abs_url := $src }}
+	{{- $abs_url := $src -}}
 	{{- $abs_url_checkable := printf "static%s" $abs_url -}}
 	{{- $rel_url := printf "%s%s" .context.Page.RelPermalink $src -}}
 	{{- $rel_url_checkable := printf "content%s" $rel_url -}}
 	{{- $final_url := $rel_url -}}
-	{{- $checkable_url := $rel_url_checkable }}
+	{{- $checkable_url := $rel_url_checkable -}}
 	{{- $valid_file := true -}}
 	{{- if not (fileExists $rel_url_checkable) -}}
-		{{- $final_url = $abs_url }}
-		{{- $checkable_url = $abs_url_checkable }}
+		{{- $final_url = $abs_url -}}
+		{{- $checkable_url = $abs_url_checkable -}}
 	{{- end -}}
 	{{ if not (fileExists $checkable_url) }}
 		{{ $valid_file = false }}
 	{{ end }}
-	<!-- @TODO: .usestatic and .useabsolute made useless by the safe-checking above, right? -->
 	{{- if $alt -}}
 		<figcaption class="side-note">
 			<span>{{- $alt | safeHTML -}}</span>
 		</figcaption>
 	{{- end -}}
-	{{- $placeholder_url := printf "/default_thumbnails/placeholder_%s.webp" $layout -}}
+	{{- $placeholder_url := printf "/default-thumbnails/placeholder-%s.webp" $layout -}}
 	{{- $img := "" -}}
 	{{- if $valid_file -}}
-		{{- $img = imageConfig $checkable_url }}
+		{{- $img = imageConfig $checkable_url -}}
 	{{- else -}}
 		{{- $img = imageConfig (printf "static%s" $placeholder_url) -}}
 		{{- $final_url = $placeholder_url -}}
@@ -40,7 +39,7 @@
 		{{- if $valid_file -}}
 			<img 
 				src="{{- $final_url -}}" 
-				loading="lazy" 
+				loading="{{ $loading }}" {{ if eq .priority "high" }}fetchpriority="high"{{ end }} 
 				decoding="async" 
 				alt="{{- $alt | safeHTML -}}"
 				title="{{- $alt | safeHTML -}}"

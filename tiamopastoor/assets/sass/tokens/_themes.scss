@@ -1,0 +1,140 @@
+/* THEMES */
+// Code & Ideas learned from this great article: https://medium.com/@katiemctigue/how-to-create-a-dark-mode-in-sass-609f131a3995
+$themes: (
+    light: (
+        img-bg-pattern: url(background-pattern-opaque.webp),
+        img-sketchybox: url(border-image.webp),
+        img-banner: url(title-border-image-red.webp),
+        img-tag: url(inline-banner.webp),
+        img-header-icon: url(header-logo.webp),
+
+        def-font-color: #212121,
+        def-near-black: #212121,
+        def-near-white: #FCFCFC,
+        def-bg-color: #c0c681, 
+        def-transparent-container: rgba(0,0,0,0.15),
+
+        def-header-background: #cce5ff,
+        def-header-menu-color: #FCFCFC,
+        def-header-menu-background: #4978aa,
+
+        def-footer-color: #FCFCFC,
+        def-footer-background: #51532F,
+
+        color-progress-foreground: #c0c681,
+        color-progress-background: #292c04,
+
+        color-buttons-background: #c0c681, // #A9AE6C,
+        color-buttons-midground: #8e953e,
+        color-buttons-foreground: #292c04,
+
+        color-banners-background: #f6a9a9,
+        color-banners-midground: #e15554,
+        color-banners-foreground: #480909,
+
+        color-tags-background: #cce5ff,
+        color-tags-midground: #2a5078,
+        color-tags-foreground: #051d36,
+
+        def-review-color: #cce5ff,
+
+        color-links: #372a63,
+        color-links-hover: #583cb4, // #3A6EA5, 
+        color-links-footer-hover: #beaaff,       
+    ),
+
+    dark: (
+        img-bg-pattern: url(background-pattern-opaque-inverted.webp),
+        img-sketchybox: url(border-image-inverted.webp),
+        img-banner: url(title-border-image-inverted.webp),
+        img-tag: url(inline-banner-inverted.webp),
+        img-header-icon: url(header-logo-inverted.webp),
+
+        def-font-color: #FCFCFC,
+        def-near-black: #FCFCFC,
+        def-near-white: #212121,
+        def-bg-color: #151700, 
+        def-transparent-container: rgba(255,255,255,0.15),
+
+        def-header-background: #2a5078,
+        def-header-menu-color: #051d36,
+        def-header-menu-background: #cce5ff,
+
+        def-footer-color: #FCFCFC,
+        def-footer-background: #51532F,
+
+        color-progress-foreground: #c0c681,
+        color-progress-background: #292c04,
+
+        color-buttons-foreground: #c0c681,
+        color-buttons-midground: #8e953e,
+        color-buttons-background: #292c04,
+
+        color-banners-foreground: #f6a9a9,
+        color-banners-midground: #e15554,
+        color-banners-background: #480909,
+
+        color-tags-foreground: #cce5ff,
+        color-tags-midground: #2a5078,
+        color-tags-background: #051d36,
+
+        def-review-color: #cce5ff,
+
+        color-links:  #beaaff,
+        color-links-hover: white,  
+        color-links-footer-hover: #beaaff,
+    ),
+
+    // Maximum contrast: pure black and white, no decorative middle tones.
+    high-contrast: (
+        img-bg-pattern: none,
+        img-sketchybox: url(border-image-inverted.webp),
+        img-banner: url(title-border-image-inverted.webp),
+        img-tag: url(inline-banner-inverted.webp),
+        img-header-icon: url(header-logo-inverted.webp),
+
+        def-font-color: #FFFFFF,
+        def-near-black: #FFFFFF,
+        def-near-white: #000000,
+        def-bg-color: #000000,
+        def-transparent-container: rgba(255,255,255,0.25),
+
+        def-header-background: #000000,
+        def-header-menu-color: #000000,
+        def-header-menu-background: #FFFFFF,
+
+        def-footer-color: #FFFFFF,
+        def-footer-background: #000000,
+
+        color-progress-foreground: #FFFFFF,
+        color-progress-background: #000000,
+
+        color-buttons-foreground: #FFFFFF,
+        color-buttons-midground: #FFFFFF,
+        color-buttons-background: #000000,
+
+        color-banners-foreground: #FFFFFF,
+        color-banners-midground: #FFFFFF,
+        color-banners-background: #000000,
+
+        color-tags-foreground: #FFFFFF,
+        color-tags-midground: #FFFFFF,
+        color-tags-background: #000000,
+
+        def-review-color: #000000,
+
+        color-links: #FFFFFF,
+        color-links-hover: #FFFF00,
+        color-links-footer-hover: #FFFF00,
+    ),
+);
+
+// One set of custom properties per theme. Every themed rule reads these,
+// instead of being duplicated three times by a mixin.
+@each $theme, $map in $themes {
+  html.theme-#{$theme} {
+    @each $key, $value in $map {
+      --#{$key}: #{$value};
+    }
+  }
+}

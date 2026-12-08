@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Film Reviews
 layout: horizontal
-thumb: /uploads/2023/05/dungeons_and_dragons_cover-1.webp
+thumb: dungeons-and-dragons-cover-1.webp
 ---
 
 Het is altijd een klein wonder als men een film maakt naar aanleiding van een spel---computerspel of bordspel---en de film daadwerkelijk goed lijkt te zijn. Toen ik de eerste trailer zag van deze film, dacht ik meteen "zal wel een cliché fantasyverhaal zijn en echte fans van D&D flink teleurstellen". Toen ik allemaal lovende recensies zag bij het verschijnen, was ik verrast en benieuwd.

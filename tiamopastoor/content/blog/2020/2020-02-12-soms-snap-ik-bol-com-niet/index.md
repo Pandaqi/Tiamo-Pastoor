@@ -13,7 +13,7 @@ In dit spel bestuurt iedereen een poppetje met magneetjes onder het speelveld. H
 
 En Bol.com krijgt het voor elkaar om deze foto tussen het promotiemateriaal te stoppen:
 
-![](/uploads/2020/02/Klask-Bol.com__result.webp
+![](klask-bol-com-result.webp
 
 Stel je voor dat je lekker aan het lunchen bent op je werk. Onder het genot van een croissant met koffie bespreek je bedrijfsplannen met je collega's.
 
@@ -27,4 +27,4 @@ _Opmerking:_ ik heb dus niet genoeg geld om zelf zo'n bord te kopen. Hopelijk he
 
  
 
- [1]: /uploads/2020/02/Klask-Bol.com__result.webp
+ [1]: klask-bol-com-result.webp

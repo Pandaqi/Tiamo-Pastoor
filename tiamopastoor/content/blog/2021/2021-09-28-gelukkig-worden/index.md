@@ -7,9 +7,9 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H8-GelukkigWorden_result.webp) 
+![](h8-gelukkigworden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
- [1]: /uploads/2021/07/H8-GelukkigWorden.jpg
+ [1]: h8-gelukkigworden-result.webp
  [2]: /books/het-boek-tegen-school/

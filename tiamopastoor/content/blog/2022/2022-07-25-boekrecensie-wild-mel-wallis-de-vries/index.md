@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/wild_melwallisdevries_cover_resized-1.webp
+thumb: wild-melwallisdevries-cover-resized-1.webp
 ---
 
 Mel Wallis de Vries is al jarenlang een van de meest succesvolle schrijfsters van Nederland. Ik leerde haar naam kennen toen haar boeken maandenlang verspreid door ons huis lagen, gecombineerd met het feit dat haar naam in dezelfde _gigantische blokletters_ op de voorkant van elk boek staat.

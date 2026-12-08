@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2020/07/book-thief_result.webp
+thumb: book-thief-result.webp
 ---
 
 Zonder enige voorkennis of verwachting ben ik _De Boekendief_ (van _Markus Suzak_) ingestapt. Ik hoorde de titel al jarenlang veel voorbij komen, altijd ondersteund met lovende woorden, en wilde het eens (zonder spoilers) zelf ervaren.

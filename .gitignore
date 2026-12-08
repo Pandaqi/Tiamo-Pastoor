@@ -1,2 +1,4 @@
 public/
 private/
+public-dev/
+.hugo-segments.toml

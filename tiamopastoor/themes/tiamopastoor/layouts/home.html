@@ -1,20 +1,27 @@
 {{ define "main" }}
-	<main>
-		<a class="header-link front-page-heading" href="/info/about/"><h2 class="standalone-element">Welcome!</h2></a>
+	{{- $t := partial "func/translations.html" . -}}
+	{{- $layout := site.Params.layout -}}
+	{{- $features := site.Params.features -}}
+	{{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
+	<main id="main">
+		<a class="header-link mt-20" href="/info/about/"><h2 class="standalone-element" data-i18n="home.welcome">{{ index $t "home.welcome" }}</h2></a>
 		<div class="standalone-element front-page-double-view flex-center">
-			<div class="left-side hide-caption">{{ partial "show-image.html" (dict "context" . "src" "/my_face" "alt" "A picture of my face. I'm the one on the left, not the teddy bear.") }}</div>
+			<div class="left-side hide-caption">{{ partial "show-image.html" (dict "context" . "src" "/my-face" "alt" (index $t "home.portraitAlt") "priority" "high") }}</div>
 			<div class="right-side">{{ .Content }}</div>
 		</div>
 
-		<h2 class="standalone-element front-page-heading">What's the status?</h2>
+		<h2 class="standalone-element mt-20" data-i18n="home.status">{{ index $t "home.status" }}</h2>
 		<div class="standalone-element">
-			<p>See the <strong>progress</strong> made on upcoming projects and my recent <strong>word counts</strong>. (I track and publish these to motivate myself and any other writers!)</p>
+			<p data-i18n-html="home.statusIntro">{{ index $t "home.statusIntro" }}</p>
+			{{- if ne $features.wordCounts false }}
 			<div class="sketchy-box">
 				{{ partial "word-counts.html" . }}
 			</div>
+			{{- end }}
 
+			{{- if ne $features.upcomingProjects false }}
 			{{ $upcoming_books := partial "func/get-upcoming-projects.html" . }}
-			{{ $show_upcoming_books := gt (len $upcoming_books) 0}}
+			{{ $show_upcoming_books := gt (len $upcoming_books) 0 }}
 
 			{{ if $show_upcoming_books }}
 				<div class="sketchy-box book-progress-list">
@@ -23,28 +30,38 @@
 					{{ end }}
 				</div>
 			{{ end }}
+			{{- end }}
 		</div>
 
-		<a class="header-link front-page-heading" href="/books/"><h2 class="standalone-element">Latest Books</h2></a>
+		{{- if $search_enabled }}
+		<a class="header-link mt-20" href="{{ "/search/" | relURL }}"><h2 class="standalone-element" data-i18n="search.title">{{ index $t "search.title" }}</h2></a>
+		<form class="standalone-element home-search" action="{{ "/search/" | relURL }}" method="get" role="search">
+			<label class="visually-hidden" for="home-search-input" data-i18n="search.placeholder">{{ index $t "search.placeholder" }}</label>
+			<input class="search-input width-full" id="home-search-input" name="q" type="search" placeholder="{{ index $t "search.placeholder" }}" data-i18n-placeholder="search.placeholder" autocomplete="off" spellcheck="false">
+			<button class="visually-hidden" type="submit" data-i18n="search.submit">{{ index $t "search.submit" }}</button>
+		</form>
+		{{- end }}
+
+		<a class="header-link mt-20" href="/books/"><h2 class="standalone-element" data-i18n="home.latestBooks">{{ index $t "home.latestBooks" }}</h2></a>
 		<nav class="entry-grid">	
-			{{ $pages := (where .Site.RegularPages "Type" "==" "books") | first 4 }}
+			{{ $pages := (where .Site.RegularPages "Type" "==" "books") | first ($layout.homeLatestBooks | default 4) }}
 			{{ range $pages }}
 				{{ partial "grid-summary.html" . }}
 			{{ end }}
 		</nav>
 		<div class="standalone-element">
-			<a class="striped-link" href="/books/"><span>View all books</span></a>
+			<a class="striped-link" href="/books/"><span data-i18n="home.viewAllBooks">{{ index $t "home.viewAllBooks" }}</span></a>
 		</div>
 
-		<a class="header-link  front-page-heading" href="/blog/"><h2 class="standalone-element">Latest Posts</h2></a>
+		<a class="header-link mt-20" href="/blog/"><h2 class="standalone-element" data-i18n="home.latestPosts">{{ index $t "home.latestPosts" }}</h2></a>
 		<nav class="entry-grid">	
-			{{ $pages := (where .Site.RegularPages "Type" "==" "blog") | first 10 }}
+			{{ $pages := (where .Site.RegularPages "Type" "==" "blog") | first ($layout.homeLatestPosts | default 10) }}
 			{{ range $pages }}
 				{{ partial "grid-summary.html" . }}
 			{{ end }}
 		</nav>
 		<div class="standalone-element">
-			<a class="striped-link" href="/blog/page/2/"><span>View more posts</span></a>
+			<a class="striped-link" href="/blog/page/2/"><span data-i18n="home.viewMorePosts">{{ index $t "home.viewMorePosts" }}</span></a>
 		</div>
 	</main>
 {{ end }}

@@ -13,8 +13,8 @@ Nu is de eerste dan eindelijk officieel uitgekomen!
 
 Het spel is hier gratis te spelen (ondersteund door advertenties):
 
-<a href="https://poki.com/en/g/totems-of-tag" style="display: block; width: 100%;">
-  <img src="/uploads/2022/10/poki-badge_dark.png" style="height: 4em; width: auto; margin: auto;">
+<a href="https://poki.com/en/g/totems-of-tag" class="display-block width-full">
+  <img src="poki-badge-dark.webp" class="poki-badge">
 </a>
 
 Je kan natuurlijk nog steeds de officiële pagina bezoeken. De links en beschrijving zijn daar geüpdatet: [Totems of Tag (on Pandaqi)][1]

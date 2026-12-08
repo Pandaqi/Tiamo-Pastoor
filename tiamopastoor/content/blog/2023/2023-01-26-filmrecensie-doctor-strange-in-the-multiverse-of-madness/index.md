@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2023/01/doctor-strange-2-cover-1-1.webp
+thumb: doctor-strange-2-cover-1-1.webp
 ---
 
 Ik wilde deze film al een tijdje kijken. Maar toen ik eraan wilde beginnen, ontdekte ik hoeveel Marvel series en films ik inmiddels had gemist, en dat een paar daarvan toch best wel essentieel waren. Het laat een groot nadeel zien van het MCU: het voelt soms meer als huiswerk om alles bij te houden en soms heb je een kleine angst dat je "achterop raakt".

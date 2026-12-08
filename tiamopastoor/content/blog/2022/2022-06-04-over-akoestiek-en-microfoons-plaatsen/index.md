@@ -6,73 +6,73 @@ language: nl
 enclosure:
   - |
     |
-        /uploads/2022/05/Kamer-Gitaar-Close.mp3
+        kamer-gitaar-close.mp3
         439607
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Kamer-Gitaar-Far.mp3
+        kamer-gitaar-far.mp3
         472910
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Kamer-Vocal-Far.mp3
+        kamer-vocal-far.mp3
         208382
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Kamer-Vocal-Close.mp3
+        kamer-vocal-close.mp3
         215891
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Hokje-Gitaar-Far.mp3
+        hokje-gitaar-far.mp3
         472343
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Hokje-Gitaar-Close.mp3
+        hokje-gitaar-close.mp3
         459898
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Hokje-Vocal-Far.mp3
+        hokje-vocal-far.mp3
         210143
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Hokje-Vocal-Close.mp3
+        hokje-vocal-close.mp3
         199219
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Opslag-Gitaar-Close.mp3
+        opslag-gitaar-close.mp3
         444524
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Opslag-Gitaar-Far.mp3
+        opslag-gitaar-far.mp3
         457781
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Opslag-Vocal-Close.mp3
+        opslag-vocal-close.mp3
         197697
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/Opslag-Vocal-Far.mp3
+        opslag-vocal-far.mp3
         199605
         audio/mpeg
         
@@ -87,8 +87,8 @@ Ik wist het vooral _omdat mensen het online adviseerden_. Nu heb ik zelf de appa
 Een jaar geleden heb ik een geïmproviseerd geluidshokje gebouwd uit verhuisdozen, dekens en mijn aanzienlijke knuffelverzameling. Het was een gigantische verbetering, maar het is ook heel vervelend om in op te nemen. (Het is donker, veel te klein, niks past, en het geluid is wel héél doods, wat bijvoorbeeld goed inzingen ook moeilijker maakt.)
 
 {{% image-gallery %}}
-![](/uploads/2022/05/IMG_20220523_092915_859.webp) 
-![](/uploads/2022/05/IMG_20220523_092929_788.webp)
+![](img-20220523-092915-859.webp) 
+![](img-20220523-092929-788.webp)
 {{% /image-gallery %}}
 
 Een bijkomend probleem is dat er _iets_ in mijn kamer is, en ik heb op dit moment geen idee wat of hoe, dat met één van mijn microfoons speelt en allerlei hoge pieptonen veroorzaakt. Dit gebeurt niet in andere kamers van het huis, daar werkt die microfoon perfect. (Voor deze test heb ik die microfoon niet gebruikt. Kan ook niet, want het gepiep gaat zo hard dat het veel overstemt en je helemaal gek wordt.)
@@ -127,28 +127,28 @@ Zoals altijd: goede speakers of een koptelefoon zijn aan te raden om het verschi
 
 Dit stukje tekst is nodig om dit artikel er beter uit te laten zien.
 
-{{% audio src="/uploads/2022/05/Kamer-Gitaar-Close.mp3" alt="Gitaar #1" %}} 
-{{% audio src="/uploads/2022/05/Kamer-Gitaar-Far.mp3" alt="Gitaar #2" %}} 
-{{% audio src="/uploads/2022/05/Kamer-Vocal-Far.mp3" alt="Stem #1" %}} 
-{{% audio src="/uploads/2022/05/Kamer-Vocal-Close.mp3" alt="Stem #2" %}} 
+{{% audio src="kamer-gitaar-close.mp3" alt="Gitaar #1" %}} 
+{{% audio src="kamer-gitaar-far.mp3" alt="Gitaar #2" %}} 
+{{% audio src="kamer-vocal-far.mp3" alt="Stem #1" %}} 
+{{% audio src="kamer-vocal-close.mp3" alt="Stem #2" %}} 
 
 ### Ruimte #2 
 
 Dit stukje tekst is nodig om dit artikel er beter uit te laten zien.
 
-{{% audio src="/uploads/2022/05/Hokje-Gitaar-Far.mp3" alt="Gitaar #1" %}}
-{{% audio src="/uploads/2022/05/Hokje-Gitaar-Close.mp3" alt="Gitaar #2" %}}
-{{% audio src="/uploads/2022/05/Hokje-Vocal-Far.mp3" alt="Stem #1" %}}
-{{% audio src="/uploads/2022/05/Hokje-Vocal-Close.mp3" alt="Stem #2" %}} 
+{{% audio src="hokje-gitaar-far.mp3" alt="Gitaar #1" %}}
+{{% audio src="hokje-gitaar-close.mp3" alt="Gitaar #2" %}}
+{{% audio src="hokje-vocal-far.mp3" alt="Stem #1" %}}
+{{% audio src="hokje-vocal-close.mp3" alt="Stem #2" %}} 
 
 ### Ruimte #3 
 
 Dit stukje tekst is nodig om dit artikel er beter uit te laten zien.
 
-{{% audio src="/uploads/2022/05/Opslag-Gitaar-Close.mp3" alt="Gitaar #1" %}}
-{{% audio src="/uploads/2022/05/Opslag-Gitaar-Far.mp3" alt="Gitaar #2" %}}
-{{% audio src="/uploads/2022/05/Opslag-Vocal-Close.mp3" alt="Stem #1" %}}
-{{% audio src="/uploads/2022/05/Opslag-Vocal-Far.mp3" alt="Stem #2" %}} 
+{{% audio src="opslag-gitaar-close.mp3" alt="Gitaar #1" %}}
+{{% audio src="opslag-gitaar-far.mp3" alt="Gitaar #2" %}}
+{{% audio src="opslag-vocal-close.mp3" alt="Stem #1" %}}
+{{% audio src="opslag-vocal-far.mp3" alt="Stem #2" %}} 
 
 ## De resultaten 
 

@@ -9,7 +9,7 @@ categories:
 ---
 Hieronder mijn tweede verzameling "gestileerde cowboys". De eerste tekening ziet eruit als een icoontje dat ik waarschijnlijk in de spelregels wil gebruiken. De twee tekeningen daarna waren mijn eerste poging om een "krijt"-look aan de cowboys te geven. (Ik heb ook geprobeerd om gewoon een cowboy te tekenen en achteraf een krijtfilter eroverheen te doen in Photoshop, maar dat zag er voor geen meter uit.)
 
-![](cowboy_stylizations_2.webp)
+![](cowboy-stylizations-2.webp)
 
 Ik ben eigenlijk een beetje teleurgesteld over de krijtstijl. In dat geval ga ik altijd de tekening analyseren! De lijnen moeten dikker en donkerder (meer contrast), anders wordt het té vaag en chaotisch. Misschien is het een idee om details weg te laten of buiten de omlijning te plaatsen (zoals ogen die buiten de randen van het gezicht gaan). Kan het haar wel zo buiten de hoed? Het plaatje is ook vrij statisch. Kan ik poppetjes in beweging tekenen, of misschien vanaf de zijkant (3/4 view) bekeken?
 

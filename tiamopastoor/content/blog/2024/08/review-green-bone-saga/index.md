@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-08-18
 language: en
 categories: ["Reviews", "Book Reviews"]
-thumb: green_bone_saga.webp
+thumb: green-bone-saga.webp
 layout: "horizontal"
 ---
 

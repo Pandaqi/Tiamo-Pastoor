@@ -3,7 +3,7 @@ title: A Recipe for Disaster
 author: tiamopastoor
 date: 2021-04-27T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/04/LogoPlaystore_result.webp
+thumb: logoplaystore-result.webp
 categories:
   - Games
 

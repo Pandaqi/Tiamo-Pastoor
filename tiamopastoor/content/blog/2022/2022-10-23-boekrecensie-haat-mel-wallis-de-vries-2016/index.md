@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2022/09/mel-wallis-de-vries-haat-1.webp
+thumb: mel-wallis-de-vries-haat-1.webp
 ---
 
 _Haat_ is het vierde boek dat ik heb gelezen van _Mel Wallis de Vries_. Van tevoren had ik mezelf voorgenomen om haar vier boeken de kans te geven en daarna te stoppen. Ik denk dat het een slimme keuze is, want ik was wederom niet zo onder de indruk van dit boek.

@@ -64,7 +64,7 @@ In mijn geval was "Basic" helemaal prima.
 
 Dit is een soort wereldkaart die ik vanochtend tekende voor een prentenboek waaraan ik werk. (Ik moet nog een beetje leren wat alle verschillende _brushes_ doen en hoe je ze het beste gebruikt, maar op zich vind ik het resultaat redelijk.)
 
-![](/uploads/2020/11/Kaart_result.webp)
+![](kaart-result.webp)
 
 Zo, dit was even een korte aankondiging. Ik heb _urenlang_ in groeiende frustratie geprobeerd dit programma normaal te laten functioneren met mijn tablet, wetende dat er niks mis was met de pen of de rest van het apparaat. De stappen hierboven hebben uiteindelijk alles opgelost.
 

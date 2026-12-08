@@ -155,7 +155,7 @@ Dus ik ontwikkelde een paar methodes om dat te verminderen:
   * **Wees creatief met scheidingslijnen.** Om de frames te scheiden, trek ik natuurlijk een rechte lijn ertussen. Maar ... rondom die lijn moet ik altijd witruimte laten, anders ziet het er lelijk uit, wat weer ruimte inneemt. Dus op een gegeven moment ontdekte ik dat je ook op _andere_ manieren frames kan scheiden. Bijvoorbeeld: een rechte _tafel_ werkt net zo goed, of een _muur_, of een _deuropening_. Het zijn allemaal grote rechte lijnen die van nature in een tekening kunnen voorkomen.
   * **Cartoons hoeven niet perse horizontaal**. Sommige cartoons in het boek zijn bijv. verticaal, omdat ze dan beter pasten bij het stukje tekst (en dus minder ruimte verspilden).
 
-![](/uploads/2021/07/1-MinderRuimteInnemen_result.webp) 
+![](1-minderruimteinnemen-result.webp) 
 
 Het spreekt voor zich dat ik het hele boek dezelfde stijl en grootte _penseel_ heb gebruikt. ("Basic Ink"; 5px grootte; geen drukgevoeligheid.) 
 
@@ -184,7 +184,7 @@ Het enige nadeel hiervan is dus dat er redelijk _weinig_ variatie tussen frames 
 
 Maar in de meeste gevallen, kun je op deze manier vrij snel nieuwe frames maken, terwijl iedereen er consistent uit blijft zien.
 
-![](/uploads/2021/07/2-KopieerEnEdit-1_result.webp) 
+![](2-kopieerenedit-1-result.webp) 
 
 ### Les 3: Overlap 
 
@@ -196,7 +196,7 @@ Bijvoorbeeld, steek je arm eens voor je uit. Kijk naar de plek rond je elleboog,
 
 Nou, dat soort dingen kan je dus ook gebruiken in een cartoon! Als je gewoon twee lijnen teken, ziet het er nogal simplistisch uit. Trek een kort lijntje om het ene lichaamsdeel het andere te laten overlappen, en het word ineens een stuk duidelijker!
 
-![](/uploads/2021/07/3-OverlapDingetjes_result.webp) 
+![](3-overlapdingetjes-result.webp) 
 
 ### Les 4: Alles kan extremer 
 
@@ -208,7 +208,7 @@ Dus gaandeweg werden deze verschillen groter en groter. (Gigantische ogen, uitpu
 
 En, zoals eerder vermeld, geldt dit natuurlijk ook voor de grap zelf. Veel van mijn eerste ideeën waren niets anders dan twee mensen die met elkaar praatten. De grappen werden vaak leuker, als ik het opschaalde naar een hele _klas_ die iets doms deed (bijvoorbeeld). Iemand heeft niet per ongeluk diens fiets verkocht---nee nee, hij heeft per ongeluk het hele huis verkocht!
 
-![](/uploads/2021/07/4-AllesKanExtremer_result.webp) 
+![](4-alleskanextremer-result.webp) 
 
 ### Les 5: Cartoons zijn _visueel_ 
 
@@ -222,7 +222,7 @@ Om eerlijk te zijn, ik had daar best wel moeite mee. Het was gewoon een nieuwe m
 
 Uiteindelijk zijn er nog steeds een aantal cartoons die vooral tekst zijn, of die te lang doorgaan. Maarja, die heb ik er dus lekker in gelaten, zodat lezers dit proces meemaken. (En het zorgt ook wel weer voor wat variatie, want rond de helft van het boek merkte ik dat mijn cartoons een beetje "formulaic" werden---allemaal hetzelfde idee, omdat ze volgens dezelfde formule tot stand kwamen.)
 
-![](/uploads/2021/07/5-CartoonsZijnVisueel_result.webp) 
+![](5-cartoonszijnvisueel-result.webp) 
 
 ### Les 6: vind een balans qua _details_ 
 
@@ -238,7 +238,7 @@ Sommige cartoons hebben net wat te veel schaduw en komen daardoor "donker" over.
   * Alle andere schaduwen moet je alleen naar smaak toevoegen.
   * Gebruik een dunnere lijn (2.5px in plaats van de reguliere 5px) voor details op "onduidelijke oppervlakten". Een vierkant kan een tafel zijn ... maar ook iets heel anders. Gebruik die dunnere lijn om duidelijk te maken _wat_ zo'n vierkant voorstelt, of _waar_ de karakters zich precies bevinden. Een ander voorwerp dat vaak details goed kan gebruiken, is _haar_ en _(losse) kleding_.
 
-![](/uploads/2021/07/6-BalanceerDetails_result.webp) 
+![](6-balanceerdetails-result.webp) 
 
 ### Les 7: zoals altijd, kopieer en experimenteer 
 
@@ -299,9 +299,9 @@ Maar iets knaagde aan me. Het moment dat ik serieus een paar pagina's wilde gaan
 Dit zijn enkele plaatjes van die specifieke proefdruk (van de voorkant en twee willekeurige _spreads_ binnenin het boek):
 
 {{% image-gallery %}}
-![](/uploads/2021/07/IMAG0014_result.webp)
-![](/uploads/2021/07/IMAG0015_result.webp)
-![](/uploads/2021/07/IMAG0016_result.webp)
+![](imag0014-result.webp)
+![](imag0015-result.webp)
+![](imag0016-result.webp)
 {{% /image-gallery %}}
 
 Dus deze dingen heb ik uiteindelijk veranderd:
@@ -346,9 +346,9 @@ Dus ik hoop echt dat veel mensen het kopen, lezen, en gebruik om hun leven (en t
 En dat is hoe ["Het Boek Tegen School"](/books/het-boek-tegen-school/) tot stand is gekomen.
 
  [1]: https://pandaqi.com/blog/
- [2]: /uploads/2021/07/1-MinderRuimteInnemen_result.webp
- [3]: /uploads/2021/07/2-KopieerEnEdit-1_result.webp
- [4]: /uploads/2021/07/3-OverlapDingetjes_result.webp
- [5]: /uploads/2021/07/4-AllesKanExtremer_result.webp
- [6]: /uploads/2021/07/5-CartoonsZijnVisueel_result.webp
- [7]: /uploads/2021/07/6-BalanceerDetails_result.webp
+ [2]: 1-minderruimteinnemen-result.webp
+ [3]: 2-kopieerenedit-1-result.webp
+ [4]: 3-overlapdingetjes-result.webp
+ [5]: 4-alleskanextremer-result.webp
+ [6]: 5-cartoonszijnvisueel-result.webp
+ [7]: 6-balanceerdetails-result.webp

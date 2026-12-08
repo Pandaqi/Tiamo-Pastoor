@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2022/08/schuld_cover-1.webp
+thumb: schuld-cover-1.webp
 ---
 
 Na het lezen van haar boeken [Vals](/blog/2022/2022-08-20-boekrecensie-vals-mel-wallis-de-vries/) en [Wild](/blog/2022/2022-07-25-boekrecensie-wild-mel-wallis-de-vries/) was het tijd voor een derde boek: Schuld.

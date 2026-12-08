@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2023/06/179241-death-on-the-nile-1.webp
+thumb: 179241-death-on-the-nile-1.webp
 ---
 
 Een hele tijd geleden zag ik de film _Murder on the Orient Express_ en was er _redelijk_ positief over. Het leek een vrij standaard murder mystery, maar met enkele unieke ideeën die het bijzonder maken. Ook was de cinematografie mooi.

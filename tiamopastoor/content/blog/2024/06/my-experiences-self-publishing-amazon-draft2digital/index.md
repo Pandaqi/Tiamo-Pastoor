@@ -60,9 +60,9 @@ Amazon has an easy system for proof copies, which is cheap and fast. The quality
 
 If you have the money, buy a proper computer :p It's quite literally impossible to create strong designs if you cannot trust anything your screen does. Of course, the issue for me here is the _have money_ part ...
 
-![Picture of the print proof from Amazon; cover (Wildebyte book #2)](amazon_print_proof_1.webp)
+![Picture of the print proof from Amazon; cover (Wildebyte book #2)](amazon-print-proof-1.webp)
 
-![Picture of the print proof from Amazon; interior (Wildebyte book #2)](amazon_print_proof_2.webp)
+![Picture of the print proof from Amazon; interior (Wildebyte book #2)](amazon-print-proof-2.webp)
 
 ### Ease of creating multiple versions
 
@@ -139,11 +139,11 @@ The same is true for the interior. The few images inside these books are much _l
 
 D2D's paper is also less _thick_. This makes the entire book smaller, which wrongly offset my cover and is the reason why the text at the front isn't centered but shifted to the right.
 
-![Picture of the print proof from D2D; cover (Wildebyte book #2)](d2d_print_proof_1.webp)
+![Picture of the print proof from D2D; cover (Wildebyte book #2)](d2d-print-proof-1.webp)
 
-![Picture of the print proof from D2D; interior (Wildebyte book #2)](d2d_print_proof_2.webp)
+![Picture of the print proof from D2D; interior (Wildebyte book #2)](d2d-print-proof-2.webp)
 
-![Picture of the print proof from D2D; back (Wildebyte book #2)](d2d_print_proof_3.webp)
+![Picture of the print proof from D2D; back (Wildebyte book #2)](d2d-print-proof-3.webp)
 
 The price of printing is a bit _higher_ at D2D, about 0.5 to 1 euro. That's quite a lot, if you ask me, on a small and cheap book. In fact, if they decide to raise their prices in the future, I might be forced to push the Wildebyte books to a higher price if I want to make any profit :p
 

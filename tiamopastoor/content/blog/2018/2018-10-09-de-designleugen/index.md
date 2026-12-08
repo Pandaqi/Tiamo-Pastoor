@@ -26,11 +26,11 @@ Langzamerhand groeide het besef: hartstikke mooi, maar we hebben toch liever een
 
 En daar hield het niet op. Apple zette door. Ze dachten: wij zijn van de design, dus wij blijven van het design! En toen kreeg je dit soort dingen:
 
-![Oh, je wilt je pen opladen? Top. Je kunt hem nu niet meer gebruiken. Oh, je schudde even met je tablet? Tja, de pen is kapot (of kwijt).](apple_bad_pencil.webp)
+![Oh, je wilt je pen opladen? Top. Je kunt hem nu niet meer gebruiken. Oh, je schudde even met je tablet? Tja, de pen is kapot (of kwijt).](apple-bad-pencil.webp)
 
 Of deze.
 
-![Oh, je wilt je muis opladen? Tja, die kun je zeker niet meer gebruiken. Oh, en je moet hem andersom leggen, dat is vast ook goed voor zo'n ding. Nee joh, het snoer knapt écht niet zo.](apple_bad_magic_mouse.webp)
+![Oh, je wilt je muis opladen? Tja, die kun je zeker niet meer gebruiken. Oh, en je moet hem andersom leggen, dat is vast ook goed voor zo'n ding. Nee joh, het snoer knapt écht niet zo.](apple-bad-magic-mouse.webp)
 
 Of het verwijderen van de koptelefoonaansluiting in de iPhone. (Hoewel ik heb meegekregen dat mensen die probeerden terug te krijgen door zelf in hun iPhone te boren. En ik weet niet wat dommer is.) Of het constant verplichten dat mensen online zijn en van alles in de cloud gaan opslaan. Of het feit dat men nog steeds de meest gebruikte knoppen op de iPhone (zoals "terug") bovenaan zet, terwijl je de telefoon onderaan vasthoudt en bedient.
 

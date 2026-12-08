@@ -52,7 +52,7 @@ Natuurlijk is dit getal een beetje raar, want als ze de opdracht goed hadden ged
 
 **Kans om aflevering 8 (finale) te halen:** 
 
-![](/uploads/2021/09/latex-image-1.png)
+![](latex-image-1.webp)
 
 ## Met Ron
 
@@ -67,11 +67,11 @@ Een overzichtje:
 
 **Kans om aflevering 8 te halen:**
 
-![](/uploads/2021/09/latex-image-2.png)
+![](latex-image-2.webp)
 
 **Kans om aflevering 9 (finale) te halen**:
 
-![](/uploads/2021/09/latex-imge-3.png)
+![](latex-imge-3.webp)
 
 Zoals je ziet, heb je als kandidaat nu meer kans om het tot aflevering 8 te schoppen. De kans dat je daadwerkelijk de finale haalt is kleiner, omdat er dus meer kandidaten zij die datzelfde proberen te doen, en je moet een extra aflevering overleven.
 

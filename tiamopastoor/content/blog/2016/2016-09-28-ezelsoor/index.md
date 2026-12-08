@@ -3,7 +3,7 @@ title: Ezelsoor.
 author: tiamopastoor
 date: 2016-09-28T15:00:28+00:00
 language: nl
-thumb: ezelsoor_example
+thumb: ezelsoor-example.webp
 categories:
   - Miscellaneous
 

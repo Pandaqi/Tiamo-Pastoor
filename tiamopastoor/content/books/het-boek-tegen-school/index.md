@@ -3,7 +3,7 @@ title: Het Boek tegen School
 author: tiamopastoor
 date: 2021-07-02T13:59:42+00:00
 dateReleased: 2021-07-02
-thumb: boek_tegen_school_cover
+thumb: boek-tegen-school-cover.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

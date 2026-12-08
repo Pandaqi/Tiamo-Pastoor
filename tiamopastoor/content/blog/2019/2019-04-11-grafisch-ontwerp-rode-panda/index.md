@@ -55,9 +55,9 @@ _Opmerking:_ daarnaast bekijkt _meer dan de helft_ van alle internetgebruikers w
 Alle onderstaande ontwerprichtingen hebben derhalve een mobiel formaat. Sommige ontwerpen hebben een roze horizontale streep ergens in het midden: deze geeft aan waar het scherm van een gemiddelde smartphone zou eindigen.
 
 {{% image-gallery %}}
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-1_Ontwerp-1-mobiel-formaat-v2.png)
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-2_Ontwerp-2-mobiel-formaat_result.webp)
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-2_Ontwerp-2b-mobiel-formaat_result.webp)
+  ![](website-prototype-ontwerp-1-ontwerp-1-mobiel-formaat-v2.webp)
+  ![](website-prototype-ontwerp-2-ontwerp-2-mobiel-formaat-result.webp)
+  ![](website-prototype-ontwerp-2-ontwerp-2b-mobiel-formaat-result.webp)
 {{% /image-gallery %}}
 
 Het lettertype bovenaan de ontwerpen ("Rode Panda") heb ik zelf gemaakt. Bij gebrek aan een officiële naam noem ik het "letters met takken".
@@ -67,9 +67,9 @@ Zoals je ziet, probeerde ik bij het derde ontwerp wel een soort van menu te make
 Van het vierde en laatste ontwerp heb ik (om redenen die ik ben vergeten) enkele verschillende versies gemaakt en opgeslagen.
 
 {{% image-gallery %}}
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-3_Ideeën-v1.png)
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-3_Ideeën-v2.png)
-  ![](/uploads/2019/04/Website-Prototype-Ontwerp-3_Ideeën-v3.png)
+  ![](website-prototype-ontwerp-3-ideeen-v1.webp)
+  ![](website-prototype-ontwerp-3-ideeen-v2.webp)
+  ![](website-prototype-ontwerp-3-ideeen-v3.webp)
 {{% /image-gallery %}}
 
 Het lettertype dat ik gebruikte op de notenbalk had ik ook zelf gemaakt. Ik vond dit ontwerpidee met de strepen (van de notenbalk) en de zelfgemaakte letters (in de vorm van noten) echt superleuk! (Nu ik erover nadenk: waarschijnlijk heb ik er daarom vele versies van gemaakt.)
@@ -95,7 +95,7 @@ Bovendien had ik enkele belangrijke onderdelen niet meegenomen in alle ontwerpri
 
 Net zoals bij elke andere website begon ik met de algemene structuur: de bovenkant (_header_), middenstuk (_main_), en onderkant (_footer_).
 
-![](/uploads/2021/09/rode_panda_plaatje_1_edited_result.webp)
+![](rode-panda-plaatje-1-edited-result.webp)
 
 Zowel de boven- als onderkant bestaan uit een plaatje met daarachter een patroon van groene cirkels. Ik hoefde nauwelijks iets te doen om deze mee te laten schalen met de schermgrootte van de bezoeker. Om ervoor te zorgen dat het plaatje er scherp uitziet op _elke mogelijke schermgrootte_, heb ik het als een "vector illustratie" gemaakt.
 
@@ -111,7 +111,7 @@ Het allerbelangrijkste van deze website is dat elke bezoeker op de juiste links 
 
 Daarom waren de "big links" het eerste dat ik maakte. Ik wilde dat ze eruit sprongen, maar nog steeds in het natuurthema pasten. Wat doe je dan? Je voegt takken en bladeren toe!
 
-![](/uploads/2019/04/rode_panda_plaatje_2_edited.png)
+![](rode-panda-plaatje-2-edited.webp)
 
 Elke big link heeft een tak langs de bovenzijde en de rechterzijde. Op kleinere schermen klikt deze tak mooi in de boomstam, zoals te zien op de eerste ontwerpschets. Op grotere schermen moest ik dat idee jammer genoeg laten varen. (Zoals je al had verwacht: ook dit is een vector illustratie!)
 
@@ -121,7 +121,7 @@ _Hoezo?_ Elke link op de website begint met datzelfde blaadje. Het is een visuee
 
 Zo zien de andere links op de website er namelijk uit:
 
-![](/uploads/2019/04/rode_panda_plaatje_3.png)
+![](rode-panda-plaatje-3.webp)
 
 ## De belangrijkste elementen: body text
 
@@ -131,7 +131,7 @@ Vroeger had ik de neiging om drie verschillende lettertypes te gebruiken. Of om 
 
 Dat is allemaal niet nodig. Kies een neutraal en goed leesbaar lettertype en knoei er verder niet meer mee. Het enige waarop je moet letten, is dat je de regels niet té breed maakt. Voor dit ontwerp koos ik het lettertype **Actor** en maakte ik de tekst ongeveer 500 pixels breed. (Het wisselt een beetje per schermgrootte en lettertypegrootte.)
 
-![](/uploads/2019/04/rode_panda_plaatje_4.png)
+![](rode-panda-plaatje-4.webp)
 
 _Opmerking:_ Dit is ongeveer de ideale tekstbreedte voor mensen. Het kan nog wel een stuk minder breed, maar veel breder dan dit moet het niet worden. Ga maar na: open een A4 Word document en begin een hoop te typen. Is het niet vervelend om zulke lange regels te lezen? Is het niet veel fijner als je er, bijvoorbeeld, twee kolommen van maakt? Of een plaatje naast plaatst zodat de tekst minder breed is?
 
@@ -151,7 +151,7 @@ Natuurlijk komt een groot deel van het contrast ook doordat de kopjes véél gro
 
 In het begin twijfelde ik nog of het wel paste, maar na enkele aanpassingen vond ik het goed passen. (Zo heb ik de koppen nóg een tandje groter gemaakt dan standaard en de body text dichter tegen de koppen aangedrukt.)
 
-![](/uploads/2019/04/rode_panda_plaatje_5_edited.png)
+![](rode-panda-plaatje-5-edited.webp)
 
 ## De overige elementen
 
@@ -161,7 +161,7 @@ Toen de belangrijkste elementen af waren, hoefde ik eigenlijk alleen nog de punt
 
 Deze bevat een paar belangrijke links (zoals de homepage en de "over mij"-pagina), een zoekveld (om snel over de hele site te zoeken), en credits (deze site is van Tiamo, gemaakt in 2019). Ook hier staat er een blaadje voor elke link.
 
-![](/uploads/2021/09/rode_panda_plaatje_6_edited_result.webp)
+![](rode-panda-plaatje-6-edited-result.webp)
 
 Er is een reden dat de voettekst zo weinig tekst heeft en deze volgorde heeft. Het plaatje van de tak, onderaan de pagina, gaat van linksonder naar rechtsboven. Door de voettekst ook een schuine vorm te geven, paste dit precies op elkaar! Op kleine schermen is het alsof je twee puzzelstukjes in elkaar schuift.
 
@@ -169,7 +169,7 @@ Er is een reden dat de voettekst zo weinig tekst heeft en deze volgorde heeft. H
 
 Elke hoofdcategorie heeft van mij een tekst met de "achtergrond" gekregen. Ik vond het heel belangrijk om uit te leggen waar ik vandaan kom, waar mijn passie vandaan komt, waarom ik iets ben gaan doen, et cetera. Het maakt de website en mijn werk een stuk menselijker en persoonlijker.
 
-![](/uploads/2019/04/rode_panda_plaatje_7_result.webp)
+![](rode_panda_plaatje_7_result.webp)
 
 Om deze achtergrond ook visueel naar de achtergrond te sturen, heb ik de letters kleiner gemaakt. Op grote schermen, echter, kreeg ik daardoor een probleem: de tekst was véél te breed! Daarom is deze tekst op grote schermen opgedeeld in twee kolommen.
 
@@ -177,7 +177,7 @@ Om deze achtergrond ook visueel naar de achtergrond te sturen, heb ik de letters
 
 Bovenaan de pagina, onder de titel, staat iets van deze vorm: HOME > CATEGORIE > SUBCATEGORIE > HUIDIGE PAGINA
 
-![](/uploads/2019/04/rode_panda_plaatje_8_edited_result.webp)
+![](rode-panda-plaatje-8-edited-result.webp)
 
 Dit heten "breadcrumbs", omdat ze laten zien welk pad je hebt genomen om op de huidige pagina uit te komen, alsof je broodkruimels hebt achtergelaten. Dit is héél handig om te hebben! Zo weet je altijd waar je bent, hoe je daar bent gekomen, en hoe je snel terug kan naar eerdere pagina's.
 
@@ -191,7 +191,7 @@ Maar uiteindelijk kon ik er niet omheen. Ik ben een ontwerper. Vrijwel al mijn p
 
 Dus toen heb ik twee dingen gedaan: als een project een plaatje heeft, verschijnt die bovenaan het project, en als achtergrond van een "big link". (Om de plaatjes niet te laten overheersen, heb ik een maximum breedte en hoogte ingesteld. Elk plaatje probeert om de hele tekstbreedte te vullen, maar als hij daarvoor over die maximum heen moet, stop ik hem voordat hij te groot wordt.)
 
-![](/uploads/2019/04/rode_panda_plaatje_9_edited_result.webp)
+![](rode_panda_plaatje_9_edited_result.webp)
 
 ### De rest
 

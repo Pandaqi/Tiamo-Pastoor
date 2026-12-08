@@ -8,15 +8,15 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2020/10/one-of-us-is-lying_result.webp
+thumb: one-of-us-is-lying-result.webp
 ---
 Soms slingeren er wekenlang boeken over onze woonkamertafel. Als dat toevallig gebeurt wanneer ik mijn huidige boek uitheb, is het wel zo makkelijk om gewoon aan één van die boeken te beginnen, in plaats van zelf een nieuwe uit te zoeken.
 
 Zodoende kwam ik bij het boek _Een van ons liegt_ en uiteindelijk ook het vervolg _One of us is Next_ (die is nog niet uit in het Nederlands). Het eerste hoofdstuk was interessant genoeg om door te lezen. En tja, dan moet ik het ook helemaal uitlezen, toch?
 
 {{% image-gallery %}}
-![](/uploads/2020/10/one-of-us-is-lying_result.webp)
-![](/uploads/2020/10/one-of-us-is-next_result.webp)
+![](one-of-us-is-lying-result.webp)
+![](one-of-us-is-next-result.webp)
 {{% /image-gallery %}}
 
 (Als je jezelf afvraagt: waarom liggen er vreemde boeken op jouw tafel? Dan is het antwoord: ik heb jongere gezinsleden die van alles lenen van de bibliotheek of moeten lezen voor school. En pubers laten dingen slingeren. Ik bestel niet boeken op Bol.com door op willekeurige links te klikken (met een blinddoek op), om vervolgens verrast te zijn met wat ik in huis krijg.)

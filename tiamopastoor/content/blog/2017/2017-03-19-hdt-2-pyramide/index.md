@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](henk_de_tijdreiziger_2.webp)
+![](henk-de-tijdreiziger-2.webp)

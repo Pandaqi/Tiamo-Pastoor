@@ -6,7 +6,7 @@ language: nl
 categories:
 
 layout: horizontal
-thumb: als_dit_huis_cover.webp
+thumb: als-dit-huis-cover.webp
 ---
 
 Dit boek heb ik twee jaar geleden geschreven. Na de heetste zomer ooit, waarin ik vrijwel niks kon doen behalve wachten tot het voorbij was en mijn lichaam weer functioneerde, vond ik het tijd voor een roman over klimaatverandering. 

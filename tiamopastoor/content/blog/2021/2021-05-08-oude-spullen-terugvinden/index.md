@@ -19,7 +19,7 @@ Maar ten tweede wil ik laten zien wat voor rare en grappige dingen je dan terugv
 
 Deze _gigantische_ mindmap vond ik terug. (Op de foto lijkt het misschien minder, maar het is volgens mij een A1 formaat papier?)
 
-![](/uploads/2021/09/01-Mindmap-ANW_Verkleind_result.webp) 
+![](01-mindmap-anw-verkleind-result.webp) 
 
 Waarvoor was dit? "Het Beste Idee van ANW", 5e klas, middelbare school.
 
@@ -53,7 +53,7 @@ En als je iets kan, zeggen mensen maar al te graag dat je er "_talent_" voor heb
 
 Nou, nee. Sta mij toe een boekverslag van de middelbare school te tonen:
 
-![](/uploads/2021/09/02-Boekverslag_Verkleind_result.webp)
+![](02-boekverslag-verkleind-result.webp)
 
 Zie jij wat ik zie? Bij de vraag "wat is het **genre**?" heb ik doodleuk opgeschreven **"Probleem".**
 
@@ -69,7 +69,7 @@ Visueel ontwerpen en vormgeven is een andere vaardigheid die ik bezig. (Want ja,
 
 En ook dat is geen "talent", of "oog voor detail", of "aangeboren vaardigheid". Ik toon u de eerste pagina van mijn werkstuk over de zwartvoetkat:
 
-![](/uploads/2021/09/03-Werkstuk_Verkleind_result.webp)
+![](03-werkstuk-verkleind-result.webp)
 
 Zelfs al was de foto scherp geweest, je had de tekst niet kunnen lezen :p
 
@@ -89,21 +89,21 @@ Waarom gebeurt dit? Wat moet je doen om wél een hoger cijfer te halen?
 
 Dus let goed op.
 
-![](/uploads/2021/09/04-Pijnpunt1_Verkleind_result.webp) 
+![](04-pijnpunt1-verkleind-result.webp) 
 
-![](/uploads/2021/09/05-Pijnpunt-2_Verkleind_result.webp)
+![](05-pijnpunt-2-verkleind-result.webp)
 
 Ach ja, uiteindelijk zijn cijfers én school toch betekenisloos, we moeten door.
 
 Gelukkig kreeg ik het ook voor elkaar om een pijnpuntje bij de docenten te creëeren door het netjes insteken van al mijn projecten:
 
-![](/uploads/2021/09/06-Pijnpunt-3_Verkleind_result.webp)
+![](06-pijnpunt-3-verkleind-result.webp)
 
 ## Een enerverend leven
 
 Dit is een "betoog" dat ik terugvond in mijn Nederlands schrift. Niet alleen laat het wederom zien dat je niet wordt geboren als schrijver, het wekt ook de indruk dat ik ongelofelijk spannende weekeindes beleefde als 11-jarige.
 
-![](/uploads/2021/09/07-Enerverend_Verkleind_result.webp)
+![](07-enerverend-verkleind-result.webp)
 
 Ook vond ik in de doos al mijn excursies terug. Ik ben natuurlijk naar Rome geweest (de buitenlandse excursie van de bovenbouw), maar ik heb óók een weekje in Dublin gezeten voor Cambridge. Ik heb dus meegedaan aan dat Aischylosproject, waarmee ik vrijstelling kreeg van een half jaar school. 
 
@@ -127,7 +127,7 @@ Maar het leukste waren de laatste twee pagina's van het project.
 
 Eerst komt een mooie tekening (waarin ik, wederom, urenlang oefende met vormgeving en hoe ik dit mooier kon maken) van ons model, met daaroverheen een hoop feedback/kritiek van die _supervisor_.
 
-![](/uploads/2021/09/08-iLabs-1_Verkleind_result.webp) 
+![](08-ilabs-1-verkleind-result.webp) 
 
 Let op de wisseling tussen _Engels_ en _Nederlands_! Linksboven staat bijvoorbeeld "aantal cliënten", rechtsboven "aantal gehandicapten", maar daaromheen staan weer dingen in het Engels.
 
@@ -135,7 +135,7 @@ Let hier goed op! (Het hele verslag was in het Engels.)
 
 Want nu komt de pagina daarna:
 
-![](/uploads/2021/09/09-iLabs-2_Verkleind_result.webp) 
+![](09-ilabs-2-verkleind-result.webp) 
 
 _Stick to one language_ yourself! Otherwise, it just looks a bit silly.
 
@@ -150,9 +150,9 @@ Zij ... eh ... interpreteerden dat alsof ik een _investeerder_ was die vroeg naa
 Hieronder een plaatje van de bijgevoegde brief én een impressie van de boekjes
 
 {{% image-gallery %}}
-![](/uploads/2021/09/12-Disney-3_Verkleind_result.webp) 
-![](/uploads/2021/09/12-Disney-2_Verkleind_result.webp) 
-![](/uploads/2021/09/12-Disney-1_Verkleind_result.webp) 
+![](12-disney-3-verkleind-result.webp) 
+![](11-disney-2-verkleind-result.webp) 
+![](10-disney-1-verkleind-result.webp) 
 {{% /image-gallery %}}
 
 Ik ... ik wilde gewoon een paar mooie plaatjes van Disneyfiguren :/
@@ -163,7 +163,7 @@ Het leukste van oude proefwerken/huiswerkopgaves/projecten terugvinden, is dat j
 
 En dan kom je de raarste dingen tegen.
 
-![](/uploads/2021/09/13-Vraagspel_Verkleind_result.webp) 
+![](13-vraagspel-verkleind-result.webp) 
 
 "Je hebt geen zout-ijs!" 
 
@@ -181,7 +181,7 @@ Ik heb zelfstudie economie gedaan op de middelbare. (In een vlaag van verstandsv
 
 Wat denk je? Al die mooie economieboekjes zaten _nog steeds in het plastic._ Ik heb ze nooit geopend, nooit bekeken, nooit iets mee gedaan. En toch heb ik economie gehaald met een zeven. 
 
-![](/uploads/2021/09/14-Economie-in-plastic_Verkleind_result.webp) 
+![](14-economie-in-plastic-verkleind-result.webp) 
 
 Niet omdat ik zo "slim" ben, of "goed in economie", of wat dan ook. Ik ben niet slim, geloof me. 
 
@@ -194,9 +194,9 @@ Wat een onzin is het ook allemaal. En dat dan twintig jaar lang.
 Ik raad alle onschuldige, tedere lezers aan om nu te stoppen met lezen. Want hieronder komen foto's van wat _puberjongens_ graag in de schriften en agenda's van anderen tekenen en schrijven. (Ik niet! Maar _andere_ jongens.)
 
 {{% image-gallery %}}
-![](/uploads/2021/09/15-Agenda-1_Verkleind_result.webp) 
-![](/uploads/2021/09/15-Agenda-2_Verkleind_result.webp) 
-![](/uploads/2021/09/15-Agenda-3_Verkleind_result.webp) 
+![](15-agenda-1-verkleind-result.webp) 
+![](16-agenda-2-verkleind-result.webp) 
+![](17-agenda-3-verkleind-result.webp) 
 {{% /image-gallery %}}
 
 Tja, als mensen seksgrappen gaan maken in de vorm van wiskundige integralen, dan weet je dat je met gasten op het _gymnasium_ te maken hebt.
@@ -223,15 +223,15 @@ Dus als je zover bent gekomen: als je nog op school zit, laat mensen rotzooi in 
 
 Tiamo out.
 
- [1]: /uploads/2021/09/01-Mindmap-ANW_Verkleind_result.webp
- [2]: /uploads/2021/09/04-Pijnpunt1_Verkleind_result.webp
- [3]: /uploads/2021/09/08-iLabs-1_Verkleind_result.webp
- [4]: /uploads/2021/09/09-iLabs-2_Verkleind_result.webp
- [5]: /uploads/2021/09/12-Disney-3_Verkleind_result.webp
- [6]: /uploads/2021/09/11-Disney-2_Verkleind_result.webp
- [7]: /uploads/2021/09/10-Disney-1_Verkleind_result.webp
- [8]: /uploads/2021/09/13-Vraagspel_Verkleind_result.webp
- [9]: /uploads/2021/09/14-Economie-in-plastic_Verkleind_result.webp
- [10]: /uploads/2021/09/15-Agenda-1_Verkleind_result.webp
- [11]: /uploads/2021/09/16-Agenda-2_Verkleind_result.webp
- [12]: /uploads/2021/09/17-Agenda-3_Verkleind_result.webp
+ [1]: 01-mindmap-anw-verkleind-result.webp
+ [2]: 04-pijnpunt1-verkleind-result.webp
+ [3]: 08-ilabs-1-verkleind-result.webp
+ [4]: 09-ilabs-2-verkleind-result.webp
+ [5]: 12-disney-3-verkleind-result.webp
+ [6]: 11-disney-2-verkleind-result.webp
+ [7]: 10-disney-1-verkleind-result.webp
+ [8]: 13-vraagspel-verkleind-result.webp
+ [9]: 14-economie-in-plastic-verkleind-result.webp
+ [10]: 15-agenda-1-verkleind-result.webp
+ [11]: 16-agenda-2-verkleind-result.webp
+ [12]: 17-agenda-3-verkleind-result.webp

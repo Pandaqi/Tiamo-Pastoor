@@ -1,0 +1,12 @@
+{{- $description := .Description -}}
+{{- if not $description -}}
+  {{- $description = .Params.blurb -}}
+{{- end -}}
+{{- if not $description -}}
+  {{- $description = .Summary -}}
+{{- end -}}
+{{- if not $description -}}
+  {{- $description = site.Params.description -}}
+{{- end -}}
+{{- $description = $description | plainify | htmlUnescape | chomp -}}
+{{- return ($description | truncate 160) -}}

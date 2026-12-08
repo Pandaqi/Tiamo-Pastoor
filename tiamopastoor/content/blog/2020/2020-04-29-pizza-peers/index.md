@@ -3,7 +3,7 @@ title: Pizza Peers
 author: tiamopastoor
 date: 2020-04-29T16:00:29+00:00
 language: nl
-thumb: /uploads/2020/04/mainLogo.gif
+thumb: mainlogo.webp
 categories:
   - Games
 

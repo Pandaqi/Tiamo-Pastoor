@@ -5,7 +5,7 @@ date: 2021-01-05T16:00:30+00:00
 language: nl
 categories:
 
-thumb: /uploads/2020/12/Voorkant-jpg_result.webp
+thumb: Voorkant-jpg_result.webp
 ---
 
 Eindelijk is hij daar: mijn tweede prentenboek!

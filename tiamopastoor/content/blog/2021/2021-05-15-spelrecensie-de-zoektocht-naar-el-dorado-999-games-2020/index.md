@@ -3,14 +3,13 @@ title: 'Spelrecensie: De Zoektocht naar El Dorado (999 games; 2020)'
 author: tiamopastoor
 date: 2021-05-15T14:00:00+00:00
 language: nl
-thumb: /uploads/2021/05/IMAG0008-min_Verkleind_result.webp
 categories:
   - Reviews
   - Game Reviews
   - Games
 
 layout: horizontal
-thumb: /uploads/2021/05/De_zoektocht_naar_El_Dorado-L_6_Verkleind_result.webp
+thumb: de-zoektocht-naar-el-dorado-l-6-verkleind-result.webp
 ---
 
 Ah! De oude meester _Reiner Knizia_ is weer terug!
@@ -37,7 +36,7 @@ Iedereen is op expeditie door de jungle en probeert **als eerste de stad El Dora
 
 Het bord bestaat uit een aantal zeshoeken (vol vakjes) die je aan elkaar legt tot een parcours. Iedereen begint naast elkaar aan de linkerkant, en de eerste persoon die z'n poppetje helemaal naar rechts heeft gekregen (op El Dorado) wint!
 
-![](/uploads/2021/05/IMAG0008-min_Verkleind_result-1.webp)
+![](imag0008-min-verkleind-result-1.webp)
 
 _Hoe verplaats je jouw poppetje?_ Nou, als je over water wilt, speel je een waterkaart uit je hand. Wil je door het bos? Speel de boskaart. Wil je door de steden? Je raadt het al: speel die kaart.
 
@@ -66,7 +65,7 @@ Dit is waarom het spel, in mijn ogen, bijna perfect is:
 
 *_Wat is een "racing" spel?_ Nee, het is niet een spel met raceauto's. Het betekent simpelweg dat je wint als je als _eerste_ op de eindbestemming komt. Dus het hele spel is een "race".
 
-![](/uploads/2021/05/IMAG0007-min_Verkleind_result.webp)
+![](imag0007-min-verkleind-result.webp)
 
 Ja, ik ben behoorlijk positief over het spel. Maar ik durf dit allemaal te zeggen, omdat ik alle vertrouwen heb dat dit spel bij jouw spelersgroep---wat voor spelers het ook moge zijn---op z'n minst een klein succesje is. Bij mij thuis wilden zelfs mensen die niet bepaald "de grootste fan" zijn van bordspellen, dit spel nog een keer spelen.
 
@@ -147,7 +146,7 @@ E√©n van de spelers was een "team" van twee. Ze waren constant aan het discussi√
 
 ### Vierspelers (met grotten uitbreiding)
 
-![](/uploads/2021/05/IMAG0004-min_Verkleind_result.webp)
+![](imag0004-min-verkleind-result.webp)
 
 De _grotten_ zijn een geweldige toevoeging. Zorgen voor net die extra boost die je soms nodig hebt, geven je eigenlijk altijd een goed gevoel. (Wat je krijgt is altijd goed, en je vindt later wel een moment waarop die speciale kracht PERFECT uitkomt.)
 

@@ -57,7 +57,7 @@ De regels zijn nog simpeler dan badminton:
   * Onderhands serveren.
   * Eén keer raken voor terugslaan.
 
-![](/uploads/2021/12/speedminton-mixset.jpg)
+![](speedminton-mixset.webp)
 
 Hoe ver de vakken uit elkaar staan hangt af van hoe serieus je wilt spelen en hoe goed je bent. Op diezelfde manier kan je het vak 10×5 meter maken als je dubbel speelt (dus 2 tegen 2).
 

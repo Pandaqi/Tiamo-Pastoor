@@ -1,9 +1,16 @@
+{{- $t := partial "func/translations.html" . -}}
+{{- $features := site.Params.features -}}
+{{- $layout := site.Params.layout -}}
+{{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
+{{- $language := partial "func/get-text-language.html" . -}}
+
 <div class="footer-transition"></div>
 
 <footer>
 	<div class="footer-content">
+		{{- if ne $features.footerProject false }}
 		<aside>
-			<h3>Latest / Upcoming Project</h3>
+			<h3 data-i18n="footer.latestProject">{{ index $t "footer.latestProject" }}</h3>
 			<!-- We filter out ongoing projects, unless this leaves us with nothing -->
 			{{ $upcoming_projects := partial "func/get-upcoming-projects.html" . }}
 			{{ $latest_book := "" }}
@@ -14,17 +21,20 @@
 				{{ break }}
 			{{ end }}
 			{{ if not $latest_book }}{{ $latest_book = $ongoing_book }}{{ end }}
-			{{ partial "thumbnail.html" (dict "context" $latest_book "class" "hide-caption image-top-margin") }}
-			{{ $content := partial "func/get-summary.html" $latest_book }}
+			{{ with $latest_book }}
+				{{ partial "thumbnail.html" (dict "context" . "class" "hide-caption mt-14") }}
+				{{ $content := partial "func/get-summary.html" . }}
 
-			<div>{{ $content}}</div>
-			<a class="striped-link" href="{{ $latest_book.RelPermalink }}"><span>Read More!</span></a>
+				<div>{{ $content}}</div>
+				<a class="striped-link" href="{{ .RelPermalink }}"><span data-i18n="footer.readMore">{{ index $t "footer.readMore" }}</span></a>
+			{{ end }}
 		</aside>
+		{{- end }}
 		<aside>
-			<h3>Latest Posts</h3>
+			<h3 data-i18n="footer.latestPosts">{{ index $t "footer.latestPosts" }}</h3>
 			<nav>
 				<ul class="no-bullets flex-list">
-					{{ $latest_posts := (where .Site.RegularPages "Type" "==" "blog") | first 5 }}
+					{{ $latest_posts := (where .Site.RegularPages "Type" "==" "blog") | first ($layout.footerLatestPosts | default 5) }}
 					{{ range $latest_posts }}
 						<li>
 							<a href="{{ .RelPermalink }}" class="striped-link">
@@ -37,10 +47,10 @@
 		</aside>
 		<aside>
 			{{ $all_books := (where .Site.RegularPages "Type" "eq" "books") }}
-			<h3>Latest Books</h3>
+			<h3 data-i18n="footer.latestBooks">{{ index $t "footer.latestBooks" }}</h3>
 			<nav>
 				<ul class="no-bullets flex-list">
-					{{ $latest_books := $all_books | first 5 }}
+					{{ $latest_books := $all_books | first ($layout.footerLatestBooks | default 5) }}
 					{{ range $latest_books }}
 						<li>
 							<a href="{{ .RelPermalink }}" class="striped-link">
@@ -51,69 +61,72 @@
 				</ul>
 			</nav>
 		</aside>
+		{{- if ne $features.footerSupport false }}
 		<aside>
-			<h3>Updates & Support</h3>
-			<p>Most of my work is completely free and accessible to anyone! As such, I ask you to support me if you can.</p>
-			<p>You can do so via Patreon, where you can also subscribe to <strong>updates</strong> on all projects.</p>
-			<p>
-				<a href="https://patreon.com/tiamopastoor" class="striped-link">
-					<img decoding="async" style="float:left; width: 2.25em;" src="/css/patreon logo.png" loading="lazy" alt="Logo for Patreon service." width="36" height="36">
-					<span>Support me on Patreon!</span>
-				</a>
-			</p>
-			<p>Or support me on Ko-Fi:</p>
-			<p>
-				<a href="https://ko-fi.com/tiamopastoor" class="striped-link">
-					<img decoding="async" style="float:left; width: 2.25em;" src="/css/kofi_logo.png" loading="lazy"  alt="Logo for Ko-Fi donation service." width="36" height="36">
-					<span>Support me on Ko-Fi!</span>
-				</a>
-			</p>
-			<p>Or via Buy me a Coffee:</p>
-			<p>
-				<a href="https://www.buymeacoffee.com/tiamopastoor" class="striped-link">
-					<img decoding="async" style="float:left; width: 1.25em; margin-top: 0.25em; margin-left: 0.25em;" src="/css/bmac_logo.png" loading="lazy"  alt="Logo for Buy Me A Coffee service." width="21" height="21">
-					<span>Buy me a Coffee!</span>
-				</a>
-			</p>
+			<h3 data-i18n="footer.support">{{ index $t "footer.support" }}</h3>
+			<p data-i18n="footer.supportIntro">{{ index $t "footer.supportIntro" }}</p>
+			{{ range site.Data.support.links }}
+				{{ with .intro }}
+					<p data-i18n-html="{{ . }}">{{ index $t . }}</p>
+				{{ end }}
+				<p>
+					<a href="{{ .url }}" class="striped-link" rel="noopener">
+						<img decoding="async" class="support-icon{{ if (index . "icon-small") }} support-icon-small{{ end }}" src="{{ .icon | relURL }}" loading="lazy" alt="{{ .alt }}" width="36" height="36">
+						<span data-i18n="{{ .label }}">{{ index $t .label }}</span>
+					</a>
+				</p>
+			{{ end }}
 		</aside>
+		{{- end }}
 		<aside>
-			<h3>Miscellaneous</h3>
+			<h3 data-i18n="footer.misc">{{ index $t "footer.misc" }}</h3>
 			<ul class="no-bullets flex-list">
-				<li><a href="/info/about/" class="striped-link"><span>About Me</span></a></li>
-				<li><button id="darkModeButton" class="striped-link"><span>Light / Dark Mode</span></button></li>
-				<li><button id="randomProjectButton" class="striped-link"><span>Random Page</span></button></li>
-				<li><button class="gotoTopButton striped-link"><span>Go to Top</span></button></li>
+				<li><a href="/info/about/" class="striped-link"><span data-i18n="footer.aboutMe">{{ index $t "footer.aboutMe" }}</span></a></li>
+				{{- if $search_enabled }}
+				<li><a href="/search/" class="striped-link"><span data-i18n="nav.search">{{ index $t "nav.search" }}</span></a></li>
+				{{- end }}
+				{{- if ne $features.themeSwitcher false }}
+				<li><button id="darkModeButton" class="striped-link" data-theme-toggle><span data-theme-label data-i18n="footer.themeLight">{{ index $t "footer.themeLight" }}</span></button></li>
+				{{- end }}
+				{{- if ne $features.randomPage false }}
+				<li><button id="randomProjectButton" class="striped-link"><span data-i18n="footer.randomPage">{{ index $t "footer.randomPage" }}</span></button></li>
+				{{- end }}
+				<li><button class="gotoTopButton striped-link"><span data-i18n="footer.goToTop">{{ index $t "footer.goToTop" }}</span></button></li>
+				{{- if ne $features.languageSwitcher false }}
+				<li><button type="button" class="striped-link" data-language-cycle><span data-language-label>{{ index $t "footer.language" }}: {{ index $t (printf "lang.%s" $language) }}</span></button></li>
+				{{- end }}
 			</ul>
 		</aside>
+		{{- if ne $features.footerTaxonomies false }}
 		<aside>
-			<h3>Categories</h3>
-			{{ partial "taxonomy-list.html" (dict "context" . "label" "categories") }}
+			<h3 data-i18n="footer.categories">{{ index $t "footer.categories" }}</h3>
+			{{ partial "taxonomy-list.html" (dict "context" . "label" "categories" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
 		</aside>
 		<aside>
-			<h3>Tags</h3>
-			{{ partial "taxonomy-list.html" (dict "context" . "label" "tags") }}
+			<h3 data-i18n="footer.tags">{{ index $t "footer.tags" }}</h3>
+			{{ partial "taxonomy-list.html" (dict "context" . "label" "tags" "limit" ($layout.footerTaxonomyLimit | default 8)) }}
 		</aside>
+		{{- end }}
+		{{- if ne $features.footerWebsites false }}
 		<aside>
-			<h3>My Websites</h3>
-			<p>This website is for all my books and writing work. I have separate websites for work in other areas (such as games).</p>
-			<p>Check them out!</p>
+			<h3 data-i18n="footer.websites">{{ index $t "footer.websites" }}</h3>
+			<p data-i18n="footer.websitesIntro">{{ index $t "footer.websitesIntro" }}</p>
 			<ul class="no-bullets flex-list">
-				<li><a href="https://thewaywardmelody.com" class="striped-link"><span>The Wayward Melody (Store)</span></a></li>
-				<li><a href="https://pandaqi.com" class="striped-link"><span>Pandaqi (Games)</span></a></li>
-				<li><a href="https://pandaqi.com/tutorials/" class="striped-link"><span>Pandaqi (Tutorials)</span></a></li>
-				<li><a href="https://music.tiamopastoor.com" class="striped-link"><span>El Troubadour (Music)</span></a></li>
-				<li><a href="https://portfolio.tiamopastoor.com" class="striped-link"><span>Red Panda (Portfolio)</span></a></li>
+				{{ range site.Data.support.sites }}
+					<li><a href="{{ .url }}" class="striped-link" rel="noopener"><span data-i18n="{{ .label }}">{{ index $t .label }}</span></a></li>
+				{{ end }}
 			</ul>
 		</aside>
+		{{- end }}
 	</div>
 
 	<div class="credits">
-		Tiamo Pastoor 2016&mdash;{{ now.Year }} · 
-		All rights reserved&copy; · 
-		Made with <a href="https://gohugo.io">Hugo</a> · 
-		<a href="/info/about/">About Me</a> · 
-		<a href="https://portfolio.tiamopastoor.com">My Portfolio</a> · 
-		<a href="https://pandaqi.com">My Game Studio</a> · 
-		<button class="gotoTopButton">Go to Top</button>
+		{{ site.Params.author | default site.Title }} {{ site.Params.startYear | default 2016 }}&mdash;{{ now.Year }} · 
+		<span data-i18n="footer.credits">{{ index $t "footer.credits" }}</span>&copy; · 
+		<span data-i18n="footer.madeWith">{{ index $t "footer.madeWith" }}</span> <a href="https://gohugo.io">Hugo</a> · 
+		<a href="/info/about/" data-i18n="footer.aboutMe">{{ index $t "footer.aboutMe" }}</a> · 
+		<a href="https://portfolio.tiamopastoor.com" data-i18n="footer.creditsPortfolio">{{ index $t "footer.creditsPortfolio" }}</a> · 
+		<a href="https://pandaqi.com" data-i18n="footer.creditsGames">{{ index $t "footer.creditsGames" }}</a> · 
+		<button class="gotoTopButton" data-i18n="footer.goToTop">{{ index $t "footer.goToTop" }}</button>
 	</div>
 </footer>

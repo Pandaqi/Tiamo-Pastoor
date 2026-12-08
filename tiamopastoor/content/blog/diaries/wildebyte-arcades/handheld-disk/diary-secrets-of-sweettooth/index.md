@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-10-26
 language: en
 layout: horizontal
-thumb: "wildebyte_secrets_of_sweettooth" 
+thumb: "wildebyte-secrets-of-sweettooth.webp" 
 categories: ["Diary"]
 ---
 

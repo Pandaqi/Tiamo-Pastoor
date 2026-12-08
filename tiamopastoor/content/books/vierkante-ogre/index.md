@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2021-02-13T12:35:16+00:00
 dateReleased: 2021-02-28
 layout: vertical
-thumb: NederlandsePromo_result
+thumb: nederlandsepromo-result.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -56,10 +56,10 @@ Deze puzzels zijn niet exact dezelfde als in het boek. Tevens bevat het spel nat
 Hieronder volgen enkele voorbeeldplaatjes uit het boek (waarbij ik probeer om geen _spoilers_ te geven):
 
 {{% image-gallery %}}
-![](vierkante-ogre-1_result-1.webp)
-![](vierkante-ogre-2_result-scaled.webp)
-![](vierkante-ogre-3_result-scaled.webp)
-![](vierkante-ogre-4_result-scaled.webp)
+![](vierkante-ogre-1-result-1.webp)
+![](vierkante-ogre-2-result-scaled.webp)
+![](vierkante-ogre-3-result-scaled.webp)
+![](vierkante-ogre-4-result-scaled.webp)
 {{% /image-gallery %}}
 
 ### Wat is een interactief prentenboek? 
@@ -79,10 +79,10 @@ Het prentenboek telt 60 puzzels, het computerspel maar liefst 500. Echter, het s
 Hieronder volgen enkele plaatjes van puzzels (zowel uit het boek als het computerspel)
 
 {{% image-gallery %}}
-![](vierkante-ogre-5_result-scaled.webp)
-![](vierkante-ogre-6_result-scaled.webp)
-![](vierkante-ogre-7_result.webp)
-![](vierkante-ogre-8_result.webp)
+![](vierkante-ogre-5-result-scaled.webp)
+![](vierkante-ogre-6-result-scaled.webp)
+![](vierkante-ogre-7-result.webp)
+![](vierkante-ogre-8-result.webp)
 {{% /image-gallery %}}
 
 ### Hoe heb je dit gemaakt? 
@@ -112,8 +112,8 @@ Dit werk kan je zien als een soort half vervolg/halve uitbreiding. In tegenstell
 Ik vind het altijd fijn om een paar plaatjes te maken van het echte boek, in een echte situatie, met een matige camera. Dat geeft een realistischer idee van de inhoud en kwaliteit dan "perfecte" plaatjes die alleen op de computer bestaan. Dus bij deze:
 
 {{% image-gallery %}}
-![](vierkante-ogre-9_result.webp)
-![](vierkante-ogre-10_result.webp)
-![](vierkante-ogre-11_result.webp)
-![](vierkante-ogre-12_result.webp)
+![](vierkante-ogre-9-result.webp)
+![](vierkante-ogre-10-result.webp)
+![](vierkante-ogre-11-result.webp)
+![](vierkante-ogre-12-result.webp)
 {{% /image-gallery %}}

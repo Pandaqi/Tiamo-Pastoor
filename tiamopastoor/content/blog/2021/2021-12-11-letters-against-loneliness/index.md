@@ -3,7 +3,7 @@ title: Letters Against Loneliness
 author: tiamopastoor
 date: 2021-12-11T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/12/letters_bg.webp
+thumb: letters-bg.webp
 categories:
   - Games
 

@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Book Reviews
 
-thumb: /uploads/2021/12/riyria.jpg
+thumb: riyria.webp
 ---
 
 Het had weinig gescheeld of ik had deze boeken nooit gelezen. Of, nou ja, misschien niet _nooit_, maar op het verkeerde moment.

@@ -8,7 +8,7 @@ categories:
   - Reviews
   - Film Reviews
 
-thumb: /uploads/2023/07/nimona-movie-poster-1.webp
+thumb: nimona-movie-poster-1.webp
 ---
 
 Sinds ik iets van Nimona in huis zag slingeren jaren geleden, had ik altijd al het voornemen om de verhalen beter te bekijken. De tekenstijl was leuk, het had goede recensies, en het idee sprak me aan.

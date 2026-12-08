@@ -3,7 +3,7 @@ title: Exploding Kittens
 author: tiamopastoor
 date: 2023-03-12T15:00:00+00:00
 language: nl
-thumb: exploding_kittens_cover
+thumb: exploding-kittens-cover.webp
 layout: horizontal
 categories:
   - Games
@@ -174,7 +174,7 @@ Nu kan ik na elke grote verandering alle tests runnen, die binnen een paar secon
 Terwijl ik bezig ben, maak ik graag al links en rechts grafieken. De _Nope_, _Kitten_ en _Play_ strategieën waren al (grotendeels) ingebouwd, de rest was totaal willekeurig (en "dom").
 
 {{% image-gallery %}}
- ![](/uploads/2023/01/first_test_combo_result.webp) ![](/uploads/2023/01/first_test_kitten_result.webp) ![](/uploads/2023/01/first_test_nope_result.webp) ![](/uploads/2023/01/first_test_play_result.webp) ![](/uploads/2023/01/first_test_victim_result.webp) 
+ ![](first-test-combo-result.webp) ![](first-test-kitten-result.webp) ![](first-test-nope-result.webp) ![](first-test-play-result.webp) ![](first-test-victim-result.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we dan? 
@@ -193,7 +193,7 @@ Inmiddels zijn de _victim_ en _combo_ strategieën (en onderliggende mechanismes
 Daarom zijn zulke tussentijdse resultaten best handig.
 
 {{% image-gallery %}}
- ![](/uploads/2023/01/second_test_combo_result.webp) ![](/uploads/2023/01/second_test_kitten_result.webp) ![](/uploads/2023/01/second_test_nope_result.webp) ![](/uploads/2023/01/second_test_play_result.webp) ![](/uploads/2023/01/second_test_victim_result.webp) 
+ ![](second-test-combo-result.webp) ![](second-test-kitten-result.webp) ![](second-test-nope-result.webp) ![](second-test-play-result.webp) ![](second-test-victim-result.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we hier?
@@ -233,7 +233,7 @@ Dus die optie is geheel verdwenen uit de simulatie. Maakte toch al niet zoveel v
 
 ## De game loop
 
-Uiteindelijk werd de simulatie dermate complex dat ik een schets moest maken van de algemene gameplay loop. Deze deel ik hier ter verduidelijking van hoe alles samenwerkt in de simulatie.![](/uploads/2023/01/Exploding-Kittens-Algorithm-Sketches_result.webp) 
+Uiteindelijk werd de simulatie dermate complex dat ik een schets moest maken van de algemene gameplay loop. Deze deel ik hier ter verduidelijking van hoe alles samenwerkt in de simulatie.![](exploding-kittens-algorithm-sketches-result.webp) 
 
 Het moeilijkste deel was:
 
@@ -265,12 +265,12 @@ In de volgende plaatjes zoeken we dus steeds de grafiek die het _hoogste_ is: di
 _Klik op een plaatje om deze fullscreen te bekijken._
 
 {{% image-gallery %}}
- ![](/uploads/2023/01/final_answer_result.webp) ![](/uploads/2023/01/final_combo_pref_result.webp) ![](/uploads/2023/01/final_combo_result-1.webp) ![](/uploads/2023/01/final_combo_type_result-1.webp) ![](/uploads/2023/01/final_future_result.webp) ![](/uploads/2023/01/final_kitten_result.webp) ![](/uploads/2023/01/final_nope_custom_result.webp) ![](/uploads/2023/01/final_nope_defend_result.webp) ![](/uploads/2023/01/final_nope_result.webp) ![](/uploads/2023/01/final_play_result.webp) ![](/uploads/2023/01/final_victim_result.webp) 
+ ![](final-answer-result.webp) ![](final-combo-pref-result.webp) ![](final-combo-result-1.webp) ![](final-combo-type-result-1.webp) ![](final-future-result.webp) ![](final-kitten-result.webp) ![](final-nope-custom-result.webp) ![](final-nope-defend-result.webp) ![](final-nope-result.webp) ![](final-play-result.webp) ![](final-victim-result.webp) 
 {{% /image-gallery %}} 
 
 ### Winnende strategie (combinatie)
 
-Vervolgens kunnen we dit dubbel checken door speler 0 al deze "beste strategieën" te geven (elk potje opnieuw) en de grafiek te maken _per speler_. We hopen dat speler 0 flink vaker wint dan de rest.![](/uploads/2023/01/fixed_strategy_per_player_check_result.webp) 
+Vervolgens kunnen we dit dubbel checken door speler 0 al deze "beste strategieën" te geven (elk potje opnieuw) en de grafiek te maken _per speler_. We hopen dat speler 0 flink vaker wint dan de rest.![](fixed-strategy-per-player-check-result.webp) 
 
 Jup, dat is vrij overtuigend.
 
@@ -278,7 +278,7 @@ Ook zie je bijna altijd bij spellen dat de spelers rondom speler 0 (1 en 3) hier
 
 ### Beste startkaarten
 
-We slaan op met welke kaarten de winnende speler begon. Zo krijgen we een idee welke kaarten je graag wilt hebben vanaf het begin. Of zien we dat het niet uitmaakt.![](/uploads/2023/01/frequency_for_winner_per_starting_card_result.webp) 
+We slaan op met welke kaarten de winnende speler begon. Zo krijgen we een idee welke kaarten je graag wilt hebben vanaf het begin. Of zien we dat het niet uitmaakt.![](frequency-for-winner-per-starting-card-result.webp) 
 
 Ah, eindelijk iets interessants! 
 
@@ -314,7 +314,7 @@ Als je zelf filmpjes wil maken, run je de simulatie één keer en zet `create_ga
 
 ### Filmpje 1
 
-{{% video src="/uploads/2023/01/exploding_kittens_game_1.mp4" %}}
+{{% video src="exploding-kittens-game-1.mp4" %}}
 
 Goed voorbeeld van de willekeurigheid van dit spel. De bovenste speler trekt meteen aan het begin _twee keer een Exploding Kitten_. Dat kon diegene totaal niet zien aankomen. Dit voorkom je alleen met een hele agressieve strategie (speel gewoon al je kaarten op elke beurt). 
 
@@ -322,7 +322,7 @@ Maar ja, met zo'n strategie ben je na twee rondes uit je kaarten, dus dat doet n
 
 ### Filmpje 2
 
-{{% video src="/uploads/2023/01/exploding_kittens_game_2.mp4" %}}
+{{% video src="exploding-kittens-game-2.mp4" %}}
 
 In het algemeen zie je dat mensen die toevallig een Defuse stelen of van de stapel trekken, vrijwel altijd winnen. 
 
@@ -332,7 +332,7 @@ Maar onthoudt dat de computer simpelweg z'n strategieën precies opvolgt, wat da
 
 ### Filmpje 3
 
-{{% video src="/uploads/2023/01/exploding_kittens_3.mp4" %}}
+{{% video src="exploding-kittens-3.mp4" %}}
 
 Nog een voorbeeld van die willekeurigheid. De onderste speler komt toevallig aan _drie Defuse kaarten_. Tja, je kon echt wel voorspellen wie er ging winnen vanaf dat moment :p 
 
@@ -342,13 +342,13 @@ In toekomstige simulaties ga ik kijken hoe ik dit soort dingen voorkom, want het
 
 ### Filmpje 4
 
-{{% video src="/uploads/2023/01/exploding_kittens_4.mp4" %}}
+{{% video src="exploding-kittens-4.mp4" %}}
 
 Dit vind ik meer een gemiddeld potje. Er gebeurt niet zo veel, er zijn geen geweldige zetten, en uiteindelijk eindigt het vrij snel in een anti-climax. Maar dat is dus te verwachten, met zoveel strategieën die mogelijk hele domme acties tot gevolg hebben.
 
 ### Filmpje 5
 
-{{% video src="/uploads/2023/01/exploding_kittens_5.mp4" %}}
+{{% video src="exploding-kittens-game-5.mp4" %}}
 
 De onderste speler heeft een grote voorkeur voor combo's, en dat zie je ook meteen als ze rond ~20 seconden een combo van 3 spelen. Maar ... ze krijgen geen kaart! Huh? Wat? De meeste mensen zouden in deze situatie een Defuse vragen van wie dan ook, want _iedereen moet nog een Defuse hebben_. 
 

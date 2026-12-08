@@ -1,0 +1,48 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+@mixin base-link-colors()
+{
+	color: var(--color-links);
+	&:hover {
+		color: var(--color-links-hover);
+	}
+}
+
+.inline-link {
+	@include inline-link();
+	@include base-link-colors();
+}
+
+.header-link {
+	display: block;
+	transition: filter $duration-base;
+	&:hover {
+		filter: hue-rotate(180deg);
+	}
+}
+
+.standalone-element p {
+	a {
+		@include inline-link();
+
+		color: var(--color-buttons-foreground);
+		&:hover {
+			color: var(--color-links-hover);
+		}
+	}
+}
+
+article {
+	p, ul, ol {
+		a {
+			@include inline-link();
+			@include base-link-colors();
+		}
+	}
+}

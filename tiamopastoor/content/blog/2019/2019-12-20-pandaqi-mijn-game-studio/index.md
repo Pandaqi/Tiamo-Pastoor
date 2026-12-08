@@ -3,7 +3,7 @@ title: Pandaqi – Mijn game studio
 author: tiamopastoor
 date: 2019-12-20T17:52:15+00:00
 language: nl
-thumb: /uploads/2019/12/pandaqi_gamestudio_header_result.webp
+thumb: pandaqi-gamestudio-header-result.webp
 categories:
   - Games
 
@@ -23,7 +23,7 @@ Ten tweede: ja, ik heb ook lang getwijfeld of ik wel een nieuwe website moest op
 
 Mijn blog is in het Nederlands en gaat over heel veel andere dingen, mijn portfolio gaat over wéér heel veel andere dingen, en de derde website is een tutorial website. Dus ik had een nieuwe plek nodig voor al mijn _game_-gerelateerde bezigheden.
 
-![](/uploads/2021/09/pandaqi-website-1_result.webp)
+![](pandaqi-website-1-result.webp)
 
 ## Er staan maar drie spellen op?
 
@@ -43,7 +43,7 @@ Daarnaast, zoals je misschien al had gemerkt, focus ik op één heel specifiek g
 
 Maar ik heb inmiddels een waslijst aan ideeën die ik héél graag zo snel mogelijk uitwerk, dus dat komt wel goed denk ik.
 
-![](/uploads/2021/09/pandaqi-website-2_result)
+![](pandaqi-website-2-result.webp)
 
 ## Wat is er speciaal aan deze website?
 
@@ -53,7 +53,7 @@ Sommige van die opdrachten spelen zich af op de website. Zo heb ik bijvoorbeeld 
 
 Iedereen die ik de website heb laten zien heeft inmiddels enthousiast naar tien panda's lopen zoeken, dus het quest-systeem is in ieder geval geslaagd. Of ze daadwerkelijk de website hebben gelezen, is een andere zaak ...
 
-![](/uploads/2021/09/pandaqi-website-3_result)
+![](pandaqi-website-3-result.webp)
 
 ## Dus, wat moet ik met deze website?
 
@@ -68,6 +68,6 @@ Verder hoop ik natuurlijk dat het leuk is om te lezen, mooi om naar te kijken, e
 Dit was weer een update van Pandaqi! Tot de volgende keer!
 
  [1]: https://pandaqi.com
- [2]: /uploads/2021/09/pandaqi-website-1_result.webp
- [3]: /uploads/2021/09/pandaqi-website-2_result.webp
- [4]: /uploads/2021/09/pandaqi-website-3_result.webp
+ [2]: pandaqi-website-1-result.webp
+ [3]: pandaqi-website-2-result.webp
+ [4]: pandaqi-website-3-result.webp

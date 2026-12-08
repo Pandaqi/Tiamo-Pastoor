@@ -3,7 +3,7 @@ title: "The Wildebyte Arcades have Started!"
 author: tiamopastoor
 date: 2024-01-15
 language: en
-thumb: wildebyte_unfinished_game.webp
+thumb: wildebyte-unfinished-game.webp
 layout: "horizontal"
 categories:
   - Updates

@@ -6,7 +6,7 @@ language: nl
 categories:
   - Games
 
-thumb: /uploads/2021/04/wingspan-cover_result.webp
+thumb: wingspan-cover-result.webp
 ---
 
 Iedereen die ook maar _enigszins_ de wereld van de bordspellen volgt, heeft van het spel **Wingspan** gehoord. 
@@ -149,7 +149,7 @@ Wat is dat? Pak een blaadje. Zet daarop een paar "rules of thumb" die je kunt ge
 
 Het zal nieuwe spelers de eerste ronde _enorm_ helpen. Daarna zullen ze het spel begrijpen, vanzelf afwijken van dit pad, en hun eigen strategieën gaan gebruiken.
 
-![](/uploads/2021/04/beslisboom-wingspan_result.webp) 
+![](beslisboom-wingspan-result.webp) 
 
 Het klinkt stom, alsof je spelers behandelt als kleuters, maar dit is _precies_ wat mensen willen hebben. Het beantwoordt elke vraag in hun hoofd en geeft hen zelfs een soort strategie om te volgen. Het opent ruimte in hun hoofd om het _spel te spelen_ en _plezier te hebben_, terwijl ze leren hoe het precies werkt.
 
@@ -187,4 +187,4 @@ Het is alleen jammer dat de basisregels wat houterig zijn, de uitleg nét te las
 
 Maar als _dit_ het spel is dat mensen tot deze hobby introduceert, als _dit_ het spel is dat mensen enthousiast maakt en meer spellen laat proberen, dan kan ik daar alleen maar héél tevreden mee zijn 🙂
 
- [1]: /uploads/2021/04/beslisboom-wingspan_result.webp
+ [1]: beslisboom-wingspan-result.webp

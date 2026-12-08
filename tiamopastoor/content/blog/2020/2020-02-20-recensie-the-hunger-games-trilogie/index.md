@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Film Reviews
 
-thumb: /uploads/2021/09/hunger_games_trilogy_result.webp
+thumb: hunger-games-trilogy-result.webp
 ---
 Het is inmiddels tien jaar geleden dat ik als tiener (ook wel pre-puber) naar de bioscoop ging en een stapel boekjes zag liggen op elke tafel.
 
@@ -46,7 +46,7 @@ Vanaf dat moment volgen alle gebeurtenissen elkaar in een rap tempo op: de voorb
 
 ## Een bijzondere mix
 
-![](/uploads/2021/09/hunger_games_2.webp)
+![](hunger-games-2.webp)
 
 Dit verhaal wordt typisch aangeschreven als een _Young Adult_ verhaal. Het wordt sterk vergeleken met zoiets als _Divergent_, of _Twilight_, of _The Maze Runner_, of talloze andere voorbeelden van jongerenromans die de laatste jaren verfilmd zijn. (Het dystopische genre ondervindt een behoorlijke opleving dezer dagen, tenminste onder de jongeren.)
 
@@ -68,7 +68,7 @@ _Opmerking:_ het is gewoon heel slim wat de schrijfster heeft gedaan. Ze heeft e
 
 Deze reeks kent één overduidelijke hoofdpersoon: Katniss Everdeen. Je leest alles vanuit haar gedachten; als zij er niet bij was, krijg je het ook niet mee. Enerzijds zorgt dit voor een heel sterk en gestroomlijnd verhaal, want je beleeft de hele wereld door slechts één paar ogen, anderzijds vind ik het jammer dat er niet meer perspectieven zijn behandeld. (In de films, bijvoorbeeld, doen ze dat wel, zoals ik dadelijk zal behandelen.)
 
-![](/uploads/2021/09/hunger_games_3_result.webp)
+![](hunger-games-3-result.webp)
 
 Het gevolg is dat ook deze reeks slachtoffer is van het "de hoofdpersoon is de minst capabele van allemaal"-syndroom.
 
@@ -128,7 +128,7 @@ De opzet en uitvoering van dit verhaal zijn gewoon ongelofelijk slim, van het id
 
 Ik had graag meer gezien van de wereld. Meer details over hoe hij eruit ziet, wat elk district doet, hoe deze wereld is ontstaan en hoe de voorgaande oorlog precies was verlopen. Tegelijkertijd zorgt dit gebrek aan invulling juist voor een soort mysterieuze en intrigerende kwaliteit. Ik weet niet of een vierde boek, of langere boeken met meer details, echt een toevoeging waren geweest. Je moet stoppen voordat mensen genoeg krijgen van je verhaal.
 
-![(Om eerlijk te zijn, mijn interessante plaatjes beginnen op te raken. Het overgrote deel van de Hunger Games bestaat gewoon uit Katniss die een pijl en boog vasthoudt.)](/uploads/2021/09/hunger_games_film_result.webp)
+![(Om eerlijk te zijn, mijn interessante plaatjes beginnen op te raken. Het overgrote deel van de Hunger Games bestaat gewoon uit Katniss die een pijl en boog vasthoudt.)](hunger-games-film-result.webp)
 
 (Bijvoorbeeld: ergens in de films heb je een shot waarin ze met een hovercraft van district A naar district B vliegen. Ze laten alleen een willekeurig stuk bos zien, en dat vond ik een gemiste kans. Ik had het gaaf gevonden om een soort overzicht te krijgen van de wereld, een kleine glimps van hoe deze wereld eigenlijk in elkaar steekt. Want ik weet nu totaal niet wat ik me erbij moet voorstellen. Het voelt als een hele _kleine_ wereld, met elk district maar een paar honderd of paar duizend inwoners, en dat wil je niet. Dan voelt het hele verhaal namelijk een beetje zinloos: alsof men een hele opstand begint om vijf mensen uit een grot te redden.)
 
@@ -156,13 +156,13 @@ Dit is het moment waarop ik toegeef dat ik de allerlaatste film helemaal niet he
 
 Sterker nog, ik had het precies zo getimet dat ik de laatste film zou kijken de dag nadat ik het boek had uitgelezen. Althans, dat was de bedoeling. Uiteindelijk waren de boeken te goed en had ik ze een paar weekjes eerder uit. Desalniettemin, met al deze filminformatie vers in het geheugen, wil ik eens kijken naar de verschillen en overeenkomsten. En of ik de films beter vind dan het boek, of niet.
 
-![](/uploads/2021/05/hunger-games_Verkleind_result.webp)
+![](hunger-games-verkleind-result.webp)
 
 Na het lezen van de boeken, voelen de films toch als een soort slap aftreksel van het echte verhaal. Je bent regelmatig verbaasd dat de films überhaupt samenhangen, want je weet dat de boeken 10x meer dingen laten gebeuren en details meenemen voor elke gebeurtenis in de film.
 
 Op de een of andere manier zijn films heel goed in het weghalen van de warmte en rijkheid die een goed boek vaak kenmerken. Misschien is dit probleem inherent aan het medium: films kunnen moeilijk gedachtes weergeven, of iets op een karakteristieke manier beschrijven, of langer dan 2,5 uur zijn.
 
-![](/uploads/2021/09/hunger_games_5_result.webp) 
+![](hunger-games-5-result.webp) 
 
 Bijvoorbeeld: het plaatje hierboven is van _Caesar Flickerman_. Hij interviewt de deelnemers aan de Hongerspelen en voorziet hier en daar van commentaar/updates. In de boeken wordt hij neergezet als een aardig, vriendelijk, warm persoon. Zo voelde hij ook voor mij: het enige lichtpuntje in het hele proces van de Hongerspelen. De interviews, zowel in boek 1 als boek 2, vond ik een een van de leukste onderdelen van de boeken. In de film komt dit véél minder over en vind ik hem helemaal geen leuk personage, terwijl de interviews ook niet zo sprankelen (en niet genoeg tijd krijgen).
 

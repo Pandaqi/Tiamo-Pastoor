@@ -6,7 +6,7 @@ language: nl
 categories:
   - Games
 
-thumb: /uploads/2023/01/mantis_board_game-1.webp
+thumb: mantis-board-game-1.webp
 ---
 
 Recentelijk heb ik het spel [Exploding Kittens][1] gesimuleerd. Het spel _Mantis_ is van dezelfde makers, maar vele malen simpeler én beter geschikt voor simulatie.
@@ -167,7 +167,7 @@ De enige strategie met "betekenis" is de _override_. Toevallig had ik er _drie_ 
 
 ### Filmpje 1
 
-{{% video src="/uploads/2023/01/mantis_game_1.mp4" %}}
+{{% video src="mantis-game-1.mp4" %}}
 
 Ja, het is allemaal niet zo spectaculair. Maar nu zie ik tenminste dat alles goed gebeurt, en het is leuker dan grafieken of tabellen.
 
@@ -175,7 +175,7 @@ Interessant genoeg doen die twee spelers die altijd scoren het allebei behoorlij
 
 ### Filmpje 2
 
-{{% video src="/uploads/2023/01/mantis_game_2.mp4" %}}
+{{% video src="mantis-game-2.mp4" %}}
 
 Op basis hiervan besloot ik de override toch omhoog te gooien naar -4 en 4, want ik vond de kans hierop nu wat te groot.
 
@@ -187,7 +187,7 @@ Oké, laten we nu dubbele strategieën toevoegen. (Dus je _rate_ je eigen kaarte
 
 ### Filmpje 3
 
-{{% video src="/uploads/2023/05/mantis_game_3.mp4" %}}
+{{% video src="mantis-game-3.mp4" %}}
 
 Een lang potje (zo'n 25 beurten langer dan gemiddeld). De speler rechts wint, ook al zijn ze halverwege het spel _al hun kaarten kwijt_ (en hebben ze dan nog 0 punten). 
 
@@ -201,7 +201,7 @@ De winnaar (speler rechts) heeft wél een grote voorkeur voor scoren. Hoewel het
 
 ### Filmpje 4
 
-{{% video src="/uploads/2023/05/mantis_game_4.mp4" %}}
+{{% video src="mantis-game-4.mp4" %}}
 
 Merk op dat de onderste speler op "speel compleet willekeurig" staat. Dus de scores en dergelijke die hij geeft maken niks uit.
 
@@ -215,7 +215,7 @@ De bovenste speler lijkt meer negatieve strategieën te hebben als het gaat om _
 
 Als laatste doen we een filmpje met alleen de strategieën die, uit de data, het meest effectief/invloedrijk blijken. (Zie het stukje _Resultaten_ hieronder. Speler 0 is degene helemaal bovenin.)
 
-{{% video src="/uploads/2023/05/mantis_game_5.mp4" %}}
+{{% video src="mantis-game-5.mp4" %}}
 
 Zoals je ziet heeft speler 0 een grote voorkeur voor scoren (en geeft zichzelf een vrij hoge rating). 
 
@@ -261,7 +261,7 @@ Dit is wat de strategieën (in de grafieken hieronder) betekenen.
 Hier gebruik je dus dezelfde strategieën voor jezelf en de andere spelers. Alle dingen die ik had bedacht worden gescoord.
 
 {{% image-gallery %}}
- ![](/uploads/2023/05/results_1_better_score.webp) ![](/uploads/2023/05/results_1_close_score.webp) ![](/uploads/2023/05/results_1_guaranteed_steal.webp) ![](/uploads/2023/05/results_1_lead_score.webp) ![](/uploads/2023/05/results_1_offset.webp) ![](/uploads/2023/05/results_1_other_big_stack.webp) ![](/uploads/2023/05/results_1_other_biggest_stack.webp) ![](/uploads/2023/05/results_1_other_card.webp) ![](/uploads/2023/05/results_1_other_card_match.webp) ![](/uploads/2023/05/results_1_other_color.webp) ![](/uploads/2023/05/results_1_other_color_match.webp) ![](/uploads/2023/05/results_1_other_loser.webp) ![](/uploads/2023/05/results_1_other_match_two.webp) ![](/uploads/2023/05/results_1_other_near_win.webp) ![](/uploads/2023/05/results_1_other_small_stack.webp) ![](/uploads/2023/05/results_1_other_winner.webp) 
+ ![](results-1-better-score.webp) ![](results-1-close-score.webp) ![](results-1-guaranteed-steal.webp) ![](results-1-lead-score.webp) ![](results-1-offset.webp) ![](results-1-other-big-stack.webp) ![](results-1-other-biggest-stack.webp) ![](results-1-other-card.webp) ![](results-1-other-card-match.webp) ![](results-1-other-color.webp) ![](results-1-other-color-match.webp) ![](results-1-other-loser.webp) ![](results-1-other-match-two.webp) ![](results-1-other-near-win.webp) ![](results-1-other-small-stack.webp) ![](results-1-other-winner.webp) 
 {{% /image-gallery %}} 
 
 Ten eerste zien we dat andermans _score_ meenemen vrij irrelevant is. De simulatie heeft een _lichte_ voorkeur voor stelen van iemand die aan het winnen is (de _other_winner_ en _near_win_), maar het is heel licht.
@@ -295,7 +295,7 @@ De strategieën die hier niet van afhangen (zoals _offset_) waren vrijwel exact 
 Eerst de **other** strategieën.
 
 {{% image-gallery %}}
- ![](/uploads/2023/05/results_2_other_big_stack.webp) ![](/uploads/2023/05/results_2_other_biggest_stack.webp) ![](/uploads/2023/05/results_2_other_card.webp) ![](/uploads/2023/05/results_2_other_card_match.webp) ![](/uploads/2023/05/results_2_other_color.webp) ![](/uploads/2023/05/results_2_other_color_match.webp) ![](/uploads/2023/05/results_2_other_loser.webp) ![](/uploads/2023/05/results_2_other_match_two.webp) ![](/uploads/2023/05/results_2_other_near_win.webp) ![](/uploads/2023/05/results_2_other_small_stack.webp) ![](/uploads/2023/05/results_2_other_winner.webp) 
+ ![](results-2-other-big-stack.webp) ![](results-2-other-biggest-stack.webp) ![](results-2-other-card.webp) ![](results-2-other-card-match.webp) ![](results-2-other-color.webp) ![](results-2-other-color-match.webp) ![](results-2-other-loser.webp) ![](results-2-other-match-two.webp) ![](results-2-other-near-win.webp) ![](results-2-other-small-stack.webp) ![](results-2-other-winner.webp) 
 {{% /image-gallery %}} 
 
 Nou, maar goed dat ik deze twee dingen gesplitst heb! We zien nu dat veel van de resultaten bij de _enkele strategie_ puur komen doordat iets goed scoort voor _jezelf_. Als je het loshaalt, en strategieën alleen van toepassing maakt op _anderen_, zie je dat de meeste helemaal niet zo handig zijn.
@@ -309,7 +309,7 @@ Mijn beste theorie is dat heel regelmatig _scoren_ gewoon echt heel belangrijk i
 Dat zien we ook terug in de grafieken voor **self.**
 
 {{% image-gallery %}}
- ![](/uploads/2023/05/results_2_self_big_stack.webp) ![](/uploads/2023/05/results_2_self_biggest_stack.webp) ![](/uploads/2023/05/results_2_self_card.webp) ![](/uploads/2023/05/results_2_self_card_match.webp) ![](/uploads/2023/05/results_2_self_color.webp) ![](/uploads/2023/05/results_2_self_color_match.webp) ![](/uploads/2023/05/results_2_self_loser.webp) ![](/uploads/2023/05/results_2_self_match_two.webp) ![](/uploads/2023/05/results_2_self_near_win.webp) ![](/uploads/2023/05/results_2_self_small_stack.webp) ![](/uploads/2023/05/results_2_self_winner.webp) 
+ ![](results-2-self-big-stack.webp) ![](results-2-self-biggest-stack.webp) ![](results-2-self-card.webp) ![](results-2-self-card-match.webp) ![](results-2-self-color.webp) ![](results-2-self-color-match.webp) ![](results-2-self-loser.webp) ![](results-2-self-match-two.webp) ![](results-2-self-near-win.webp) ![](results-2-self-small-stack.webp) ![](results-2-self-winner.webp) 
 {{% /image-gallery %}} 
 
 Hier zien we een _sterke_ voorkeur voor wat eerst ook werkte. Ongeveer in deze volgorde:
@@ -327,7 +327,7 @@ Niet geheel verrassend, loont het ook (een klein beetje) om te scoren als je zel
 Ik vind de uitslag van de vorige simulatie zo raar, dat ik besloot om alleen de meest invloedrijke strategieën te pakken en die weer een veel groter bereik te geven. Met meer precisie, gebeurt er dan iets anders?
 
 {{% image-gallery %}}
- ![](/uploads/2023/05/results_3_guaranteed_steal.webp) ![](/uploads/2023/05/results_3_offset.webp) ![](/uploads/2023/05/results_3_other_biggest_stack.webp) ![](/uploads/2023/05/results_3_other_card.webp) ![](/uploads/2023/05/results_3_other_card_match.webp) ![](/uploads/2023/05/results_3_other_color.webp) ![](/uploads/2023/05/results_3_other_color_match.webp) ![](/uploads/2023/05/results_3_other_small_stack.webp) ![](/uploads/2023/05/results_3_self_biggest_stack.webp) ![](/uploads/2023/05/results_3_self_card.webp) ![](/uploads/2023/05/results_3_self_card_match.webp) ![](/uploads/2023/05/results_3_self_color.webp) ![](/uploads/2023/05/results_3_self_color_match.webp) ![](/uploads/2023/05/results_3_self_small_stack.webp) 
+ ![](results-3-guaranteed-steal.webp) ![](results-3-offset.webp) ![](results-3-other-biggest-stack.webp) ![](results-3-other-card.webp) ![](results-3-other-card-match.webp) ![](results-3-other-color.webp) ![](results-3-other-color-match.webp) ![](results-3-other-small-stack.webp) ![](results-3-self-biggest-stack.webp) ![](results-3-self-card.webp) ![](results-3-self-card-match.webp) ![](results-3-self-color.webp) ![](results-3-self-color-match.webp) ![](results-3-self-small-stack.webp) 
 {{% /image-gallery %}} 
 
 Dit lijkt allemaal redelijk logisch. De _guaranteed_steal_ doet nog steeds weinig. De offset is belangrijk, maar we zien nu dat die niet de pan uit rijst zoals andere strategieën. Dus een lichte algemene voorkeur voor scoren is belangrijk, maar je moet niet te ver gaan.
@@ -344,7 +344,7 @@ Jammer, ik houd wel van agressieve spellen. Maar dit spel zegt eigenlijk op alle
 
 ### Winnende strategieën
 
-Nu geven we speler 0 _altijd_ een combinatie van alle winnende getallen. Als het goed is, zal diegene daardoor flink vaker winnen dan de rest. (Die willekeurige strategieën blijft kiezen.) Zo niet, dan zijn deze getallen _gecombineerd_ dus niet zo sterk als op zichzelf.![](/uploads/2023/05/results_player_per_player_check.webp) 
+Nu geven we speler 0 _altijd_ een combinatie van alle winnende getallen. Als het goed is, zal diegene daardoor flink vaker winnen dan de rest. (Die willekeurige strategieën blijft kiezen.) Zo niet, dan zijn deze getallen _gecombineerd_ dus niet zo sterk als op zichzelf.![](results-player-per-player-check.webp) 
 
 Eeeh ik had niet verwacht dat het _zoveel_ effectiever zou zijn. Dus de grafiek is niet hoog genoeg :p Ik heb 80,000 simulaties gedaan. Dus speler 0 zal ~55,000 keer hebben gewonnen.
 

@@ -75,6 +75,6 @@ De hele reden dat ik begon over "kwaliteitscontrole" is dan ook dat mijn spellen
 Natuurlijk staat het je vrij om zelf regels te veranderen, of kaarten bij te printen, of je eigen ideeën door te voeren. Mocht je het spel hebben gespeeld, en opmerkingen hebben, laat het dan vooral weten. Er is een reden dat ontwerpers van computerspellen hun spel door duizenden anderen laten testen voordat ze het uitbrengen---de testers vinden sowieso heel veel fouten die de makers zelf hadden gemist (zelfs al werken ze 3 jaar aan het spel).
 
  [1]: https://pandaqi.com/boardgames/
- [2]: /uploads/2019/09/Slingerende-Schoten-Naamlogo-final-jpg_result.webp
+ [2]: slingerende-schoten-naamlogo-final-jpg-result.webp
  [3]: /info/about/
  [4]: https://pandaqi.com

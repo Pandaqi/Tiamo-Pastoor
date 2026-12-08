@@ -3,7 +3,6 @@ title: 'Windows Update: mijn nachtmerrie'
 language: nl
 author: tiamopastoor
 date: 2022-12-07T15:00:00+00:00
-language: nl
 categories:
   - Anecdotes
 

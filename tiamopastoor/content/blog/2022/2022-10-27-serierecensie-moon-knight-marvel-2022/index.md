@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/09/moon-knight-cover-1.webp
+thumb: moon-knight-cover-1.webp
 ---
 
 Ik wilde in eerste instantie de Marvel series/films in volgorde terugkijken, maar heb dat idee uiteindelijk toch weggegooid. Ik merkte dat ik véél meer geïnteresseerd was in _Moon Knight_ dan, bijvoorbeeld, _Falcon and the Winter Soldier_.

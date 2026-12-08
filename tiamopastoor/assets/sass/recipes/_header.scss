@@ -1,0 +1,183 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+header {
+	font-family: $font-heading;
+	margin-bottom: $s-19;
+	position: relative;
+	z-index: 1000;
+
+	@media all and (max-width: $width-medium)
+	{
+		.priority-3 { display: none; }
+	}
+
+	@media all and (max-width: $width-small)
+	{
+		.priority-2 { display: none; }
+	}
+
+	// The mask paints the torn-paper background only, so the dropdown can
+	// extend below the bar without being clipped by it.
+	.menu-container {
+		position: relative;
+		isolation: isolate;
+		padding-bottom: $s-18;
+
+		&::before {
+			content: "";
+			position: absolute;
+			inset: 0;
+			z-index: -1;
+
+			mask-image: url(header-mask.webp);
+			mask-repeat: repeat;
+			mask-size: contain;
+			mask-position: center;
+
+			-webkit-mask-image: url(header-mask.webp);
+			-webkit-mask-repeat: repeat;
+			-webkit-mask-size: contain;
+			-webkit-mask-position: center;
+
+			background-color: var(--def-header-background);
+		}
+	}
+
+	.menu > ul {
+		flex-wrap: nowrap;
+		margin-top: 0;
+		justify-content: center;
+		align-items: center;
+		align-content: center;
+
+		> li {
+			text-align: center;
+		}
+
+		> li:not(.center-logo-faker) {
+			margin: $s-9;
+			width: $s-22;
+		}
+
+		> li.center-logo-faker {
+			width: $size-logo;
+			margin: 0;
+		}
+	}
+
+	.menu > ul > li:not(.center-logo-faker) > a,
+	.menu > ul > li:not(.center-logo-faker) > button,
+	.menu > ul > li:not(.center-logo-faker) > details > summary {
+		cursor: pointer;
+		border: none;
+		font-family: $font-heading;
+		font-size: 1em;
+		padding: $s-6;
+		border-radius: $s-6;
+		transition: color $duration-base, background-color $duration-base;
+
+		background-color: var(--def-header-menu-background);
+		color: var(--def-header-menu-color);
+
+		&:hover {
+			background-color: var(--def-header-menu-color);
+			color: var(--def-header-menu-background);
+		}
+	}
+
+	.menu-dropdown {
+		position: relative;
+
+		> summary {
+			display: block;
+			list-style: none;
+
+			&::-webkit-details-marker { display: none; }
+
+			&::after {
+				content: "▾";
+				display: inline-block;
+				margin-left: $s-5;
+				transition: transform $duration-base;
+			}
+		}
+
+		&[open] > summary::after {
+			transform: rotate(180deg);
+		}
+	}
+
+	.menu-dropdown-list {
+		position: absolute;
+		top: calc(100% + #{$s-6});
+		left: 50%;
+		translate: -50% 0;
+		z-index: 2000;
+
+		width: max-content;
+		min-width: 13em;
+		max-width: calc(100vw - 2em);
+		margin: 0;
+		padding: $s-6;
+		display: block;
+		text-align: left;
+
+		background-color: var(--def-header-menu-background);
+		border: $border-button solid var(--def-header-menu-color);
+		border-radius: $radius-m;
+		box-shadow: $shadow-card-hover;
+
+		> li {
+			display: block;
+			width: auto;
+			margin: 0;
+			text-align: left;
+		}
+
+		a, button {
+			display: block;
+			width: 100%;
+			padding: $s-6 $s-9;
+			text-align: left;
+			font-family: $font-heading;
+			font-size: 1em;
+			border-radius: $radius-s;
+
+			background-color: transparent;
+			color: var(--def-header-menu-color);
+
+			&:hover {
+				background-color: var(--def-header-menu-color);
+				color: var(--def-header-menu-background);
+			}
+		}
+	}
+
+	.center-logo-container {
+		position: absolute;
+		left: 0;
+		right: 0;
+		top: 0;
+		height: $size-logo;
+		pointer-events: none;
+	}
+
+	.center-logo-fake {
+		width: $size-logo;
+		height: $size-logo;
+		margin-bottom: -$logo-overlap;
+		display: block;
+	}
+
+	.center-logo {
+		width: $size-logo;
+		height: $size-logo;
+		background-size: 100%;
+		background-repeat: no-repeat;
+		margin: auto;
+		display: block;
+		filter: drop-shadow(0 0 4px #212121);
+		background-image: var(--img-header-icon);
+	}
+}

@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/08/ms-marvel-cover-1.webp
+thumb: ms-marvel-cover-1.webp
 ---
 
 En daar zijn we weer: ik heb de volgende Marvel serie gekeken die ik nog moest inhalen!

@@ -3,7 +3,7 @@ title: 'Leren van je eigen oude spel: deel 2'
 author: tiamopastoor
 date: 2023-05-05T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/05/timelytransports_header.webp
+thumb: timelytransports-header.webp
 categories:
   - Games
 
@@ -32,7 +32,7 @@ Volgens mij heb ik toen een week---naast mijn studie---hieraan gewerkt, van begi
 
 Toen ik een screenshot wilde maken voor dit artikel ... zag ik dat de interface weer crashte :p "Some New Good Text Here" moet natuurlijk daadwerkelijk een goed (om te verhandelen, in het spel) laten zien.
 
-![](/uploads/2023/04/timely_transports_old_broken_interface-1.webp)
+![](timely-transports-old-broken-interface-1.webp)
 
 Nou, dat laatste litteken op mijn spellenwebsite wilde ik even verhelpen. (Met dit spel geüpdatet, zijn er alleen nog een paar héle oude bordspellen die wel werken maar gewoon niet al te leuk zijn, en die waarschijnlijk over 2 jaar überhaupt niet meer op de website staan.)
 
@@ -68,7 +68,7 @@ Want ja, het origineel was dus een bruin vlak met een paar vierkanten in één k
 Dus de nieuwe interface werd als volgt. (Je kan op je computer aanzetten dat hij doet alsof je een mobiel gebruikt. Dat is wat je hier ziet. Ik test het zo, want dat is hoe je dit spel hoort te spelen. Elke speler op z'n eigen _laptop_ laten zitten is niet geweldig :p)
 
 {{% image-gallery %}}
- ![](/uploads/2023/04/timely_transports_new_interface.webp) ![](/uploads/2023/04/timely_transports_new_interface_2.webp) 
+ ![](timely-transports-new-interface.webp) ![](timely-transports-new-interface-2.webp) 
 {{% /image-gallery %}} 
 
 We hebben nu een mooie achtergrond. De voertuigen hebben een zacht rond vierkant om zich heen en zijn wat "doorzichtig". Pas als je een timer aanzet, worden ze volledig helder (en gaan ze ook knipperen).

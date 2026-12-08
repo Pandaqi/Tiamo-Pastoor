@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2021/02/his_dark_materials_trilogy_cover_result.webp
+thumb: his-dark-materials-trilogy-cover-result.webp
 ---
 
 De trilogie _His Dark Materials_ (de _Noorderlichttrilogie_ in het Nederlands) staat al een tijdje op mijn leeslijst, maar elke keer schoof ik hem naar achter met het idee van "het zijn eigenlijk kinderboeken".

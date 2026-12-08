@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2020/08/frozen_teaser_result.webp
+thumb: frozen-teaser-result.webp
 ---
 De film **Frozen** heeft een speciale plek in mijn hart.
 

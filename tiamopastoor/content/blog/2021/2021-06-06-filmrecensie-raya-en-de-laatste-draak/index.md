@@ -5,7 +5,7 @@ date: 2021-06-06T15:00:00+00:00
 language: nl
 categories:
 
-thumb: /uploads/2021/03/raya-en-de-laatste-draak_result.webp
+thumb: raya-en-de-laatste-draak-result.webp
 ---
 
 Soms zie ik toevallig een trailer voorbijkomen, of slechts een paar mooie plaatjes, en denk ik meteen: waarom zie ik dit nu pas? Dit ziet er interessant uit, ik schrijf het op!

@@ -3,7 +3,7 @@ title: Uptopia Falls
 author: tiamopastoor
 date: 2023-11-12
 dateReleased: 2024-08-12
-thumb: "wildebyte_uptopia_falls"
+thumb: "wildebyte-uptopia-falls.webp"
 
 progress: 100
 phase: "finished"

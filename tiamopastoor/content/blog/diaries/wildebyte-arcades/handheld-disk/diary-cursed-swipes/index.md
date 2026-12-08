@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2025-02-12
 language: en
 layout: horizontal
-thumb: "wildebyte_cursed_swipes" 
+thumb: "wildebyte-cursed-swipes.webp" 
 categories: ["Diary"]
 ---
 

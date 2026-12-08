@@ -3,7 +3,7 @@ title: 'Kingseat: een spel van stemmen en verraad'
 author: tiamopastoor
 date: 2023-12-22T15:00:00+00:00
 language: nl
-thumb: kingseat_header.webp
+thumb: kingseat-header.webp
 categories:
   - Games
 

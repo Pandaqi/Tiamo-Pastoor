@@ -50,7 +50,7 @@ De Efteling heeft vaak nog goed versierde wachtrijen, hoewel dat na de eerste ke
 
 Bij Toverland proberen ze het wel ... maar het lukt nog niet echt. Ik introduceer hieronder: de wachtrij van de Fenix!
 
-![](toverland_zwart.jpg)
+![](toverland-zwart.webp)
 
 Oh, je ziet niets? DAT PROBLEEM HADDEN WIJ OOK. De wachtrij is zo donker dat we de hele tijd tegen hekjes, paaltjes en muren aanliepen. Uiteindelijk wist iemand net op tijd een bord te ontdekken dat de rij deed splitsen: links als je op de linkervleugel wil zetten, rechts voor de rechtervleugel. Vervolgens neem je nog een paar trappen waarop iedereen van boven de veertig zijn benen zou breken, en voila, je staat op het grote station dat wél goed is verlicht!
 

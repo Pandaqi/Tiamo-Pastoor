@@ -10,9 +10,9 @@ categories:
 Een stuk of acht zomers geleden had ik een geniaal idee: ik ga het spel _weerwolven_ namaken, maar dan met Sinterklaas en Pieten! Bovendien wilde ik inspelen op de zwartepietendiscussie die toen (ongeveer) voor het eerst oplaaide. Zodoende ontstond mijn zelfgemaakte spel "_De Gekleurde Pieten van Nederland"_.
 
 {{% image-gallery %}}
-![](/uploads/2018/12/AmerigoFINAL-01_result.webp)
-![](/uploads/2018/12/SintdagFINAL-01_result.webp)
-![](/uploads/2018/12/KeukenpietFINAL-01_result.webp)
+![](amerigofinal-01-result.webp)
+![](sintdagfinal-01-result.webp)
+![](keukenpietfinal-01-result.webp)
 {{% /image-gallery %}}
 
 Ik zeg dit heel trots, maar eigenlijk was ik allang vergeten dat ik dit had gemaakt. Het spel stamt namelijk uit de 4e klas van de middelbare school. Ik heb toen wekenlang verschillende Sinterklazen en Pieten nagetekend op de computer, vervolgens iets te ingewikkelde spelregels uitgeschreven, en het spel (zonder te testen) laten drukken.
@@ -34,8 +34,8 @@ Als klap op de vuurpijl bevond dit bedrijf zich diep in Amerika. Het spel zelf h
 Gelukkig leverden ze wel waar voor ons geld. De kaarten, fiches, houten blokjes, etc. zijn allemaal helemaal prima. En verdraaid, dit inmiddels bijna antieke spel ziet er nog professioneel uit ook. (Professioneler dan de camera van mijn telefoon is, heb ik zojuist gemerkt.)
 
 {{% image-gallery %}}
-![](/uploads/2018/12/IMG_20181204_163024-scaled_result.webp) 
-![](/uploads/2018/12/IMG_20181204_163006-scaled_result.webp)
+![](img-20181204-163024-scaled-result.webp) 
+![](img-20181204-163006-scaled-result.webp)
 {{% /image-gallery %}}
 
 _Waarom vertel je dit?_ Omdat ik het leuk vind om te delen. En om mensen te waarschuwen als ze zelf een spel willen printen. (Test het uitvoerig voordat je print, het kost véél tijd, en het kost véél geld.)

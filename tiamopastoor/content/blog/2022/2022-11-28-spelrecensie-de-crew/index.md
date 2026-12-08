@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2022/08/de-crew-cover-verkleind.webp
+thumb: de-crew-cover-verkleind.webp
 ---
 
 _Deze recensie zal kort zijn. Ik wil graag meer spelrecensies schrijven, maar heb op dit moment niet het materiaal om kwalitatieve foto's te maken om de tekst mee op te breken._

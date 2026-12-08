@@ -8,7 +8,7 @@ categories:
   - Game Reviews
   - Games
 
-thumb: /uploads/2022/08/railroad-ink-cover.webp
+thumb: railroad-ink-cover.webp
 layout: horizontal
 ---
 
@@ -28,7 +28,7 @@ Na acht rondes heb je dus een redelijk ingevulde wereld en tel je jouw punten: l
 
 De persoon met de meeste punten wint!
 
-![](/uploads/2022/08/railroad-ink-game.webp)
+![](railroad-ink-game.webp)
 
 ## De pluspunten
 

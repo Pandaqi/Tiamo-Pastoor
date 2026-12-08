@@ -20,7 +20,7 @@ Heeft het aan mijn verwachtingen voldaan? Jazeker. Dit spel krijgt van mij negen
 
 In Captain Sonar speel je in twee teams tegen elkaar. Elk team zit samen in een onderzeeër met maar één doel: de tegenstander laten zinken. Bovendien heeft iedere speler een eigen unieke rol binnen het team: Kapitein, First Mate, Engineer of Radio Operator.
 
-![Beide teams, alle rollen, spelerscherm ertussen (zodat je niet kunt spieken). Bovendien heeft iedereen een vel en een stift om op dat vel te tekenen.](captain_sonar_player_setup.webp)
+![Beide teams, alle rollen, spelerscherm ertussen (zodat je niet kunt spieken). Bovendien heeft iedereen een vel en een stift om op dat vel te tekenen.](captain-sonar-player-setup.webp)
 
 _Wanneer zinkt de tegenstander?_ Als hun onderzeeër vier (of meer) schade heeft opgelopen.
 

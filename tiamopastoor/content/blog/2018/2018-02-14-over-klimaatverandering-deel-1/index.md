@@ -42,9 +42,9 @@ Deze conclusie is consistent met wat we observeren. De afgelopen jaren waren---g
 
 Om het visueel te maken, hier de twee grafieken van NASA zelf:
 
-![Aantal CO2 deeltjes in de atmosfeer](CO2.webp)
+![Aantal CO2 deeltjes in de atmosfeer](co2.webp)
 
-![Gemiddelde temperatuur op aarde per jaar (gemeten relatief aan de gemiddelde temperatuur van 1951-1980)](GlobalTemp.webp)
+![Gemiddelde temperatuur op aarde per jaar (gemeten relatief aan de gemiddelde temperatuur van 1951-1980)](globaltemp.webp)
 
 Dit is natuurlijk geen bewijs. Dat is ook niet nodig, want het is al bewezen dat CO2 de warmte op aarde vasthoudt. De grafieken zijn slechts een bevestiging. Ze laten zien hoe de situatie er nu uit ziet, en hoe we daar gekomen zijn.
 
@@ -118,7 +118,7 @@ _Maar, in de geschiedenis van de aarde was het vaak veel warmer, en toen waren e
 
 De temperatuur, en daarmee natuurlijk ook het CO2-gehalte, heeft altijd gefluctueerd. Zoals te zien in weer een mooie grafiek van de NASA:
 
-![CO2 gehalte (in de atmosfeer) de afgelopen honderdduizenden jaren](/uploads/2018/03/15_co2_left_061316.gif)
+![CO2 gehalte (in de atmosfeer) de afgelopen honderdduizenden jaren](15-co2-left-061316.webp)
 
 **Opmerking!** Laten we het er over eens zijn dat NASA _niet_ met de data knoeit, en dat het ook geen complot heeft met alle andere onderzoekers in de wereld om allemaal op exact dezelfde manier met de data te knoeien.
 

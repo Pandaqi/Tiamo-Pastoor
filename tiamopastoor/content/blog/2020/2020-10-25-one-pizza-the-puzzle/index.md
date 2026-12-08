@@ -3,7 +3,7 @@ title: One Pizza The Puzzle!
 author: tiamopastoor
 date: 2020-10-25T16:00:20+00:00
 language: nl
-thumb: /uploads/2020/10/Namelogo-JPG_result.webp
+thumb: namelogo-jpg-result.webp
 categories:
   - Games
 
@@ -24,7 +24,7 @@ Dit is een _One Paper Game_. Elke keer als je een potje wilt spelen, hoef je sle
 
 Op dat papiertje staat een binnenstad met wegen en gebouwen. Op de website kun je op een knopje drukken om een _uniek speelbord_ te laten genereren door de computer! Zoals deze bijvoorbeeld (4 spelers, seed "NDHU", één uitbreiding aangezet):
 
-![](/uploads/2021/09/one-pizza-1_result.webp)
+![](one-pizza-1-result.webp)
 
 In dit spel stuur je pizzakoeriers over de kaart om ingrediënten op te halen en vervolgens pizza's af te leveren. De eerste speler die 10 euro verdient wint!
 
@@ -47,9 +47,9 @@ Als je bij die laatste denkt: _goh, dat is rommelig en vol_, dan ben ik dat met 
 En als je nu denkt: _maar waarom upload je dan foto's van oude proefpotjes?_ Dan is het antwoord dat alle andere foto's die ik heb van nog véél oudere potjes zijn. Zo'n spel ontwikkelt zich continu, dus meestal heb ik weinig tot geen foto's van de laatste versie.
 
 {{% image-gallery %}}
-![](/uploads/2021/09/one-pizza-4_result-scaled.webp)
-![](/uploads/2021/09/one-pizza-3_result-scaled.webp)
-![](/uploads/2021/09/one-pizza-2_result-scaled.webp)
+![](one-pizza-4-result-scaled.webp)
+![](one-pizza-3-result-scaled.webp)
+![](one-pizza-2-result-scaled.webp)
 {{% /image-gallery %}}
 
 ## Waar slaat de titel op?
@@ -101,6 +101,6 @@ Hopelijk speel jij het ook 🙂 En als je dat hebt gedaan, laat me zeker weten w
 
  [1]: https://pandaqi.com/pizza-peers
  [2]: https://pandaqi.com/one-pizza-the-puzzle
- [3]: /uploads/2021/09/one-pizza-1_result.webp
+ [3]: one-pizza-1-result.webp
  [4]: https://pandaqi.com/blog/boardgames/one-pizza-the-puzzle/devlog-one-pizza-the-puzzle
  [5]: https://pandaqi.com/blog/boardgames/one-pizza-the-puzzle/tech-devlog-one-pizza-the-puzzle

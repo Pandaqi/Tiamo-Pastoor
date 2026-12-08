@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H8-GeenAntwoorden_result.webp) 
+![](h8-geenantwoorden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ Maar het leert je niets. En dat terwijl school nou juist bedoeld zou moeten zijn
 
 Maar nee. Het was zeldzaam dat ik feedback kreeg op mijn werk (op de middelbare school), en als je ernaar vroeg, kreeg je altijd zulke onzinuitspraken terug als in de cartoon.
 
- [1]: /uploads/2021/07/H8-GeenAntwoorden.jpg
+ [1]: h8-geenantwoorden-result.webp
  [2]: /books/het-boek-tegen-school/

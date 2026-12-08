@@ -3,7 +3,7 @@ title: Wat ik leerde van 1000 levels maken
 author: tiamopastoor
 date: 2021-12-03T03:00:00+00:00
 language: nl
-thumb: roundogre_logo_wide.webp
+thumb: roundogre-logo-wide.webp
 categories:
   - Games
 

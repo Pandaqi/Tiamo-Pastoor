@@ -3,7 +3,7 @@ title: Logo Ontwerp ("Rode Panda")
 author: tiamopastoor
 date: 2019-04-14T16:00:05+00:00
 language: nl
-thumb: /uploads/2019/04/favicon.png
+thumb: favicon.webp
 categories:
   - Miscellaneous
 
@@ -41,13 +41,13 @@ Dus ik bestudeerde enkele rode pandahoofden en kwam tot de volgende conclusie: _
 
 Hun hoofd is rond, zacht, breder dan dat het hoog is, en wordt steeds wijder naar beneden toe. Kijk, deze vorm:
 
-![](logo_uitgezakte_pudding.webp)
+![](logo-uitgezakte-pudding.webp)
 
 Als je deze vorm verandert, lijkt het al snel geen rode panda meer.
 
 Toen ik deze vorm eenmaal had, gebruikte ik een truc die je bij elk ontwerp kan gebruiken: **kopieer en transformeer!**
 
-![](logo_kopieer_en_transformeer.webp)
+![](logo-kopieer-en-transformeer.webp)
 
   * Het donkerbruine deel van het hoofd is dezelfde vorm, maar dan ondersteboven. (En de punt is eraf gehaald.)
   * De ogen bestaan uit twee keer die vorm, gespiegeld op elkaar geplakt.
@@ -68,7 +68,7 @@ Het probleem van logo's is dat ze in een vierkante ruimte moeten passen. In het 
 
 Het resultaat zie je hieronder. (Merk opnieuw op dat de poten bestaan uit exact dezelfde vorm. Om eerlijk te zijn: in dit ontwerp heb ik wel héél veel gebruik gemaakt van dezelfde vorm. Normaal gesproken kan dat niet zo makkelijk.)
 
-![](logo_hoofd_plus_lichaam.webp)
+![](logo-hoofd-plus-lichaam.webp)
 
 ## Stap 3: finishing touches
 
@@ -82,7 +82,7 @@ Daarnaast heb ik enkele vormen nog een klein beetje aangepast. In eerste instant
 
 Dit is het (voorlopige) eindresultaat:
 
-![](logo_favicon.webp)
+![](logo-favicon.webp)
 
 ## Nou nou, dat ging makkelijk
 
@@ -98,7 +98,7 @@ Dus mocht je geïnteresseerd zijn in mijn andere logo ontwerpen en hun proces, l
 
 Er bestaan al héél veel logo's met rode panda's. (_Wist je dat het Firefox-logo dus een rode panda is en geen vos?_) Sterker nog, veel van deze logo's zijn echt heel mooi en goed uitgewerkt. Ik wilde niemand naäpen en iets unieks bedenken.
 
-![](logo_mood_board.webp)
+![](logo-mood-board.webp)
 
 **Opmerking 1:** De meeste logo's laten de gehele rode panda vanaf de zijkant zien óf alleen het hoofd van de voorkant. Dat gaan we dus niet doen! Misschien kan ik wel de hele panda van de voorkant laten zien. Of alleen het hoofd _vanaf de zijkant_.
 
@@ -124,7 +124,7 @@ Zo, met deze restricties kon ik aan de slag.
 
 In een artikel van enkele maanden geleden liet ik zien hoe ik een nieuwe logo ontwierp voor dit blog. In dat proces schetste ik ook enkele panda logo's.
 
-![](logos_rode_panda_1.webp)
+![](logos-rode-panda-1.webp)
 
 Vooral het vierde logo (met de kleine oogjes en de staart voor de mond) vond ik erg leuk. Het enige probleem: het gaat tegen de restricties in die ik mezelf had opgelegd. Dit logo is heel "strak" (of "modern") en maakt erg veel gebruik van witruimte ("negative space"). Als je kijkt naar mijn collage hierboven, zie je dat zo'n logo er misschien niet tussenuit zou springen, omdat het teveel lijkt op andere logo's.
 
@@ -142,9 +142,9 @@ Het idee van onderstaande schetsen is dus niet om al meteen een eindproduct te h
 
 Daarnaast gebruik ik deze methode om te leren welke elementen precies een rode panda maken. (De groene tekst in de linkerbovenhoek bevat een paar opmerkingen over "dit maakt een panda".) In één van de plaatjes zie je bijvoorbeeld een soort rare combi tussen een koala en een wolf. Dit gebeurde per ongeluk, omdat een paar subtiele veranderingen al meteen de diersoort veranderden.
 
-![](rode_pandas_voorkanten.webp)
+![](rode-pandas-voorkanten.webp)
 
-![](rode_pandas_zijkanten.webp)
+![](rode-pandas-zijkanten.webp)
 
 ## Stap 5: ??
 

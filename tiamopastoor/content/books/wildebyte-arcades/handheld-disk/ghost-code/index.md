@@ -3,7 +3,7 @@ title: Ghost Code
 author: tiamopastoor
 date: 2023-11-11
 dateReleased: 2024-05-12
-thumb: "wildebyte_ghost_code"
+thumb: "wildebyte-ghost-code.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

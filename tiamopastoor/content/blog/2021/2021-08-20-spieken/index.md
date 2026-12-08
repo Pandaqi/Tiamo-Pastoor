@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H10-SpiekenBlaadjeVol_result.webp) 
+![](h10-spiekenblaadjevol-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -15,5 +15,5 @@ Fun fact: dit is gebaseerd op iets dat ik echt heb gedaan. Tijdens bijv. een paa
 
 Daarna ben ik er heel snel mee gestopt. Enerzijds omdat ik stopte met iets geven om cijfers en überhaupt geen woord Duits kan, anderzijds omdat spieken alleen maar steeds grotere problemen geeft en je moet het gewoon niet doen.
 
- [1]: /uploads/2021/07/H10-SpiekenBlaadjeVol_result.webp
+ [1]: h10-spiekenblaadjevol-result.webp
  [2]: /books/het-boek-tegen-school/

@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Book Reviews
 
-thumb: /uploads/2021/09/ndhu-review-scythe_result.webp
+thumb: ndhu-review-scythe-result.webp
 ---
 Omdat ik zelf ooit hoop door te breken als Young Adult schrijver, volg ik redelijk veel YouTube kanalen over dit onderwerp.
 

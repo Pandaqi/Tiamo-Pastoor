@@ -1,0 +1,12 @@
+{{- $id := .Get 0 -}}
+{{- $t := partial "func/translations.html" .Page -}}
+{{- range site.Data.support.links -}}
+  {{- if eq .id $id -}}
+    <p>
+      <a href="{{ .url }}" class="striped-link support-link" rel="noopener">
+        <img class="support-icon{{ if (index . "icon-small") }} support-icon-small{{ end }}" src="{{ .icon | relURL }}" alt="{{ .alt }}" width="36" height="36" loading="lazy" decoding="async">
+        <span data-i18n="{{ .label }}">{{ index $t .label }}</span>
+      </a>
+    </p>
+  {{- end -}}
+{{- end -}}

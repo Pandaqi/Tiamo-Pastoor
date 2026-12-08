@@ -3,7 +3,7 @@ title: Ho Ho Sombrero!
 author: tiamopastoor
 date: 2021-12-27T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/12/wide_logo-1.webp
+thumb: wide-logo-1.webp
 categories:
   - Miscellaneous
 
@@ -30,7 +30,7 @@ Nou, leek mij een _geniaal_ idee, en ik besloot dus mee te doen aan de wedstrijd
 
 Dit werd uiteindelijk [Ho Ho Sombrero][1]. (Klik de link voor de officiële pagina.)
 
-![](/uploads/2021/12/screenshot_hohosombrero.png) 
+![](screenshot-hohosombrero.webp) 
 
 ## Waar komen die sombrero's vandaan?
 

@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-01-06T15:00:00+00:00
 language: nl
 layout: horizontal
-thumb: this_year_single_cover.webp
+thumb: this-year-single-cover.webp
 categories:
   - Miscellaneous
 

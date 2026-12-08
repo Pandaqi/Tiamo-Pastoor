@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-03-12
 language: en
 layout: horizontal
-thumb: "wildebyte_rulebreaker_recipes" 
+thumb: "wildebyte-rulebreaker-recipes.webp" 
 categories: ["Diary"]
 ---
 

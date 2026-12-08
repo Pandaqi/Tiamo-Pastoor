@@ -3,7 +3,7 @@ title: 'Mr. Peabody & Sherman'
 author: tiamopastoor
 date: 2021-04-04T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/03/mr-peabody-and-sherman_result.webp
+thumb: mr-peabody-and-sherman-result.webp
 categories:
   - Miscellaneous
 

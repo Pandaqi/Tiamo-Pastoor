@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2020/09/the-hate-u-give-front-nederlands_result.webp
+thumb: the-hate-u-give-front-nederlands-result.webp
 ---
 
 Ik lees vrij veel _Young Adult_ boeken. Elke keer als mijn lijst weer leeg is, zoek ik online naar nieuwe aanbevelingen, meestal in de vorm van "top 10 YA boeken die iedereen zou moeten lezen!" 

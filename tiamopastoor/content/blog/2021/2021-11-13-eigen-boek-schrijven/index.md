@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H7-EigenBoekSchrijven_result.webp) 
+![](h7-eigenboekschrijven-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ Het feit dat ik dit hele boek heb kunnen schrijven, vormgeven, illustreren, en i
 
 Dan kom je er wél.
 
- [1]: /uploads/2021/07/H7-EigenBoekSchrijven.jpg
+ [1]: h7-eigenboekschrijven-result.webp
  [2]: /books/het-boek-tegen-school/

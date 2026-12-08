@@ -3,7 +3,7 @@ title: Sixpack!
 author: tiamopastoor
 date: 2023-10-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/04/sixpack_header.webp
+thumb: sixpack-header.webp
 categories:
   - Games
 

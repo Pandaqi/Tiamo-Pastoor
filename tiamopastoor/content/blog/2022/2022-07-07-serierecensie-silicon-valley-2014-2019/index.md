@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Film Reviews
 
-thumb: /uploads/2022/01/silicon_valley_header.jpg
+thumb: silicon-valley-header.webp
 ---
 
 Ik kijk niet veel series. Ik wil graag dingen volledig zien, maar de gemiddelde TV serie heeft inmiddels _zoveel afleveringen_ dat je het na seizoen 4 wel zat bent. 

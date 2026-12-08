@@ -5,7 +5,7 @@ date: 2021-02-28T15:00:59+00:00
 language: nl
 categories:
 
-thumb: /uploads/2021/09/vierkante-ogre-1_result-1-scaled.webp
+thumb: vierkante-ogre-1_result-1-scaled.webp
 ---
 
 Mijn derde prentenboek is gearriveerd: [Vierkante Ogre!][1]

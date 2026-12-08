@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: looking_for_alaska_cover
+thumb: looking-for-alaska-cover.webp
 ---
 
 Het Grote Misschien (ook wel "_Looking for Alaska_") is het favoriete boek van mijn zusje. Althans, dat dacht ik te hebben gehoord. Als mijn zusje het zo goed vond, en ik vond mijn vorige aanvaring met _John Green_ ook waardevol (ik las onlangs _The Fault in our Stars_), dan moest dit wel een geweldig boek zijn!
@@ -69,7 +69,7 @@ Het probleem daarmee is, echter, dat het hele verhaal eromheen dus geen ene reet
 
 En, naar mijn mening, is dat niet genoeg. Terwijl ik de laatste 50% van het boek las, was ik steeds op zoek naar de oplossing van het mysterie van dat ene moment, naar de beetjes informatie die het hele verhaal zouden goedmaken. Maar ze kwamen niet. Ik had iets groots, iets interessants, iets diepgaands verwacht ... en het kwam niet.
 
-![Ik weet het, ik speel vals. Dit is een plaatje van de serie ... die ik dus niet heb gezien. Maar ik moest iets hebben om de tekst op te breken.](looking_for_alaska_series.webp)
+![Ik weet het, ik speel vals. Dit is een plaatje van de serie ... die ik dus niet heb gezien. Maar ik moest iets hebben om de tekst op te breken.](looking-for-alaska-series.webp)
 
 Is dat mijn eigen schuld? Een beetje. Het boek was redelijk "gehypet" voordat ik begon met lezen en ik ben persoonlijk een fan van grote mysteries en plot twists. Maar voor een deel is het ook de schuld van het boek. Het is net té lang om zo weinig te laten gebeuren, maar net té kort en simpel om het thema echt goed te onderzoeken.
 

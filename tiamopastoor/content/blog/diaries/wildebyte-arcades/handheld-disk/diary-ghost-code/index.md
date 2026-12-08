@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-05-12
 language: en
 layout: horizontal
-thumb: "wildebyte_ghost_code" 
+thumb: "wildebyte-ghost-code.webp" 
 categories: ["Diary"]
 ---
 

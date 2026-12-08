@@ -7,9 +7,9 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H4-Clickbait_result.webp) 
+![](h4-clickbait-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
- [1]: /uploads/2021/07/H4-Clickbait.jpg
+ [1]: h4-clickbait-result.webp
  [2]: /books/het-boek-tegen-school/

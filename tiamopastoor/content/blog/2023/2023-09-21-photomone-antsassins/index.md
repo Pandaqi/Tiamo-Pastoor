@@ -3,7 +3,7 @@ title: 'Photomone: Antsassins'
 author: tiamopastoor
 date: 2023-09-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/09/photomone_antsassins_header.webp
+thumb: photomone-antsassins-header.webp
 categories:
   - Games
 

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H6-CaviaOverleden_result.webp) 
+![](h6-caviaoverleden-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -19,5 +19,5 @@ Een getalletje net onder de 5,5 zou niet je hele dag moeten verpesten en stress 
 
 Fun fact: ik had moeite een dode cavia te tekenen. Dit was mijn beste poging.
 
- [1]: /uploads/2021/07/H6-CaviaOverleden.jpg
+ [1]: h6-caviaoverleden-result.webp
  [2]: /books/het-boek-tegen-school/

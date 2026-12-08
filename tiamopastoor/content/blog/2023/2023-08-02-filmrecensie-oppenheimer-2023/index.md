@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2023/08/oppenheimer-movie-poster-1.webp
+thumb: oppenheimer-movie-poster-1.webp
 ---
 
 De wonderen zijn de wereld nog niet uit: ik heb eens een film in de bioscoop gezien! Ik ben al langer fan van Christopher Nolans werk, net als de rest van mijn gezin. Ook ben ik altijd geïnteresseerd in films met een grote (wetenschappelijke) uitvinding aan de grondslag, aangezien ik een rare combinatie ben van een wetenschapper en een kunstenaar.

@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](glow_in_the_shark.webp)
+![](glow-in-the-shark.webp)

@@ -3,7 +3,7 @@ title: 'Serierecensie: His Dark Materials'
 author: tiamopastoor
 date: 2023-11-27T15:00:00+00:00
 language: nl
-thumb: his_dark_materials_header.webp
+thumb: his-dark-materials-header.webp
 categories:
   - Reviews
   - Film Reviews

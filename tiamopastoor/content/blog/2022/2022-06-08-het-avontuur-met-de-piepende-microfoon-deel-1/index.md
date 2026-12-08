@@ -6,13 +6,13 @@ language: nl
 enclosure:
   - |
     |
-        /uploads/2022/05/1.-HighBeepTone-mp3.mp3
+        1-highbeeptone-mp3.mp3
         55541
         audio/mpeg
         
   - |
     |
-        /uploads/2022/05/2.-Guitar-NewMic-mp3-1.mp3
+        2-guitar-newmic-mp3-1.mp3
         194933
         audio/mpeg
         
@@ -32,7 +32,7 @@ In deze paar artikelen hoop ik je zowel te vermaken (met voornamelijk mijn eigen
 
 Ik heb een kleine studio in mijn slaapkamer gebouwd. Met hulp van verhuisdozen, dekens, doeken, en meer, heb ik het _redelijk_ geluidsdicht en professioneel gekregen.
 
-![Ik was voor het onderzoek druk bezig met allerlei apparatuur verschuiven en anders instellen, dit is meestal niet hoe het eruitziet als ik opneem. Merk bijvoorbeeld op dat geen van de microfoons is aangesloten :p](/uploads/2022/05/IMG_20220523_092929_788.webp)
+![Ik was voor het onderzoek druk bezig met allerlei apparatuur verschuiven en anders instellen, dit is meestal niet hoe het eruitziet als ik opneem. Merk bijvoorbeeld op dat geen van de microfoons is aangesloten :p](img-20220523-092929-788.webp)
 
 Maar ik voelde altijd dat er iets niet helemaal klopte. Als ik in dat hokje ging zitten, zong ik constant nét de verkeerde noot, alsof ik mezelf niet goed hoorde. Als ik mijn opnames luisterde op mijn dure speakers in die studio---bedoeld om precies te horen wat je doet en een professioneel geluid te krijgen---klonk het compleet anders dan elk ander apparaat ... maar niet perse beter.
 
@@ -49,9 +49,9 @@ Hieronder twee opnames waarop je de piep goed kan horen. (Ruis hoor je vooral al
 
 De microfoon in kwestie is de Lewitt LCT 140 Air.
 
-{{% audio src="/uploads/2022/05/1.-HighBeepTone-mp3.mp3" alt="Compleet stille kamer, 60% van volledige volume." %}}
+{{% audio src="1-highbeeptone-mp3.mp3" alt="Compleet stille kamer, 60% van volledige volume." %}}
 
-{{% audio src="/uploads/2022/05/2.-Guitar-NewMic-mp3-1.mp3" alt="Een van de eerste testopnames die ik maakte toen ik de microfoon kreeg, 50% volume, een beetje improviseren op Spaanse gitaar." %}}
+{{% audio src="2-guitar-newmic-mp3-1.mp3" alt="Een van de eerste testopnames die ik maakte toen ik de microfoon kreeg, 50% volume, een beetje improviseren op Spaanse gitaar." %}}
 
 Een andere microfoon op precies dezelfde plek was compleet stil. Deze opnames zijn nog niet eens zo erg: het volume staat maar half open, de microfoon staat in mijn geluidsdichte hokje dat echt behoorlijk goed werkt.
 

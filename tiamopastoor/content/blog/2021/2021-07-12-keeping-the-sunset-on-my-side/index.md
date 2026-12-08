@@ -3,7 +3,7 @@ title: Keeping the Sunset on my Side
 author: tiamopastoor
 date: 2021-07-12T14:00:00+00:00
 language: nl
-thumb: /uploads/2021/07/keeping_the_sunset_cover_result.webp
+thumb: keeping-the-sunset-cover-result.webp
 categories:
   - Miscellaneous
 

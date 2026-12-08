@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2020/12/farseer-trilogy_result.webp
+thumb: farseer-trilogy-result.webp
 ---
 
 Al jarenlang zie ik de _Trilogie van de Zieners_ (ook wel _Farseer Trilogy_ in het Engels) voorbijkomen op elk forum waar men fantasyboeken aanbeveelt.

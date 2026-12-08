@@ -4,7 +4,7 @@
 	{{ $title := .Title }}
 	{{ $context := . }}
 	{{ $content := .Content }}
-	<main>
+	<main id="main">
 		<div class="center-container">
 			<div class="double-view {{ $layout_type }} layout-reversed single-post">
 				<!-- Thumbnail -->
@@ -17,7 +17,7 @@
 							{{ partial "metadata.html" (dict "context" $context) }}
 						</div>
 						{{ partial "toc.html" . }}
-						<div class="article-content">
+						<div class="article-content" data-pagefind-body>
 							{{ $content }}
 						</div>
 					</article>

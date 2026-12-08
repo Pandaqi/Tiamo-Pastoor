@@ -63,7 +63,7 @@ Oftewel, in de natuurkunde hebben ze een bepaald kanspercentage wat ze zien als 
 
 Hetzelfde zou je kunnen toepassen op de data omtrent klimaatverandering. De afgelopen jaren zijn extreme weersomstandigheden extremer geworden, en vaker voorgekomen. Dit is een feit. De trend gaat omhoog en lijkt vooralsnog niet te stoppen. Hier weer een mooie grafiek voor de precieze nummers:
 
-![Natuurrampen en hun oorzaak](/uploads/2018/02/Natural-disasters-by-cause_result.webp)
+![Natuurrampen en hun oorzaak](natural-disasters-by-cause-result.webp)
 
 Dit ziet er natuurlijk niet goed uit. Van 1980 tot nu is het aantal globale natuurrampen meer dan verdrievoudigd. De kans dat dit toevallig gebeurd is erg klein. Het getal fluctueert natuurlijk, maar dit laat zien dat het aantal natuurrampen al enkele decennia sterk stijgt.
 

@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2020/08/Cards-Against-Humanity_result.webp
+thumb: cards-against-humanity-result.webp
 ---
 
 Dit is geen spelrecensie, zoals ik die normaal gesproken schrijf.

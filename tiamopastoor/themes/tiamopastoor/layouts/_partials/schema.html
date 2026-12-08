@@ -1,0 +1,102 @@
+{{- $language := partial "func/get-text-language.html" . -}}
+{{- $base := site.BaseURL -}}
+{{- $image := "" -}}
+{{- if or .Params.thumb (and .IsPage (in (slice "blog" "books") .Type)) -}}
+  {{- $image = partial "func/get-thumbnail-url.html" . -}}
+  {{- with $image }}{{ $image = . | absURL }}{{ end -}}
+{{- end -}}
+{{- if not $image -}}
+  {{- with site.Params.defaultImage -}}
+    {{- $image = . | absURL -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $person := dict "@type" "Person" "name" site.Params.author "url" $base -}}
+{{- with site.Params.sameAs -}}
+  {{- $person = merge $person (dict "sameAs" .) -}}
+{{- end -}}
+
+{{- $schema := dict -}}
+{{- if .IsHome -}}
+  {{- $schema = dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "name" site.Title
+    "url" $base
+    "description" site.Params.description
+    "inLanguage" $language
+    "publisher" $person
+  -}}
+  {{- if eq (partial "func/search-enabled.html" .) "true" -}}
+    {{- $schema = merge $schema (dict "potentialAction" (dict
+      "@type" "SearchAction"
+      "target" (printf "%ssearch/?q={search_term_string}" $base)
+      "query-input" "required name=search_term_string"
+    )) -}}
+  {{- end -}}
+{{- else if eq .Type "books" -}}
+  {{- $schema = dict
+    "@context" "https://schema.org"
+    "@type" "Book"
+    "name" .Title
+    "url" .Permalink
+    "description" (partial "func/get-description.html" .)
+    "inLanguage" $language
+    "author" $person
+  -}}
+  {{- with $image -}}
+    {{- $schema = merge $schema (dict "image" .) -}}
+  {{- end -}}
+  {{- with .Params.dateReleased -}}
+    {{- $schema = merge $schema (dict "datePublished" (time.Format "2006-01-02" (time.AsTime .))) -}}
+  {{- end -}}
+  {{- with .Params.pages -}}
+    {{- $number := int . -}}
+    {{- if gt $number 0 -}}
+      {{- $schema = merge $schema (dict "numberOfPages" $number) -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if and .IsPage (ne .Type "info") -}}
+  {{- $schema = dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" (partial "func/get-description.html" .)
+    "url" .Permalink
+    "datePublished" (.Date.Format "2006-01-02")
+    "dateModified" (.Lastmod.Format "2006-01-02")
+    "inLanguage" $language
+    "author" $person
+    "publisher" $person
+    "wordCount" (countwords .Content)
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+  -}}
+  {{- with $image -}}
+    {{- $schema = merge $schema (dict "image" .) -}}
+  {{- end -}}
+{{- else -}}
+  {{- $schema = dict
+    "@context" "https://schema.org"
+    "@type" "CollectionPage"
+    "name" .Title
+    "url" .Permalink
+    "description" (partial "func/get-description.html" .)
+    "inLanguage" $language
+  -}}
+{{- end -}}
+
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+
+{{- if and (not .IsHome) (ne .Kind "404") -}}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" $base) -}}
+  {{- $position := 2 -}}
+  {{- if .IsPage -}}
+    {{- with .CurrentSection -}}
+      {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+      {{- $position = add $position 1 -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+  {{- $breadcrumbs := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
+  <script type="application/ld+json">{{ $breadcrumbs | jsonify | safeJS }}</script>
+{{- end -}}

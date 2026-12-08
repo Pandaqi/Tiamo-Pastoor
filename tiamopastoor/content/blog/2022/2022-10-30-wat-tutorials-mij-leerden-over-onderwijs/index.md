@@ -152,11 +152,11 @@ Hieronder zie je hoe dit is toegepast.
 
 Als het level opent, zie je deze "kaarten" op het scherm: dit is de achterkant.
 
-![](/uploads/2022/08/tourists_tutorial_1.webp) 
+![](tourists-tutorial-1.webp) 
 
 Klik op een knopje om de volgende kaart te onthullen: hij draait om en onthult de voorkant, waarop het stukje informatie staat.
 
-![](/uploads/2022/08/tourists_tutorial_2.webp) 
+![](tourists-tutorial-2.webp) 
 
 En als alles is onthuld? Dan begint het level.
 

@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2025-05-12
 language: en
 layout: horizontal
-thumb: "wildebyte_no_dinosaurs_here" 
+thumb: "wildebyte-no-dinosaurs-here.webp" 
 categories: ["Diary"]
 ---
 

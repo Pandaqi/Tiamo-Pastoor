@@ -1,0 +1,113 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+// Basic formatting for all special blocks
+.remark, .example, .review-blurb, .review-rating, .update {
+	padding: $s-8;
+	margin-bottom: $s-14;
+    margin-top: $s-14;
+	border-radius: $radius-l;
+
+	p:first-child {
+		display: inline;
+	}
+
+	p:last-child {
+		margin-bottom: 0;
+	}
+
+	&::before {
+		display: inline-block;
+		font-family: $font-heading;
+		font-style: normal;
+		font-weight: 900;
+		margin-right: $s-6;
+	}
+}
+
+// Examples
+.example {
+	color: var(--def-near-black);
+	background-color: var(--def-near-white);
+}
+
+.example::before {
+	content: "Example |";
+}
+
+// Remarks
+.remark {
+	background-color: var(--color-buttons-background);
+	color: var(--color-buttons-foreground);
+
+	font-style: italic;
+	em { font-style: normal; }
+}
+
+.remark::before {
+	content: "Remark |";
+}
+
+// Updates
+.update {
+	background-color: var(--color-banners-background);
+	color: var(--color-banners-foreground);
+}
+
+.update::before {
+	content: "Update |";
+}
+
+// Blockquotes / Indented
+.indented, blockquote {
+	margin-left: $s-19;
+	padding-left: $s-8;
+	border-left: $border-strong solid var(--color-banners-foreground);
+}
+
+// Reviews
+.review-rating, .review-blurb {
+	clear: both;
+	text-align: center;
+	margin-top: $s-9;
+	margin-bottom: $s-9;
+
+	background-color: var(--color-tags-midground);
+	color: var(--def-review-color);
+}
+
+.review-blurb::before {
+	content: "My Review |";
+}
+
+.review-rating {
+	font-size: 2em;
+	border-radius: $radius-s;
+	@media all and (max-width: $width-tiny) {
+		font-size: 1em;
+	}
+}
+
+.review-blurb {
+	font-style: italic;
+	em { font-style: normal; }
+}
+
+// if right after one another, push close together
+.review-rating + .review-blurb {
+	margin-top: -$s-9;
+}
+
+.not-found-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: $s-9;
+	margin-top: $s-18;
+
+	a {
+		flex: 1 1 7em;
+		width: auto;
+		margin: 0;
+	}
+}

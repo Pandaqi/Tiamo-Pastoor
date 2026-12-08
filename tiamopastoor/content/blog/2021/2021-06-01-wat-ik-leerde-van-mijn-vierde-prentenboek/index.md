@@ -5,7 +5,7 @@ date: 2021-06-01T14:00:00+00:00
 language: nl
 categories:
 
-thumb: /uploads/2021/05/OmslagSingle_Verkleind_result.webp
+thumb: OmslagSingle_Verkleind_result.webp
 ---
 
 Onlangs publiceerde ik mijn prentenboek [Het Rijk van Wondersteboven][1]!
@@ -30,7 +30,7 @@ Waarom? Nou, computers gebruiken een standaard algoritme om plaatjes te vergrote
 
 Maar bij pixel art willen we dat niet. We willen dat het blijft zoals het is, niet dat de vierkanten ineens van kleur veranderen, of rechthoeken worden.
 
-![](/uploads/2021/05/DevlogVoorbeelden_Verkleind_result.webp) 
+![](devlogvoorbeelden-verkleind-result.webp) 
 
 Oftewel, **stap 0: maak je plaatje in een pixel art programma.** Niet alleen is dat _handiger_ (want je hebt alle juiste tools en instellingen), het is dus ook _sneller en foutlozer_ (want die gaan je plaatjes nooit wazig maken, bijv.)
 
@@ -167,4 +167,4 @@ Tot het volgende prentenboek,
 Tiamo
 
  [1]: /books/rijk-van-wondersteboven
- [2]: /uploads/2021/05/DevlogVoorbeelden_Verkleind_result.webp
+ [2]: devlogvoorbeelden-verkleind-result.webp

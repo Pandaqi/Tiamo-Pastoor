@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2023/01/see-how-they-run-1.webp
+thumb: see-how-they-run-1.webp
 ---
 
 Deze film verwarde mij. Daarom zal deze recensie kort zijn. Het is niet eens echt een recensie: het is meer mijn korte gedachte over deze film. Het heeft **geen spoilers.**

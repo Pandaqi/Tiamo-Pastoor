@@ -6,7 +6,7 @@ language: nl
 categories:
   - Cartoons
 
-thumb: /uploads/2021/07/H0-Uurloon_result.webp
+thumb: h0-uurloon-result.webp
 ---
 
 Deze cartoon komt uit [Het Boek Tegen School](/books/het-boek-tegen-school/)!

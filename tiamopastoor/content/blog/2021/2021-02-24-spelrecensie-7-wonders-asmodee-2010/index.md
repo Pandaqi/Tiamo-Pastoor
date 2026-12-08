@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2021/09/7-wonders-1_result.webp
+thumb: 7-wonders-1-result.webp
 ---
 
 Enkele jaren geleden kreeg ik van mijn vrienden, voor mijn verjaardag, het spel 7 Wonders in de originele versie.
@@ -41,7 +41,7 @@ Dus als je de vernieuwde versie kan vinden, die dit probleem grotendeels oplost,
 
 (Het feit dat ze al die jaren later dit herontwerp hebben gemaakt, met precies de veranderingen die ik aanstip, geeft aan dat ze zelf ook wel wisten hoe de vork in de steel zat. Kijk zelf maar naar de verschillen tussen de plaatjes boven en hieronder.)
 
-![](/uploads/2021/09/7-wonders-2_result.webp) 
+![](7-wonders-2-result.webp) 
 
 Dit spel is ideaal voor:
 
@@ -85,7 +85,7 @@ Met lagere spelersaantallen komt dezelfde set kaarten _meerdere keren_ langs jou
 
 Als je dit combineert, krijg je een spel met hele snelle beurten, die je _altijd_ iets opleveren (een nieuwe kaart die altijd meer punten, meer geld, of iets dergelijks geeft), maar ook _altijd_ een moeilijke keuze zijn.
 
-![](/uploads/2021/09/7-wonders-3_result.webp)
+![](7-wonders-3-result.webp)
 
 Dikwijls denk ik tijdens het spel "aaaah nee ik had twee beurten geleden dus wél die blauwe kaart moeten pakken" of "aaah nee ik heb _twee_ kaarten die goed zijn, maar welke ik ook kies, mijn linkerbuurman kaapt sowieso die andere voor mijn neus weg". Het spel is dynamisch, elke keuze is interessant, en je keuzes aan het _begin_ van het spel hebben véél invloed richting het _einde_ van het spel.
 
@@ -133,7 +133,7 @@ Het lijkt alsof overal een beetje een grijzig, donker filter overheen is gehaald
 
 Wederom, ongelofelijk jammer. De nieuwe versie doet het al veel beter. Ik denk dat een compleet ander thema, of een compleet andere _art style_, meer wonderen had verricht.
 
-![](/uploads/2021/09/7-wonders-4_result.webp) 
+![](7-wonders-4-result.webp) 
 
 Bovendien is alles erg _klein_. Gratis gebouwen, benodigde grondstoffen, allemaal niet lekker leesbaar. Makkelijk te missen.
 

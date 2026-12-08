@@ -1,0 +1,154 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+.entry-metadata {
+	padding-left: $s-14;
+	padding-right: $s-14;
+	margin-bottom: $s-14;
+	margin-top: 0.725em;
+	gap: $s-6;
+
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+
+	font-style: italic;
+	line-height: 0.9em;
+
+	a, span {
+		opacity: $opacity-metadata;
+	}
+
+	a {
+		text-decoration: underline;
+		text-decoration-thickness: $border-link;
+		transition: color $duration-base, opacity $duration-base;
+		&:hover {
+			opacity: 1.0;
+			color: var(--def-near-black);
+		}
+	}
+}
+
+.single-post {
+	.entry-metadata {
+		justify-content: center;
+	}
+}
+
+.entry-icon {
+	background-image: url(metadata-icons.webp);
+	width: $size-header-icon;
+	height: $size-header-icon;
+	display: inline-block;
+	background-size: cover;
+	margin-right: $s-2;
+}
+
+.entry-icon-date {
+	background-position-x: 0px;
+}
+
+.entry-icon-reading-time {
+	background-position-x: -20px;
+}
+
+.entry-icon-category {
+	background-position-x: -40px;
+}
+
+.entry-icon-comments {
+	background-position-x: -80px;
+}
+
+.entry-icon-parent {
+	background-position-x: -120px;
+}
+
+// banner links (for tags, metadata, ...)
+.banner-link {
+	text-decoration: none;
+	margin-left: $s-14;
+	margin-right: $s-14;
+	margin-top: $s-6;
+	margin-bottom: $s-6;
+
+	display: inline-block;
+
+	border-style: solid;
+
+	border-image-slice: 5 35 5 35 fill;
+	border-image-width: $s-14;
+	border-image-outset: $s-14;
+	border-image-repeat: stretch stretch;
+
+	transition: filter $duration-base, transform $duration-base, rotate $duration-base;
+
+	color: var(--color-tags-foreground);
+	border-image-source: var(--img-tag);
+}
+
+a.banner-link, button.banner-link {
+	&:hover {
+		filter: drop-shadow($shadow-button-hover) hue-rotate(180deg);
+		transform: scale($scale-banner-hover);
+	}
+}
+
+.banner-link-wide {
+	width: 100%;
+	text-align: center;
+	font-family: $font-heading;
+	font-size: $s-15;
+	padding-top: $s-6;
+	padding-bottom: $s-6;
+}
+
+.banner-link-wide-container {
+	padding-right: $s-19;
+}
+
+.banner-link-small-container {
+	font-size: $s-11;
+}
+
+// striped links (for custom buttons)
+.striped-link {
+	width: 100%;
+	display: block;
+	text-align: center;
+
+	background-color: var(--color-buttons-background);
+	border: $border-button solid var(--color-buttons-foreground);
+
+	background-image: url(read-more-bg-image.webp);
+	font-family: $font-heading;
+	font-size: 1em;
+	cursor: pointer;
+	transition: transform $duration-base, filter $duration-base, background-position $duration-base, scale $duration-base;
+	margin-top: $s-5;
+
+	padding: $s-5;
+	font-weight: normal;
+	font-variant: none;
+
+	&:hover {
+		transform: scale($scale-link-hover);
+		background-position-x: 100px;
+		filter: hue-rotate(60deg) drop-shadow($shadow-button-hover);
+		border-color: transparent;
+		font-weight: normal;
+	}
+
+	span {
+		color: var(--color-buttons-foreground);
+		background-color: var(--color-buttons-background);
+		border-radius: $s-8;
+		padding: $s-5;
+		margin: $s-5;
+		display: inline-block;
+		font-family: $font-heading;
+	}
+}

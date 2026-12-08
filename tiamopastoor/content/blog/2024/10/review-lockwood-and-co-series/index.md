@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-10-10
 language: en
 categories: ["Reviews", "Book Reviews", "Series Reviews"]
-thumb: lockwood_and_co.webp
+thumb: lockwood-and-co.webp
 layout: "horizontal"
 ---
 

@@ -1,0 +1,102 @@
+@use "../tokens/tokens" as *;
+@use "../utilities/mixins" as *;
+
+.book-progress {
+    @include flex-center();
+	gap: $s-14;
+	padding: $s-9;
+	font-family: $font-heading;
+
+	text-decoration: none;
+    border-radius: $radius-xl;
+	transition: transform $duration-base, filter $duration-base;
+
+	&:hover {
+		transform: scale($scale-image-hover);
+		filter: brightness($brightness-button-hover);
+	}
+
+	background-color: var(--def-transparent-container);
+
+	@media all and (max-width: $width-small)
+	{
+		flex-wrap: wrap;
+	}
+}
+
+progress {
+	width: 100%;
+	border-radius: $radius-xs; 
+	height: $size-progress-height;
+	box-shadow: $shadow-progress;
+
+	&::-webkit-progress-bar {
+		background-color: var(--color-progress-background);
+		border-radius: $radius-xs;
+	}
+	
+	&::-webkit-progress-value {
+		background-color: var(--color-progress-foreground);
+		border-radius: $radius-xs;
+	}
+
+	&::-moz-progress-bar {
+		background-color: var(--color-progress-background);
+		border-radius: $radius-xs;
+	}
+
+	&::-moz-progress-value {
+		background-color: var(--color-progress-foreground);
+		border-radius: $radius-xs;
+	}
+}
+
+.word-counts-container {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	align-content: center;
+	width: 100%;
+	justify-content: space-between;
+
+	@media all and (max-width: $width-small)
+	{
+		flex-wrap: wrap;
+
+		.word-count-heading {
+			width: 100%;
+			text-align: center;
+		}
+	}
+
+	.word-count-heading {
+		font-family: $font-heading;
+	}
+
+	.word-count-number {
+		font-size: 2.25em;
+		line-height: $line-height-flat;
+		text-align: center;
+		display: block;
+	}
+
+	.word-count-label {
+		font-style: italic;
+		text-align: center;
+		display: block;
+	}
+}
+
+.book-progress-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: $s-9;
+
+	.book-progress {
+		width: 100%;
+	}
+}
+
+.progress-in-blurb {
+	margin-top: $s-18;
+}

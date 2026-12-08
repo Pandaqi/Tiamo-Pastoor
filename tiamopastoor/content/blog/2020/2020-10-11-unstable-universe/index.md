@@ -3,7 +3,7 @@ title: Unstable Universe
 author: tiamopastoor
 date: 2020-10-11T12:50:34+00:00
 language: nl
-thumb: /uploads/2020/10/namelogo-smaller_result.webp
+thumb: namelogo-smaller-result.webp
 categories:
   - Games
 
@@ -20,7 +20,7 @@ Op de officiële pagina staat een kort GIFje dat eigenlijk het hele spel uitlegt
 
 Dit is een plaatje van het speelbord aan het einde van een potje:
 
-![](/uploads/2021/09/unstable-universe-1_result.webp)
+![](unstable-universe-1-result.webp)
 
 (Drie spelers, duurde drie kwartier inclusief uitleg. Eentje wilde perse een schaap als icoontje tekenen, de andere vond de Puppy zo leuk dat ze hem uit het bord heeft geknipt na afloop, zoals je in de linkerbovenhoek kan zien. Ik had uiteindelijk gewonnen, maar de schaapspeler had nog maar één beurt nodig, en dan had zij gewonnen. Uit frustratie heeft ze daarom maar pijlen getekend en gedaan alsof ze stiekem toch heeft gewonnen :p)
 
@@ -31,7 +31,7 @@ Vul op de website een woord in en druk op de knop om een _uniek speelbord_ te ge
 
 Dit is bijvoorbeeld het bord dat je krijgt met "NDHU" (afkorting voor _Niet Dat Het Uitmaakt_.)
 
-![](/uploads/2021/09/unstable-universe-2_result.webp)
+![](unstable-universe-2-result.webp)
 
 Dit is een samenvatting van bijna alle regels:
 
@@ -68,7 +68,7 @@ Als je (in het Engels) wilt lezen over het ontwikkelingsproces, verwijs ik je na
 
  [1]: /blog/2020/2020-03-17-one-paper-games/
  [2]: https://pandaqi.com/unstable-universe
- [3]: /uploads/2021/09/unstable-universe-1_result-scaled.webp
- [4]: /uploads/2021/09/unstable-universe-2_result.webp
+ [3]: unstable-universe-1-result.webp
+ [4]: unstable-universe-2-result.webp
  [5]: https://pandaqi.com/blog/boardgames/unstable-universe/devlog-unstable-universe
  [6]: https://pandaqi.com/blog/boardgames/unstable-universe/tech-devlog-unstable-universe

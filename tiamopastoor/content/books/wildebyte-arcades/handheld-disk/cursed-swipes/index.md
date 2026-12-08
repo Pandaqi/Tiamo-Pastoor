@@ -3,7 +3,7 @@ title: Cursed Swipes
 author: tiamopastoor
 date: 2024-01-16
 dateReleased: 2025-02-12
-thumb: "wildebyte_cursed_swipes"
+thumb: "wildebyte-cursed-swipes.webp"
 
 progress: 100
 phase: "finished"

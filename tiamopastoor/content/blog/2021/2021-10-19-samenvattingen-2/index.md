@@ -13,17 +13,17 @@ Deze cartoons komen uit [Het Boek Tegen School][1]!
 
 ### Economie
 
-![](/uploads/2021/07/H11-Samenvatting-Economie_result.webp) 
+![](h11-samenvatting-economie-result.webp) 
 
 ### Gym
 
-![](/uploads/2021/07/H11-Samenvatting-Gym_result.webp) 
+![](h11-samenvatting-gym-result.webp) 
 
 ### Levensbeschouwing
 
-![](/uploads/2021/07/H11-Samenvatting-Levensbeschouwing_result.webp)
+![](h11-samenvatting-levensbeschouwing-result.webp)
 
  [1]: /books/het-boek-tegen-school/
- [2]: /uploads/2021/07/H11-Samenvatting-Economie.jpg
- [3]: /uploads/2021/07/H11-Samenvatting-Gym.jpg
- [4]: /uploads/2021/07/H11-Samenvatting-Levensbeschouwing.jpg
+ [2]: h11-samenvatting-economie-result.webp
+ [3]: h11-samenvatting-gym-result.webp
+ [4]: h11-samenvatting-levensbeschouwing-result.webp

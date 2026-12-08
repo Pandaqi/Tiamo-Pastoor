@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2020/08/frozen_teaser_result.webp
+thumb: frozen-teaser-result.webp
 ---
 
 Onlangs schreef ik mijn recensie van de twee Frozen films => [Filmrecensie: Frozen 1 & 2 (Deel 1)][1]

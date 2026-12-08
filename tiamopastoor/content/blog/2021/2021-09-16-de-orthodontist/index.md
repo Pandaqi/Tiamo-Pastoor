@@ -7,11 +7,11 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H2-Ortho_result.webp) 
+![](h2-ortho-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
 Fun fact: Ik wilde experimenteren met iets andere stijlen. (Zoals wit op zwart. Meer computer-achtige effecten zoals het gloeiende licht. Twee horizontale frames onder elkaar.) Toen besloot ik dat te gebruiken om toch even mijn hekel te uiten aan de horrorshow die "de orthodontist" heet.
 
- [1]: /uploads/2021/07/H2-Ortho_result.webp
+ [1]: h2-ortho-result.webp
  [2]: /books/het-boek-tegen-school/

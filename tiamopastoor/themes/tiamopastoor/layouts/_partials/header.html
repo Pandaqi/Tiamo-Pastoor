@@ -1,14 +1,53 @@
+{{- $t := partial "func/translations.html" . -}}
+{{- $features := site.Params.features -}}
+{{- $language := partial "func/get-text-language.html" . -}}
+{{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
+{{- $latest_book := "" -}}
+{{- with where site.RegularPages "Type" "==" "books" -}}
+	{{- $latest_book = index . 0 -}}
+{{- end -}}
+{{- $latest_article := "" -}}
+{{- with where site.RegularPages "Type" "==" "blog" -}}
+	{{- $latest_article = index . 0 -}}
+{{- end -}}
 <header>
 	<div class="menu-container">
-		<nav class="menu">
+		<nav class="menu" aria-label="{{ index $t "nav.label" }}" data-i18n-aria-label="nav.label">
 			<ul class="no-bullets flex-list">
-				<li class="priority-1"><a href="/books">Books</a></li>
-				<li class="priority-2"><a href="/blog">Blog</a></li>
-				<li class="priority-3"><a href="/info/about/">About</a></li>
-				<li class="center-logo-faker"><a href="/" class="center-logo-fake" aria-label="Link back to Homepage" title="Go back to homepage"></a></li>
-				<li class="priority-1"><button class="gotoBottomButton">Go to Menu</button></li>
-				<li class="priority-2"><a href="/books/the-saga-of-life/">Saga of Life</a></li>
-				<li class="priority-3"><a href="/series/wildebyte-arcades/">Wildebyte</a></li>
+				<li class="priority-1"><a href="/books" data-i18n="nav.books">{{ index $t "nav.books" }}</a></li>
+				<li class="priority-2"><a href="/blog" data-i18n="nav.blog">{{ index $t "nav.blog" }}</a></li>
+				{{- if $search_enabled }}
+				<li class="priority-3"><a href="/search/" data-i18n="nav.search">{{ index $t "nav.search" }}</a></li>
+				{{- else }}
+				<li class="priority-3"><a href="/info/about/" data-i18n="nav.about">{{ index $t "nav.about" }}</a></li>
+				{{- end }}
+				<li class="center-logo-faker"><a href="/" class="center-logo-fake" aria-label="{{ index $t "nav.home" }}" data-i18n-aria-label="nav.home" title="{{ index $t "nav.home" }}"></a></li>
+				<li class="priority-1">
+					<details class="menu-dropdown" data-menu-dropdown>
+						<summary class="menu-dropdown-toggle" data-i18n="nav.menu">{{ index $t "nav.menu" }}</summary>
+						<ul class="no-bullets menu-dropdown-list">
+							{{- if $search_enabled }}
+							<li><a href="/search/" data-i18n="nav.search">{{ index $t "nav.search" }}</a></li>
+							{{- end }}
+							{{- if ne $features.languageSwitcher false }}
+							<li><button type="button" data-language-cycle><span data-language-label>{{ index $t "footer.language" }}: {{ index $t (printf "lang.%s" $language) }}</span></button></li>
+							{{- end }}
+							{{- if ne $features.themeSwitcher false }}
+							<li><button type="button" data-theme-toggle><span data-theme-label data-i18n="footer.themeLight">{{ index $t "footer.themeLight" }}</span></button></li>
+							{{- end }}
+							<li><a href="/info/about/" data-i18n="nav.about">{{ index $t "nav.about" }}</a></li>
+							{{- with $latest_book }}
+							<li><a href="{{ .RelPermalink }}" data-i18n="nav.latestBook">{{ index $t "nav.latestBook" }}</a></li>
+							{{- end }}
+							{{- with $latest_article }}
+							<li><a href="{{ .RelPermalink }}" data-i18n="nav.latestArticle">{{ index $t "nav.latestArticle" }}</a></li>
+							{{- end }}
+							<li><button type="button" class="gotoBottomButton" data-i18n="nav.goToBottom">{{ index $t "nav.goToBottom" }}</button></li>
+						</ul>
+					</details>
+				</li>
+				<li class="priority-2"><a href="/books/the-saga-of-life/" data-i18n="nav.saga">{{ index $t "nav.saga" }}</a></li>
+				<li class="priority-3"><a href="/series/wildebyte-arcades/" data-i18n="nav.wildebyte">{{ index $t "nav.wildebyte" }}</a></li>
 			</ul>
 		</nav>
 	</div>

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H0-ZinlozeFeitjes_result.webp) 
+![](h0-zinlozefeitjes-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ En ja, sommige lijnen zijn zwart, en andere donkergrijs. Dat was ook een beginne
 
 _Maar waarom heb je deze fout(en) dan niet opgelost?_ Tja, dat heeft te maken met de boodschap en inhoud van het boek! Daarvoor moet je op z'n minst het eerste hoofdstuk lezen.
 
- [1]: /uploads/2021/07/H0-ZinlozeFeitjes_result.webp
+ [1]: h0-zinlozefeitjes-result.webp
  [2]: /books/het-boek-tegen-school/

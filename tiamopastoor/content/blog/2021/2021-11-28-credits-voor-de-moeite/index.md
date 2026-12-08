@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H6-Credits_result.webp) 
+![](h6-credits-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ Dus nee, je moet niet plannen om strak X uur te leren, of "zoveel mogelijk" te l
 
 Nou, dat is dus wat er in dat boek staat: pagina's vol met allerlei trucjes, inzichten, en voorbeelden om het schoolsysteem te omzeilen!
 
- [1]: /uploads/2021/07/H6-Credits.jpg
+ [1]: h6-credits-result.webp
  [2]: /books/het-boek-tegen-school/

@@ -7,4 +7,4 @@ categories:
   - Cartoons
 ---
 
-![](henk_de_tijdreiziger_1.webp)
+![](henk-de-tijdreiziger-1.webp)

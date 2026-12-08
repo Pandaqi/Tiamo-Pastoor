@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2023/04/they-both-die-at-the-end-cover-1.webp
+thumb: they-both-die-at-the-end-cover-1.webp
 ---
 
 Dit boek was eigenlijk een tussendoortje. Ik had meerdere keren ervan gehoord, en de titel is natuurlijk sowieso geweldig, dus ik besloot hem snel te lezen tussen dikke fantasyboeken door. 

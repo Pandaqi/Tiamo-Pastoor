@@ -3,7 +3,7 @@ title: Rulebreaker Recipes
 author: tiamopastoor
 date: 2023-11-10
 dateReleased: 2024-03-12
-thumb: "wildebyte_rulebreaker_recipes"
+thumb: "wildebyte-rulebreaker-recipes.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

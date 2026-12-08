@@ -27,7 +27,7 @@ Het punt is: er zijn vele betere kaartspellen, maar als ik met mensen iets leu
 
 Ligt er aan wat je onder eeuwigheid verstaat. Als je met meer personen speelt zou je misschien verwachten dat er een grotere kans is dat _iemand_ geen kaarten meer heeft, maar in werkelijkheid gaat het aantal beurten omhoog. (Met een onverklaarbaar klein dipje rond de 5 spelers.)
 
-![pesten_aantal_beurten](/uploads/2017/02/pesten_aantal_beurten.png) 
+![pesten_aantal_beurten](pesten-aantal-beurten.webp) 
 
 Dus, vuistregel: als je kort wilt spelen, moet je weinig mensen hebben. Om toch een indicatie te hebben hoe lang je speelt, ga er vanuit dat een beurt over het algemeen zo'n 5 a 10 seconden duurt (met eventueel kaart pakken en alles), dus gemiddeld 7.5 seconde, dus een potje met 4 spelers zou zo'n 100 * 7.5 = 12.5 minuut moeten duren. Klinkt redelijk, en dat valt op zich wel mee, zeker vergeleken met andere spellen die mensen vaak kennen en willen spelen. (Ahum, kuch, Risk.)
 
@@ -35,9 +35,9 @@ Dus, vuistregel: als je kort wilt spelen, moet je weinig mensen hebben. Om toch 
 
 Ja, voor jou wel. Als we de hoeveelheid kaarten die mensen in hand hebben gedurende het spel bekijken, zien we dat meestal veel spelers al op de helft van het potje met één (en soms twee) kaart(en) in hun hand zitten.
 
-![Hier zien we een spel voor 5 spelers. We zien dat speler 2 aan het begin meteen een joker over zich heen krijgt, en daar niet meer bovenop komt. Ook zien we speler 5 een hele lange tijd met 1 kaart zitten, terwijl speler 4 uiteindelijk de winst weet te pakken.](/uploads/2017/02/pesten_5speler_4wint.png)
+![Hier zien we een spel voor 5 spelers. We zien dat speler 2 aan het begin meteen een joker over zich heen krijgt, en daar niet meer bovenop komt. Ook zien we speler 5 een hele lange tijd met 1 kaart zitten, terwijl speler 4 uiteindelijk de winst weet te pakken.](pesten-5speler-4wint.webp)
 
-![Hier zien we een spel voor 7 spelers. We zien hoe speler 3 genaaid wordt met een gigantische verzameling jokers en tweeën. Ook zien we hoe Speler 1, 2 en 6 al vroeg in het potje op 1 a 2 kaarten blijven steken, maar niet weten te winnen.Speler 3 weet nog goed terug te komen van de grote schok, maar uiteindelijk is het Speler 2 die er met de winst vandoor gaat.](/uploads/2017/02/pesten_7speler_2wint.png)
+![Hier zien we een spel voor 7 spelers. We zien hoe speler 3 genaaid wordt met een gigantische verzameling jokers en tweeën. Ook zien we hoe Speler 1, 2 en 6 al vroeg in het potje op 1 a 2 kaarten blijven steken, maar niet weten te winnen.Speler 3 weet nog goed terug te komen van de grote schok, maar uiteindelijk is het Speler 2 die er met de winst vandoor gaat.](pesten-7speler-2wint.webp)
 
 Het potje had dus de helft van de tijd, of misschien zelfs korter, kunnen duren als je gewoon met pestkaart mocht eindigen. _Maar_, eerlijk is eerlijk, het is flauw om met twee zevens en vervolgens een joker opleggen ineens van 3 kaarten naar 0 te gaan.
 
@@ -60,15 +60,15 @@ Het is _wasmachine_, niet _wasmachien_, en dan rijmt _tien wasmachine_ niet m
 Laten we de resultaten hier eens bekijken:
 
 {{% image-gallery %}}
-![](/uploads/2017/02/pesten_3speler.png)
+![](pesten-3speler.webp)
 
-![](/uploads/2017/02/pesten_4speler.png)
+![](pesten-4speler.webp)
 
-![De originele situatie](/uploads/2017/02/pesten_5speler1.png)
+![De originele situatie](pesten-5speler1.webp)
 
-![](/uploads/2017/02/pesten_6speler.png)
+![](pesten-6speler.webp)
 
-![](/uploads/2017/02/pesten_7speler1.png)
+![](pesten-7speler1.webp)
 {{% /image-gallery %}}
 
 Zie jij wat ik zie? Ik zie dat speler 2 eigenlijk behoorlijk vaak wint, en als speler 2 niet wint is het Speler 4 of 5 wel. Ofwel, gek genoeg, hebben de spelers die niet beginnen, niet precies in het midden zitten, en niet aan het eind zitten de meeste kans om te winnen. De persoon die begint zal wel de meeste pestkaarten over zich heen krijgen, de persoon die als laatste gaat heeft gewoon pech dat hij/zij de laatste is, en personen in het midden hebben een beetje van beide?
@@ -84,9 +84,9 @@ _Strategie 1_ hebben we bij de vorige vraag al af kunnen strepen. Jeej!
 Voor _strategie 2_ zetten we even het aantal spelers vast op 5, en doen we dermate veel simulaties dat elke vorm van "toevallig" een vertekenende uitslag krijgen weg is.  We verdelen de kaarten als volgt: 7, 8, 6, 8, 7
 
 {{% image-gallery %}}
-![De originele situatie](/uploads/2017/02/pesten_5speler1.png)
+![De originele situatie](pesten-5speler1.webp)
 
-![De nieuwe situatie](/uploads/2017/02/pesten_strategie2.png)
+![De nieuwe situatie](pesten-strategie2.webp)
 {{% /image-gallery %}}
 
 Tadaa, probleem opgelost! Maar, ik moet zeggen, er zit vrij veel variantie in de resultaten, dus toen ik de simulatie meerdere keren opnieuw probeerde kwamen er hele andere grafieken uit, veelal waarin 3 een significant voordeel had als het met 6 kaarten begon. Het zal daarnaast ook lastig zijn om je medespelers te overtuigen dat jij écht als derde wil spelen, en écht maar 6 beginkaarten hoeft.
@@ -94,9 +94,9 @@ Tadaa, probleem opgelost! Maar, ik moet zeggen, er zit vrij veel variantie in de
 Maar het idee is duidelijk. Voor de vorm, doen we hetzelfde voor 4 spelers: 7, 8, 8, 7 kaarten.
 
 {{% image-gallery %}}
-![Originele situatie](/uploads/2017/02/pesten_strategie2_4spelers_oud.png)
+![Originele situatie](pesten-strategie2-4spelers-oud.webp)
   
-![Nieuwe situatie](/uploads/2017/02/pesten_strategie2_4spelers.png)
+![Nieuwe situatie](pesten-strategie2-4spelers.webp)
 {{% /image-gallery %}}
 
 We zien hier dat de simulatie opnieuw runnen een andere winnaar geeft (speler 1 namelijk), dus deze strategie maakt het in dit geval alleen maar oneerlijker (ten opzichte van speler 2 en 3), alhoewel het voor speler 4 wel weer eerlijker wordt. Kortom, je weet het niet, en misschien is het maar beter om niet met andere beginkaarten te beginnen, of alleen een kaart minder voor de allerlaatste.
@@ -106,19 +106,19 @@ Opmerking: het probleem hier is natuurlijk ook dat je spelers geen halve kaart k
 Als we _strategie 3 _door iedereen laten spelen, zien we dat de winkansen ongeveer gelijk worden, maar dat potjes niet langer of korter worden. Je ziet wel leuk dat in de laatste twintig rondes, iedereen die onder de twee kaarten komt meteen een joker of twee over zich heen krijgt, en uiteindelijk dus de persoon wint die als eerste 1 kaart heeft terwijl alle pestkaarten al vergeven zijn :p
 
 {{% image-gallery %}}
-![](/uploads/2017/02/pesten_strategie3_iedereen.png)
+![](pesten-strategie3-iedereen.webp)
 
-![](/uploads/2017/02/pesten_strategie3_iedereenverloop.png)
+![](pesten-strategie3-iedereenverloop.webp)
 {{% /image-gallery %}}
 
 Als alleen speler 1 deze strategie speelt, zien we dat speler 1 wel degelijk de meeste potjes wint. In de grafiek lijkt het misschien een klein verschil, maar merk op dat het toch een stuk of honderd à tweehonderd potjes meer is (die speler 1 wint).
 
 {{% image-gallery %}}
-![](/uploads/2017/02/pesten_strategie3_alleenspeler1.png)
+![](pesten-strategie3-alleenspeler1.webp)
 
-![](/uploads/2017/02/pesten_strategie3_alleenspeler1verloop.png)
+![](pesten-strategie3-alleenspeler1verloop.webp)
 
-![](/uploads/2017/02/pesten_strategie3_alleenspeler1verloop2.png)
+![](pesten-strategie3-alleenspeler1verloop2.webp)
 {{% /image-gallery %}}
 
 Als we het spelverloop bekijken vind ik het toevallig dat speler 3 wéér door iedereen hard aangepakt wordt. En is het grappig dat speler 1, met deze geweldige strategie, steeds dichter en dichter bij die winst komt, om het uiteindelijk toch net weer te verliezen van speler 2. De potjes duren nu een stuk langer dan als iedereen de strategie toepast.
@@ -126,9 +126,9 @@ Als we het spelverloop bekijken vind ik het toevallig dat speler 3 wéér door i
 Als laatste, _strategie 4, _geeft eindelijk eens fatsoenlijke resultaten. Met 4 spelers lijkt er nog niet veel aan de hand; we kijken 3 spelers vooruit of er iemand uit gaat zijn, en gooien alvast pestkaarten op, en dit geeft
 
 {{% image-gallery %}}
-![](/uploads/2017/02/pesten_strategie4_verloop.png)
+![](pesten-strategie4-verloop.webp)
 
-![](/uploads/2017/02/pesten_strategie4_winnaars.png)
+![](pesten-strategie4-winnaars.webp)
 {{% /image-gallery %}}
 
 Woah, speler 3 lijkt er ineens goed van af te zijn! En inderdaad, speler 3 wint ons testpotje ook, vooral ten koste van speler 1 in dit geval. (Hij nam waarschijnlijk wraak voor al die vorige potjes.) De verdeling is weer wat ongelijker, maar nog steeds niks heel erg bijzonders.
@@ -136,13 +136,13 @@ Woah, speler 3 lijkt er ineens goed van af te zijn! En inderdaad, speler 3 wint 
 7 spelers? Komt ie
 
 {{% image-gallery %}}
-![](/uploads/2017/02/pesten_strategie4_7spelers_winnaars.png)
+![](pesten-strategie4-7spelers-winnaars.webp)
 
-![](/uploads/2017/02/pesten_strategie4_verloop_7spelers.png)
+![](pesten-strategie4-verloop-7spelers.webp)
 
-![](/uploads/2017/02/pesten_strategie4_verloop_7spelers2.png)
+![](pesten-strategie4-verloop-7spelers2.webp)
 
-![](/uploads/2017/02/pesten_strategie4_winnaars_7spelers2.png)
+![](pesten-strategie4-winnaars-7spelers2.webp)
 {{% /image-gallery %}}
 
 De beginspelers hebben een significant voordeel, waarschijnlijk omdat zij vaak de starter van een keten van pestkaarten kunnen zijn, maar er zelf weinig last van hebben. We zien in  de potjes wel dat ze langer duren, en dat de hoeveelheid kaarten veel harder schommelt. Maar, vooral het belangrijkst, als je er van uitgaat dat elke speler "rationeel" denkt, en vooruit kijkt, en alvast pestkaarten neergooit---dan kun je het beste speler 1 zijn.

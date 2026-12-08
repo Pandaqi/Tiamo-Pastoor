@@ -21,7 +21,7 @@ Anderzijds is dat een beetje makkelijk gedacht. Wat ik op dit blog schrijf en do
 
 Op dit moment gebruik ik drie logo's voor verschillende dingen. (Het zijn eerder "tekeningen" die je als logo's zou kunnen bestempelen.)
 
-![](logos_01.webp)
+![](logos-01.webp)
 
 Het eerste logo is het huidige logo van de website. Het tweede is mijn "handtekening" die ik onderaan cartoons en andere tekeningen zet. Het derde is mijn logo voor de muziek die ik maak (die ik ook op andere plekken zet, zoals YouTube en Bandcamp).
 
@@ -44,11 +44,11 @@ Bij het fiksen ontdekte ik iets belangrijks: dit blog heeft niet echt een kleure
 
 Het eerste logo probeert om schaap-op-schaap te bewaren. Om het meer dynamisch te maken gedraagt het schaap zich als een steigerend paard (waaraan de baby zich vastklampt). Zoals je ziet zoomde ik steeds méér en méér in, omdat het anders te klein en onduidelijk werd. Dit logo maakt sterk gebruik van "negative space": de baby wordt als het ware uit de vorm van de ouder gesneden, in plaats van op zichzelf getekend. Daarom was het niet mogelijk om echt veel (schaap)kleuren toe te voegen.
 
-![](logos_02.webp)
+![](logos-02.webp)
 
 Uiteindelijk vind ik het zwart-witte logo dan ook het beste. Natuurlijk kan ik hier wel kleur aan toevoegen door de achtergrondkleur te veranderen:
 
-![](logos_03.webp)
+![](logos-03.webp)
 
 Op zich hebben de kleuren wel iets (het krijgt een soort washed-out, vintage look), maar eigenlijk is het zonder kleuren het sterkst. Simpeler is beter. (Dan kan het ook op veel verschillende achtergronden.) Ik heb wel de kleur iets donkerder gemaakt (voor extra contrast) en meer naar bruin/beige toe getrokken.
 
@@ -70,7 +70,7 @@ Het vraagteken staat voor het traditionele pauzemoment. Ik weet dat er nog veel 
 
 Hieronder de laatste stappen die leiden tot de uiteindelijke versie:
 
-![](logos_schapen_3.webp)
+![](logos-schapen-3.webp)
 
 _WAT? DIE LAATSTE IS INEENS ANDERS?_ Ja, ja, ik leg alles uit.
 
@@ -92,7 +92,7 @@ Alle projecten (en websites) die ik tot nog toe heb gedaan hebben _op een of and
 
 Dit waren die eerste beelden die in mijn hoofd plopten:
 
-![](logos_panda_1.webp)
+![](logos-panda-1.webp)
 
 Eigenlijk alleen de tweede vind ik een mislukt experiment. Alle andere logo's pakken verrassend goed uit! Daarom wil ik ze niet gebruiken voor het blog, maar voor mijn eenmanszaak (genaamd "rode panda"). Toen ik alle logo's aan anderen liet zien, konden ze bijna allemaal niet kiezen tussen de panda's of de schapen. Dus ik wil lekker ook niet kiezen en bewaar de panda's voor mijn bedrijfje.
 
@@ -102,7 +102,7 @@ Op naar de laatste variant!
 
 Dit waren de iteraties voor het laatste logo:
 
-![](logos_muzieklogo_1.webp)
+![](logos-muzieklogo-1.webp)
 
 Ik vind deze ook wel leuk zo! Fijne kleuren, simpele vorm, losjes getekend, herkenbaar. (Vandaar ook mijn groene vinkje.) Ik zie niet echt een reden om hier nog meer bij te verzinnen, zeker omdat ik weet dat ik altijd dingen te complex maak (als ik niet oplet).
 
@@ -112,13 +112,13 @@ _Opmerking:_ bij het tweede logo vond ik het leuk dat de gitaar buiten het rondj
 
 Dit zijn alle opties voor het logo (voor deze website) die ik overweeg:
 
-![](logos_uiteindelijke_opties.webp)
+![](logos-uiteindelijke-opties.webp)
 
 Het derde plaatje was mijn allerlaatste poging om tóch twee schapen in één logo te krijgen. (Het is nog niet uitgewerkt. Ik moet toegeven dat ik weinig hoop meer had.) Jammer genoeg, zoals we dadelijk zien, is het redelijk gefaald. Er is gewoon niet genoeg ruimte voor twee herkenbare schapen (van verschillende groottes!) op zo'n klein logo.
 
 Dit is namelijk hoe de logo's er in de browser uitzien:
 
-![](logos_on_a_row.webp)
+![](logos-on-a-row.webp)
 
 Ik hoopte dat ik een trucje kon gebruiken bij het eerste logo. Door het ene schaap helemaal donker te maken en de ander helemaal licht, bepaalt de _achtergrond_ van het logo welk schaap je ziet. Het logo verandert automatisch op basis van waar je het ziet! Het is een gaaf idee ... maar ik weet niet of het gelukt is. Met deze zwarte achtergrond is het niet helemaal duidelijk. Als ik gewoon de achtergrond standaard wit maak (zoals bij het tweede tabblad), lijkt het iets duidelijker te worden, maar vind ik het logo zelf ietwat statisch.
 

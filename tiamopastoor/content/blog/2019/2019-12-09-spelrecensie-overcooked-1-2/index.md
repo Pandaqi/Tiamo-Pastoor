@@ -15,7 +15,7 @@ _Overcooked_ is een spel waarin je samen met je vrienden (of familie, of buren, 
 
 ... maar natuurlijk zijn het ook geen standaard keukens. In de ene keuken vinden aardbevingen plaats, een andere is helemaal van ijs, en weer een andere vliegt regelmatig in de fik. In sommige levels is het al lastig genoeg om _één_ bestelling succesvol af te leveren, laat staan de vele bestellingen die je nodig hebt om die begeerde 3 sterren te halen.
 
-![](/uploads/2021/09/ndhu-overcooked-1.webp)
+![](ndhu-overcooked-1.webp)
 
 Het resultaat is dan ook een bijzonder, vernieuwend en vooral _heel erg leuk_ spel. Onlangs heb ik Overcooked 2 uitgespeeld (inclusief een deel van de uitbreidingen) samen met mijn zusje, en ik wil nog steeds een keer beter worden en Overcooked 1 kunnen uitspelen. (Ik wil bij de ruimte-levels komen! Laat mij bij de ruimte-levels komen!)
 
@@ -32,7 +32,7 @@ En in deze recensie wil ik u, mijn lieve lezer, overtuigen dat dit ook uw genre 
 
 Waar mensen vroeger het idee hadden dat computerspellen iets waren voor einzelgängers, dat je het alleen op je zolderkamertje speelde, is dat idee nu veranderd. Steeds meer spellen komen uit met online multiplayer. Sterker nog, de allergrootste spellen van de afgelopen jaren (die echt onvoorstelbaar groot en winstgevend waren), waren spellen waarbij je met 100 mensen tegelijkertijd in een online arena werd gegooid en überhaupt niet in je eentje kon spelen.
 
-![Van dit spel heb je vast wel eens gehoord.](/uploads/2021/09/ndhu-overcooked-2_result)
+![Van dit spel heb je vast wel eens gehoord.](ndhu-overcooked-2-result.webp)
 
 Maar online multiplayer is niet de sterkste spelvariant, in mijn ogen. Uiteindelijk zit je alsnog alleen in je kamer. Je kunt niet echt communiceren, tenzij je een hele goede microfoon/webcam koopt, en zelfs dan is het nog houterig.
 
@@ -61,7 +61,7 @@ Wil je salade maken? Dan pak je een tomaat en een salade, je snijdt ze allebei, 
 
 Is de bestelling klaar? Gooi het op een bord en lever het af op de vaste afleverplek!
 
-![](/uploads/2021/09/ndhu-overcooked-3_result.webp)
+![](ndhu-overcooked-3-result.webp)
 
 Oftewel, het grootste deel van het spel ben je als een kip zonder kop door de keuken aan het rennen (je hebt zelfs een knopje om tijdelijk een "boost" te krijgen), terwijl je overal dingen oppakt en weer ergens anders neergooit.
 
@@ -77,7 +77,7 @@ Vrijwel alles in het spel heeft een "timer":
   * Als je iets in een pan gooit, duurt het 10-20 seconden voordat het klaar is met koken
   * Als je een bord afwast, moet je er ook 10 seconden bijblijven
 
-![Kijk maar naar de drie pannen rechtsboven: allemaal een eigen timer, die nét te lang duurt om erbij te blijven staan.](/uploads/2021/09/ndhu-overcooked-4_result.webp)
+![Kijk maar naar de drie pannen rechtsboven: allemaal een eigen timer, die nét te lang duurt om erbij te blijven staan.](ndhu-overcooked-4-result.webp)
 
 Dit zorgt ervoor dat je niet direct kunt handelen. Je denkt misschien "ik moet nu die soep afleveren", maar de soep is nog niet klaar met koken. Maar je wilt ook niet stilstaan en tijd verspillen! Dus wat doe je? Je begint alvast aan de volgende bestelling. Je gaat ergens anders in de keuken helpen.
 
@@ -99,7 +99,7 @@ Niet Overcooked. Ik heb onlangs alle levels geanalyseerd (mede omdat ik een eige
 
 Een van de eerste levels ziet er zo uit bijvoorbeeld:
 
-![(Ja, dit is hetzelfde plaatje als net, dit is gewoon een leuk level.)](/uploads/2021/09/ndhu-overcooked-4_result)
+![(Ja, dit is hetzelfde plaatje als net, dit is gewoon een leuk level.)](ndhu-overcooked-4-result.webp)
 
 De keuken heeft twee duidelijke delen met verschillende functies/mogelijkheden. Je kunt wel heen en weer lopen ... maar het pad is smal en het duurt lang. Je _moet_ samenwerken om drie sterren te halen. Je moet tegen mensen zeggen "jij moet nu dit doen, zodat ik hier kan blijven" of "Blijf daar, blijf daar! Ik moet erlangs!"
 
@@ -107,7 +107,7 @@ Een andere techniek voor co-op spellen is het "twee-stappen plan" (zoals ik het 
 
 In "Overcooked 2 (Carnival of Chaos)" zit bijvoorbeeld een _kanon_:
 
-![Hier is net iemand afgeschoten. De rode speler vliegt nu door de lucht; de andere speler staat achter het kanon om op de knop te drukken.](/uploads/2021/09/ndhu-overcooked-5.webp)
+![Hier is net iemand afgeschoten. De rode speler vliegt nu door de lucht; de andere speler staat achter het kanon om op de knop te drukken.](ndhu-overcooked-5.webp)
 
 Een speler moet erin zitten, iemand anders moet op de knop drukken om je af te vuren. Hoe hard je ook zou willen, je _kunt_ dit niet eens in je eentje doen.
 
@@ -125,7 +125,7 @@ Al in de eerste wereld van het eerste spel verander je constant van locatie: dan
 
 Dat niet alleen ... de locatie verandert ook gedurende het level! In het ene level ontstaat ineens een aardbeving die de keuken in tweeën splitst, in het andere level val je uit een luchtballon in een nieuwe keuken halverwege het level, en zo gaat het maar door.
 
-![Sorry als ik deze verrassing nu heb "gespoilt". Ik zal lekker niet vertellen welk level dit is, ha! En geen zorgen, er zijn nog meer dan genoeg verrassingen.](/uploads/2021/09/ndhu-overcooked-6_result)
+![Sorry als ik deze verrassing nu heb "gespoilt". Ik zal lekker niet vertellen welk level dit is, ha! En geen zorgen, er zijn nog meer dan genoeg verrassingen.](ndhu-overcooked-6-result.webp)
 
 Deze variatie is de kers op de taart. Het is nét dat beetje extra dat het spel naar een hoger niveau tilt. Het spel was ook leuk geweest als het allemaal gewoon ... keukens waren geweest, maar door zo creatief met het idee om te gaan blijft het altijd verrassend en uitdagend.
 

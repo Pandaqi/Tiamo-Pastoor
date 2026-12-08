@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2020/12/als-de-dijken-breken_result.webp
+thumb: als-de-dijken-breken-result.webp
 ---
 
 Vandaag wil ik even héél kort mijn gedachten geven over _Als De Dijken Breken_. Deze gedachten zijn compleet _spoilervrij_.

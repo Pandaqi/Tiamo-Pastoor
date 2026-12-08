@@ -1,6 +1,28 @@
 {{ define "main" }}
-<div style="margin:auto; max-width:720px;text-align: center; margin-top: 8em; margin-bottom: 8em;">
-    <h1>Error 404</h1>
-    <p>Sorry, the page you're looking for doesn't exist!</p>
+{{- $t := partial "func/translations.html" . -}}
+{{- $search_enabled := eq (partial "func/search-enabled.html" .) "true" -}}
+{{- $latest_book := "" -}}
+{{- with where site.RegularPages "Type" "==" "books" -}}
+	{{- $latest_book = index . 0 -}}
+{{- end -}}
+{{- $latest_article := "" -}}
+{{- with where site.RegularPages "Type" "==" "blog" -}}
+	{{- $latest_article = index . 0 -}}
+{{- end -}}
+<div id="main" class="standalone-element text-center max-width-small mt-24">
+    <h1 data-i18n="notFound.title">{{ index $t "notFound.title" }}</h1>
+    <p data-i18n="notFound.text">{{ index $t "notFound.text" }}</p>
+    <div class="not-found-actions">
+        <a class="striped-link" href="/"><span data-i18n="nav.home">{{ index $t "nav.home" }}</span></a>
+        {{- if $search_enabled }}
+        <a class="striped-link" href="/search/"><span data-i18n="nav.search">{{ index $t "nav.search" }}</span></a>
+        {{- end }}
+        {{- with $latest_book }}
+        <a class="striped-link" href="{{ .RelPermalink }}"><span data-i18n="notFound.latestBook">{{ index $t "notFound.latestBook" }}</span></a>
+        {{- end }}
+        {{- with $latest_article }}
+        <a class="striped-link" href="{{ .RelPermalink }}"><span data-i18n="notFound.latestArticle">{{ index $t "notFound.latestArticle" }}</span></a>
+        {{- end }}
+    </div>
 </div>
 {{ end }}

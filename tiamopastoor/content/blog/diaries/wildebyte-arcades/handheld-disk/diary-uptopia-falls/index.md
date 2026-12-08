@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-08-12
 language: en
 layout: horizontal
-thumb: "wildebyte_uptopia_falls" 
+thumb: "wildebyte-uptopia-falls.webp" 
 categories: ["Diary"]
 ---
 

@@ -1,10 +1,11 @@
 {{ define "main" }}
-	<main>
+	{{- $t := partial "func/translations.html" . -}}
+	<main id="main">
 		{{ $search_term := .Title | humanize }}
 		<h1 class="standalone-element">{{ $search_term }}</h1>
 		{{ $content := .Content }}
 		{{ if not $content }}
-			{{ $content = printf "<p>This is an overview page! It shows all posts and/or books related to the thing for which you searched (<em>%s</em>).</p>" $search_term }}
+			{{ $content = printf "<p>%s (<em>%s</em>).</p>" (index $t "list.overview") $search_term }}
 		{{ end }}
 		<section class="standalone-element">{{ $content | safeHTML }}</section>
 			

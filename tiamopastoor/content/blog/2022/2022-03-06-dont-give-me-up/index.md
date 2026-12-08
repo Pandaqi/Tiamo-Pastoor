@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-03-06T15:00:00+00:00
 language: nl
 layout: horizontal
-thumb: /uploads/2022/02/dont_give_me_up.webp
+thumb: dont-give-me-up.webp
 categories:
   - Miscellaneous
 

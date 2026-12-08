@@ -7,7 +7,7 @@ categories:
   - Miscellaneous
 
 layout: horizontal
-thumb: feast_your_eyes_on_me.webp
+thumb: feast-your-eyes-on-me.webp
 ---
 
 Mijn volgende EP (of "mini album") is af! Het heet **Feast your Eyes on Me** en bevat 5 uiteenlopende nummers in de categorie "kampvuurmuziek", maar deze keer met wat extra instrumenten en toevoegingen om het speciaal te maken.

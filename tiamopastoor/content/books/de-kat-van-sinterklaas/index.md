@@ -3,7 +3,7 @@ title: De Kat van Sinterklaas
 author: tiamopastoor
 date: 2018-10-04T13:14:11+00:00
 dateReleased: 2018-10-14
-thumb: kat_van_sint_cover
+thumb: kat-van-sint-cover.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -50,10 +50,10 @@ Dit boek werd dermate goed dat iedereen mij aanspoorde om het uit te brengen. Zo
 Hieronder laat ik vier willekeurig gekozen pagina's zien uit het boek. (Online laat hij namelijk alleen de eerste pagina's zien in het inkijkexemplaar, maar die bevatten vooral uitleg over hoe het keuzeverhaal werkt. Dus dat helpt niemand echt.)
 
 {{% image-gallery %}}
-![](kat_van_sint_1.webp) 
-![](kat_van_sint_2.webp)
-![](kat_van_sint_3.webp)
-![](kat_van_sint_4.webp)
+![](kat-van-sint-1.webp) 
+![](kat-van-sint-2.webp)
+![](kat-van-sint-3.webp)
+![](kat-van-sint-4.webp)
 {{% /image-gallery %}}
 
 ### Veelgestelde vragen 
@@ -69,8 +69,8 @@ De enige opmerking die ik heb is dat soms ietwat onnauwkeurig afgesneden wordt. 
 Ik heb alles dubbel gecheckt, maar aan mijn aangeleverde manuscript ligt het niet. Dus ik heb het opgelost door zelf extra zorgvuldig zijn met plaatsing van belangrijke tekst en dergelijke.
 
 {{% image-gallery %}}
-![](kat_van_sint_copy_1.webp) 
-![](kat_van_sint_copy_2.webp)
-![](kat_van_sint_copy_3.webp)
-![](kat_van_sint_copy_4.webp)
+![](kat-van-sint-copy-1.webp) 
+![](kat-van-sint-copy-2.webp)
+![](kat-van-sint-copy-3.webp)
+![](kat-van-sint-copy-4.webp)
 {{% /image-gallery %}}

@@ -12,7 +12,7 @@ Het kaartspel _Guillotine_ is een van de eerste spellen die ik ooit zelf ontdekt
 
 Het is een heel simpel maar leuk spel. (Dat zijn de beste.) 
 
-![](/uploads/2022/01/guillotine-overview-please-work.webp)
+![](guillotine-overview-please-work.webp)
 
 Op tafel staat een kleine houten guillotine waarvoor je een rij van "edelen" legt. Aan het eind van elke beurt wordt de voorste edele op die rij onthoofd en aan jouw stapel toegevoegd. Natuurlijk wil je de edelen met de hoogste punten hebben en die met minpunten ontwijken.
 
@@ -38,7 +38,7 @@ Dit is een quote van de maker zelf:
 
 > "A couple years ago I was teaching people how to play Guillotine and I hadn't played in a while. The first thing I did was say, 'The first thing you gonna do when you open your game is you look through this deck and you take _this_ card.' I pulled out the Callous Guards card and threw it over my shoulder. Everybody laughed. I said, '**That's the biggest mistake I ever made as a game designer** in my life.'"
 
-![](/uploads/2022/01/callous-guards.jpeg)
+![](callous-guards.webp)
 
 Ondanks het feit dat hij het spel heeft bedacht. Ondanks het feit dat het zeer vaak moet zijn getest, gebalanceerd, opnieuw getest, is die kaart erin gebleven. Terwijl het achteraf overduidelijk een grote fout was.
 
@@ -70,7 +70,7 @@ Sterker nog, het bleek een pluspunt. Gingen mijn spelers allemaal misbruik maken
 
 Waarom schrijf ik er nu over? Omdat ik het opnieuw tegenkwam 🙂 Dus ter bevestiging dat het gewoon regelmatig gebeurt. Zelfs bij iets wat veel groter en bekender is dan Guillotine.
 
-![](/uploads/2022/01/exploding-kittens.jpg)
+![](exploding-kittens.webp)
 
 Ik heb het namelijk over _Exploding Kittens_. Dat spel is al járenlang razend populair, heeft superveel uitbreidingen, het succes heeft zelfs een heel spellenbedrijf opgeleverd. 
 
@@ -100,7 +100,7 @@ Regelmatig staan er blokken door de tekst met "als je _blind_ bent, gelden deze 
 
 Ik kom onderaan, en wat zie ik daar? 
 
-![](/uploads/2022/01/bk-sk.png)
+![](bk-sk.webp)
 
 Een hele lange sectie met alle speciale uitzonderingen en regeltjes om _andere kaarten_ samen te laten werken met deze kaart (of _"blind"_ spelen in het algemeen). 
 

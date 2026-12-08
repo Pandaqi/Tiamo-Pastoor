@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2021/09/griash-trilogie_result.webp
+thumb: griash-trilogie-result.webp
 ---
 
 Na het lezen en recenseren van de [Grishatrilogie](/blog/2021/2021-04-02-boekrecensie-de-grishatrilogie-leigh-bardugo-2012-2014/), kon het (soort van) vervolg _De Kraaienduologie_ natuurlijk niet achterblijven!

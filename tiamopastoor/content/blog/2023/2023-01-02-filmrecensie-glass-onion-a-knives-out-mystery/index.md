@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/12/glass-onion-knives-out-poster-1.webp
+thumb: glass-onion-knives-out-poster-1.webp
 ---
 
 De eerste _Knives Out_ was een bijna perfecte film. Het zette allerlei clichés van het "murder mystery" genre op de kop, zonder de beste onderdelen van het genre te verliezen. Dus toen het vervolg uitkwam, moesten we die thuis meteen kijken. Maar met enige vrees: kon het ooit opleven naar het origineel? Als je nog een keer clichés op de kop zet, tja, dan wordt dat juist een cliché, toch?

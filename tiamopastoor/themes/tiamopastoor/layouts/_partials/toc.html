@@ -1,8 +1,9 @@
-{{ $create_toc := not .Params.notoc }}
+{{- $t := partial "func/translations.html" . -}}
+{{ $create_toc := and (ne site.Params.features.tableOfContents false) (not .Params.notoc) }}
 {{ if $create_toc }}
     <aside class="toc" id="toc" data-status="hidden">
         <button class="toc-button striped-link" id="toc-button">
-            <span>Toggle Table of Contents</span>
+            <span data-i18n="toc.title">{{ index $t "toc.title" }}</span>
         </button>
         <div class="toc-content" id="toc-content" style="display: none;">
             {{ .TableOfContents }}

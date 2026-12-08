@@ -3,7 +3,7 @@ title: Ronde Ogre
 author: tiamopastoor
 date: 2021-12-09T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/12/roundogre-header.webp
+thumb: roundogre-header.webp
 categories:
   - Games
 

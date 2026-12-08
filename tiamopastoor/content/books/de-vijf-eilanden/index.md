@@ -3,7 +3,7 @@ title: De Vijf Eilanden
 author: tiamopastoor
 date: 2023-03-04T11:27:18+00:00
 dateReleased: 2023-03-17
-thumb: de_vijf_eilanden-header
+thumb: de-vijf-eilanden-header.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -55,8 +55,8 @@ Het boek behaalde de 11e plaats. Met de feedback van de jury kon ik het boek fli
 Hieronder enkele foto's van mijn eigen (proef)exemplaar van het boek. Het boek is in eigen beheer uitgegeven, en ik heb gemerkt dat mensen dan graag "bewijs" zien van hoe het boek eruitziet!
 
 {{% image-gallery %}}
-![](de_vijf_eilanden_voorkant.webp)
-![](de_vijf_eilanden_achterkant.webp)
-![](de_vijf_eilanden_bijzondere_plaatjes_hoofdstukken.webp)
-![](de_vijf_eilanden_binnenkant.webp)
+![](de-vijf-eilanden-voorkant.webp)
+![](de-vijf-eilanden-achterkant.webp)
+![](de-vijf-eilanden-bijzondere-plaatjes-hoofdstukken.webp)
+![](de-vijf-eilanden-binnenkant.webp)
 {{% /image-gallery %}}

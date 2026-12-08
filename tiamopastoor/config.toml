@@ -1,9 +1,11 @@
-baseURL = 'https://tiamopastoor.com'
-languageCode = 'en-us'
-title = 'Tiamo Pastoor | Books'
-
-theme = "tiamopastoor"
+baseURL = 'https://tiamopastoor.com/'
+languageCode = 'en'
+defaultContentLanguage = 'en'
+title = 'Tiamo Pastoor'
+theme = 'tiamopastoor'
 summaryLength = 30
+enableRobotsTXT = true
+timeZone = 'Europe/Amsterdam'
 
 [pagination]
   pagerSize = 10
@@ -19,15 +21,66 @@ series = "series"
 phase = "phase"
 
 [params]
-  testOnlyCriticalStyle = false
+  description = 'The author website of Tiamo Pastoor: books, writing diaries, and a personal blog about stories, games, and life.'
+  author = 'Tiamo Pastoor'
+  startYear = 2016
+  homeTitle = 'Tiamo Pastoor | Author Website | Books & More'
+  defaultImage = '/my-face.webp'
+  randomPageCount = 75
+  sameAs = [
+    'https://pandaqi.com',
+    'https://thewaywardmelody.com',
+    'https://portfolio.tiamopastoor.com',
+    'https://music.tiamopastoor.com',
+  ]
+
+  # Turn parts of the site on or off without touching a template.
+  [params.features]
+    search = true
+    wordCounts = true
+    upcomingProjects = true
+    relatedPosts = true
+    tableOfContents = true
+    randomPage = true
+    themeSwitcher = true
+    languageSwitcher = true
+    imageOverlay = true
+    footerTaxonomies = true
+    footerWebsites = true
+    footerSupport = true
+    footerProject = true
+
+  # Change how much the site renders.
+  [params.layout]
+    homeLatestBooks = 4
+    homeLatestPosts = 10
+    relatedPosts = 3
+    footerLatestPosts = 5
+    footerLatestBooks = 5
+    footerTaxonomyLimit = 8
+
+  # Theme defaults. Palettes live in assets/sass/tokens/_themes.scss.
+  [params.theme]
+    default = 'auto'            # auto | light | dark | high-contrast
+    enableHighContrast = true
+    browserColor = '#c0c681'
+
+  [params.search]
+    excerptLength = 28
+    resultsPerPage = 8
 
 [markup]
   [markup.goldmark]
     [markup.goldmark.extensions]
       typographer = true
-    
+
     [markup.goldmark.renderer]
       unsafe = true
+
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+    ordered = false
 
 [related]
   includeNewer = true
@@ -58,3 +111,18 @@ phase = "phase"
   name = 'language'
   weight = 20
 
+[outputs]
+  home = ['html', 'rss', 'llms']
+
+[outputFormats.llms]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
+
+[sitemap]
+  changefreq = 'weekly'
+  priority = 0.5
+
+[build]
+  writeStats = false

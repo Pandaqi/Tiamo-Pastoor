@@ -7,11 +7,11 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H9-OnverwachteKoppijn_result.webp) 
+![](h9-onverwachtekoppijn-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
 (Deze cartoon deed me realiseren dat ik meer moet oefenen met _hetzelfde karakter_ tekenen vanuit verschillende hoeken. Anders heb ik de neiging om twee dingen te tekenen die misschien wel kloppen qua perspectief ... maar twee verschillende personages lijken xD)
 
- [1]: /uploads/2021/07/H9-OnverwachteKoppijn_result.webp
+ [1]: h9-onverwachtekoppijn-result.webp
  [2]: /books/het-boek-tegen-school/

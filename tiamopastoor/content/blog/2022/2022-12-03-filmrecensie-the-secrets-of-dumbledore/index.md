@@ -7,7 +7,7 @@ categories:
   - Reviews
   - Film Reviews
 
-thumb: /uploads/2022/09/secrets_of_dumbledore-1.webp
+thumb: secrets-of-dumbledore-1.webp
 layout: horizontal
 ---
 

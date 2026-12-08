@@ -24,7 +24,7 @@ Ik ben op dit moment bezig met een computerspel. Het is een concept wat ik _jare
 
 Voor de geïnteresseerden: het is een puzzelspel met een zeshoekig grid. Elke beurt mag je ergens een torentje neerzetten die iets bijzonders doet, en je wint als je alle poppetjes in het level hebt verzameld. Zo, dat was de hele korte samenvatting. Hieronder een plaatje van het spel ten tijde van dit schrijven:
 
-![](/uploads/2021/09/ndhu-eureka-1_result)
+![](nhdu-eureka-1-result.webp)
 
 Waarom duurde het zo lang? Toen ik enkele maanden geleden met het spel begon, liep ik al snel tegen problemen aan. Ik wilde iets toevoegen, maar kon geen manier vinden. Ik was op zoek naar interessante levels, maar er kwam simpelweg niks in mij op. Ik wilde een nieuwe stijl leren en gebruiken ("pixel art"), maar ik had geen idee hoe ik dat zo snel kon leren.
 
@@ -88,7 +88,7 @@ Aan de andere kant heb ik ook veel kleinere stappen gezet. Bijvoorbeeld: de keuz
 
 Een ander voorbeeld dan: een bordspelletje dit keer. Ik was bezig (nog steeds eigenlijk) met een spel waarin je twee teams hebt. Het ene team speelt een _virus_ (of gewoon "ziekte") die zoveel mogelijk van de wereldkaart wil besmetten. Het andere team speelt een groep _artsen_ die dit juist willen voorkomen. Het allereerste idee voor het spel werkte ... maar was niet bepaald goed of interessant. Veel dingen waren te moeilijk, te ingewikkeld, of gewoon niet leuk.
 
-![(Dit is het speelbord voor dat virusspel ten tijde van dit schrijven.)](/uploads/2012/09/ndhu-eureka-2_result-scaled.webp)
+![(Dit is het speelbord voor dat virusspel ten tijde van dit schrijven.)](ndhu-eureka-2-result.webp)
 
 Wederom was dit een groot obstakel. Ik wilde verder werken aan dit spel, maar ik wist niet _hoe_. Dus ik viel terug op mijn regel. Wat er ook gebeurde, ik wilde aan het einde van de dag één inzicht hebben verkregen over het spel. Of, ik wilde één belangrijke keuze kunnen maken.
 
@@ -120,4 +120,4 @@ Gebruik de één-Eureka regel. Om je werk op lekker tempo door te laten gaan, ma
 
 Als je elke dag een grote stap zet, ben je binnen de kortste keren bij de finish. Zelfs als je tussendoor flinke pauzes hebt gehouden en tijdelijk spierpijn kreeg.
 
- [1]: /uploads/2021/09/nhdu-eureka-1_result.webp
+ [1]: nhdu-eureka-1-result.webp

@@ -3,7 +3,7 @@ title: One Paper Games
 author: tiamopastoor
 date: 2020-03-17T21:44:45+00:00
 language: nl
-thumb: /uploads/2020/03/OnePaperGames-Logo_result.webp
+thumb: onepapergames-logo-result.webp
 categories:
   - Games
 
@@ -70,7 +70,7 @@ In dit spel speelt iedereen een dief. Je wint het spel door als eerste een aanta
 
 Dit was de eerste kaart die ik maakte voor het spel (Amsterdam):
 
-![(Dit is overigens niet de eerste versie van deze kaart, maar de tweede versie. In de eerste versie had je veel meer uitgangen en veel dunnere wegen. Hierdoor was het spel te makkelijk om te winnen ... en was het te moeilijk om dingen op te schrijven.)](/uploads/2021/09/paper-thieves_result)
+![(Dit is overigens niet de eerste versie van deze kaart, maar de tweede versie. In de eerste versie had je veel meer uitgangen en veel dunnere wegen. Hierdoor was het spel te makkelijk om te winnen ... en was het te moeilijk om dingen op te schrijven.)](paper-thieves-result.webp)
 
 Iedere speler kiest een symbooltje voor zichzelf (een hartje, een cirkel, een smiley, ...) Hieraan zullen ze de rest van het spel worden herkend. Om te beginnen, kiest iedereen een leuke beginplek en tekent daar hun gekozen symbooltje.
 
@@ -190,4 +190,4 @@ P.S. Mocht je niet helemaal overtuigd zijn, of eerst willen afwachten hoe dit ge
   * "Happy Little Accidents"
   * "Pictomania"
 
- [1]: /uploads/2021/09/paper-thieves_result-scaled.webp
+ [1]: paper-thieves-result.webp

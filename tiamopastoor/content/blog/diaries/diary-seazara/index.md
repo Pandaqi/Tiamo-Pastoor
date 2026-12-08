@@ -383,7 +383,7 @@ Dus ik probeerde alle andere verhaallijnen ook een echt grote onthulling te geve
 
 Ik liep nogal vast op dit punt. Dat is niet gek: hier ga je echt de wereld ontdekken en gebruiken, maar ja, ik had nog geen tijd gehad om de wereld uit te denken! Dus dan ga ik altijd iets anders doen waarover ik wél zeker ben. Een soort creatieve pauze nemen door iets te doen waarvan ik _zeker_ weet dat ik het nodig heb.
 
-In dit geval bedacht ik de _kleuren_ en de _symbolen_ voor de seizoenen. (En probeerde verschillende lettertypes uit voor de uiteindelijke voorkant / marketing.)![](/uploads/2022/12/all_season_colors.webp) ![](/uploads/2022/12/all_season_symbols.webp) 
+In dit geval bedacht ik de _kleuren_ en de _symbolen_ voor de seizoenen. (En probeerde verschillende lettertypes uit voor de uiteindelijke voorkant / marketing.)![](all-season-colors.webp) ![](all-season-symbols.webp) 
 
 Zoals altijd is dit net perse de uiteindelijke versie. Maar ik vond het een heel prima begin en denk niet dat ik veel zal veranderen.
 

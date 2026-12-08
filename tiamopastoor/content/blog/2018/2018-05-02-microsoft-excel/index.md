@@ -22,7 +22,7 @@ De volgende dag open ik hetzelfde bestand. Zoals altijd: ik zoek het bestand op 
 
 Maar het aller, aller, _allervervelendste_ moet nog komen. Als je een waarde wilt invullen in een cel, moet je dubbelklikken. Simpel. Makkelijk. Wat kan er mis gaan? Nou, kijk voor uzelf:
 
-![](/uploads/2018/05/EXCELSHIT.gif)
+![](excelshit.webp)
 
 HIJ GAAT AUTOMATISCH HELEMAAL TERUG NAAR HET BEGIN VAN DE SPREADSHEET ALS JE PER ONGELUK NIET PRECIES MIDDENIN HET MINUSCULE CELLETJE KLIKT! AAAAAH.
 

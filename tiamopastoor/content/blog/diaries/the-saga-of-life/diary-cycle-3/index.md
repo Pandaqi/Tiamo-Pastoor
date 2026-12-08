@@ -3,7 +3,7 @@ title: '[Diary] The Saga of Life (Cycle 3)'
 author: tiamopastoor
 date: 2024-11-26
 categories: ["Diary"]
-thumb: levenssaga_portrait_logo.webp
+thumb: levenssaga-portrait-logo.webp
 layout: horizontal
 ---
 

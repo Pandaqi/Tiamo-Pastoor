@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2023-08-07T18:48:57+00:00
 language: en
 layout: horizontal
-thumb: "wildebyte_unfinished_game" 
+thumb: "wildebyte-unfinished-game.webp" 
 categories: ["Diary"]
 ---
 

@@ -3,7 +3,7 @@ title: "Contact"
 notoc: true
 date: 2023-08-09
 layout: horizontal
-thumb: info_contact.webp
+thumb: info-contact.webp
 ---
 
 Want to get in touch? Well, how you do that depends a little on _why_ you want to get in touch.
@@ -12,7 +12,7 @@ Want to get in touch? Well, how you do that depends a little on _why_ you want t
 
 Whenever in doubt, your best bet is to **mail me**! All my websites have a custom email address called "harmonize". Because calling it "tiamopastoor@tiamopastoor.com" felt quite silly, and calling it "contact" is bland, and I like singing (together).
 
-<p style="text-align: center; font-size: 1.5em;">
+<p class="text-center font-size-xl">
     <a href="mailto:harmonize@tiamopastoor.com">harmonize@tiamopastoor.com</a>
 </p>
 

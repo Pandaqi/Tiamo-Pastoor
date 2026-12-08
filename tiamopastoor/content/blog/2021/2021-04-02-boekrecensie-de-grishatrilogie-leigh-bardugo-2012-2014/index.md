@@ -9,7 +9,7 @@ categories:
 ---
 De _Grishatrilogie_ is een testament aan het belang van grafisch ontwerpen en dat mensen wel degelijk een boek beoordelen aan diens kaft. De prachtige, unieke, strakke voorkanten van deze boeken zijn de _enige reden_ dat deze boeken op mijn radar kwamen en de _enige reden_ dat ik ze uiteindelijk heb opgepakt en gelezen.
 
-![](/uploads/2021/03/grishatrilogie_mooiecovers_result.webp) 
+![](grishatrilogie-mooiecovers-result.webp) 
 
 Ik had geen idee waar het over ging. Het was blijkbaar een recente fantasytrilogie, zeer populair en succesvol, die---hoe kan het ook anders---binnenkort een Netflix adaptatie krijgt.
 
@@ -169,4 +169,4 @@ Maar het idee van een fantasy is toch dat de _wereld eromheen_ van groot belang 
 
 Als ik nu het volgende deel zou lezen---de duologie van de Kraaien---is het niet zozeer "teruggaan naar de wereld van de Grisha", maar gewoon "hé, weer een boek dat soms het woord Grisha noemt"
 
- [1]: /uploads/2021/03/grishatrilogie_mooiecovers_result.webp
+ [1]: grishatrilogie-mooiecovers-result.webp

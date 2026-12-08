@@ -3,7 +3,7 @@ title: Composition in F Minor
 author: tiamopastoor
 date: 2018-09-20T12:52:12+00:00
 language: nl
-thumb: "/uploads/2018/09/Tiamo-Album-Cover-300x300.png"
+thumb: "tiamo-album-cover-result.webp"
 layout: horizontal
 categories:
   - Miscellaneous

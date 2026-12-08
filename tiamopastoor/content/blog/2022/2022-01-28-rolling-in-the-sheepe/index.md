@@ -3,7 +3,7 @@ title: Rolling in the Sheepe
 author: tiamopastoor
 date: 2022-01-28T15:00:00+00:00
 language: nl
-thumb: /uploads/2022/01/banner_wide.webp
+thumb: banner-wide.webp
 categories:
   - Miscellaneous
 

@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-01-25T15:00:00+00:00
 language: nl
 layout: horizontal
-thumb: /uploads/2022/01/is_it_too_much_to_ask.webp
+thumb: is-it-too-much-to-ask.webp
 categories:
   - Miscellaneous
 

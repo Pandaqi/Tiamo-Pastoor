@@ -2,7 +2,7 @@
 title: 'Boekrecensie: Fault in our Stars'
 author: tiamopastoor
 date: 2020-02-14T15:00:55+00:00
-thumb: fault_in_our_stars_cover.webp
+thumb: fault-in-our-stars-cover.webp
 layout: horizontal
 language: nl
 categories:

@@ -45,8 +45,8 @@ KAARTEN ONTVANGEN:
 De startspeler wordt random bepaald elk potje. In eerste instantie had ik steeds speler 1 als startspeler, maar daardoor werd het wel erg oneerlijk verdeeld:
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenPlotPlayer1AlwaysStarts.png)
-  ![](/uploads/2017/08/KakerlakenPlayer1AlwaysStartsLAMKLEMH.png)
+  ![](kakerlakenplotplayer1alwaysstarts.webp)
+  ![](kakerlakenplayer1alwaysstartslamklemh.webp)
 {{% /image-gallery %}}
 
 Zoals je ziet kan speler 1 best zijn slagje slaan aan het begin en veel kaarten wegspelen, maar de kans is groot dat het hem uiteindelijk duur komt te staan.
@@ -57,7 +57,7 @@ In het echt zal het zoiets zijn dat de speler "die het laatst een kakkerlak heef
 
 ... betekent dit dat de startspeler, en waar de kaart al langs is geweest, veel uitmaakt. Ofwel, onze leuke berekening met Markovketens klopt van geen kant :p Dit is de uitkomst van de simulatie voor die 3 spelers:
 
-![](/uploads/2017/08/KakerlakenMarkovketenCheck.png)
+![](kakerlakenmarkovketencheck.webp)
 
 Precies het tegenovergestelde van wat de Markovketens zeiden. (Wat mij dan weer doet vermoeden dat ik ergens gewoon enkele getallen per ongeluk heb omgedraaid, maar ik kon niks vinden, dus we gaan gewoon door.)
 
@@ -70,8 +70,8 @@ Elke strategie tegenover elke andere strategie zetten zou _superveel_ tijd koste
 Speler 1 heeft strategie 1, speler 2 strategie 2, etc. De uitkomst is vrij duidelijk:
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieUno.png)
-  ![](/uploads/2017/08/KakerlakenStrategieUnoPlot.png)
+  ![](kakerlakenstrategieuno.webp)
+  ![](kakerlakenstrategieunoplot.webp)
 {{% /image-gallery %}}
 
 Speler 2 is enorm eerlijk; ze gelooft iedereen, en spreekt zelf altijd de waarheid. Zoals je ziet werkt dat niet in een blufspel. Als je kijkt naar het kaartverloop zie je dat speler 2 en speler 5 vrijwel elk pootje aan het einde strijden om wie de verliezer is. Ik denk dat vooral het feit dat speler 5 juist kaarten speelt die gevaarlijk zijn voor hemzelf het probleem is. (Want, speler 1 geeft bijvoorbeeld alles door, en die doet het best goed, dus daar kan het niet aan liggen.)
@@ -81,8 +81,8 @@ Speler 2 is enorm eerlijk; ze gelooft iedereen, en spreekt zelf altijd de waarhe
 Nu zetten we juist de bovenste strategieën tegen elkaar op: Speler 1 heeft strategie 4, speler 2 heeft strategie 5, etc.
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStragieDuo.png)
-  ![](/uploads/2017/08/KakerlakenStrategieDuoPlot.png)
+  ![](kakerlakenstragieduo.webp)
+  ![](kakerlakenstrategieduoplot.webp)
 {{% /image-gallery %}}
 
 Speler 2 heeft nu strategie 5 die het de vorige keer ook zo slecht deed, dus dat is redelijk logisch. Het is verrassend dat speler 3 zo slecht scoort, aangezien die strategie op het eerste gezicht zeer goed lijkt (en ik hem vaak met succes heb gebruikt). Grappig is wel dat, als je naar het spelverloop kijkt, speler 2 een hele tijd veruit de meeste kaarten heeft, maar uiteindelijk op het laatste moment speler 5 toch nog verliest (in dit specifieke geval).
@@ -92,8 +92,8 @@ Speler 2 heeft nu strategie 5 die het de vorige keer ook zo slecht deed, dus dat
 We zien nu drie dingen: strategie 2 is slecht, strategie 5 ook, en redelijk veel doorgeven is over het algemeen goed. Hieruit kunnen we een nieuwe selectie strategieën samenstellen die allemaal aan elkaar gewaagd zouden moeten zijn. Speler 1 => 1, Speler 2 => 3, Speler 3 => 4, Speler 4 => 7, Speler 5 => 8.
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieTrio-1.png)
-  ![](/uploads/2017/08/KakerlakenStrategieTrioPlot.png)
+  ![](kakerlakenstrategietrio-1.webp)
+  ![](kakerlakenstrategietrioplot.webp)
 {{% /image-gallery %}}
 
 Zoals ergens wel te verwachten, doet de "doe altijd dit" strategie (strategie 1) het veruit het slechtst.  De strategie die veruit het beste scoort is natuurlijk die van speler 2 (strategie 3), want die heeft niet één keer verloren! Ofwel, we concluderen dat strategie 3 en 8 het beste zijn.
@@ -110,8 +110,8 @@ Tot nog toe heb ik steeds elke speler dezelfde strategie gegeven uit de twee cat
   * Speler 6: 4 + 4
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieQuatro.png)
-  ![](/uploads/2017/08/KakerlakenStrategieQuatroPlot.png)
+  ![](kakerlakenstrategiequatro.webp)
+  ![](kakerlakenstrategiequatroplot.webp)
 {{% /image-gallery %}}
 
 En de verliezer is: speler 6. Vrij duidelijk. Daarnaast is ofwel strategie 4 (kaarten spelen die ongevaarlijk zijn voor jezelf) geen groot succes, ofwel strategie 3 (altijd niet geloven) niet. De volgende set combinaties:
@@ -123,8 +123,8 @@ En de verliezer is: speler 6. Vrij duidelijk. Daarnaast is ofwel strategie 4 (ka
   * Speler 5: 7 + 7
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieCinco.png)
-  ![](/uploads/2017/08/KakerlakenStrategieCincoPlot.png)
+  ![](kakerlakenstrategiecinco.webp)
+  ![](kakerlakenstrategiecincoplot.webp)
 {{% /image-gallery %}}
 
 Speler 4 en 2 hebben het in ieder geval niet zo goed voor mekaar, al is niet duidelijk waarom. (Wel is het knap dat zowel speler 5 als speler 3 in mijn gesimuleerde potje geen enkele kaart krijgt.)
@@ -138,8 +138,8 @@ Goed, de laatste combinaties
   * Speler 5: 8 + 8
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieSeis.png)
-  ![](/uploads/2017/08/KakerlakenStrategieSeisPlot.png)
+  ![](kakerlakenstrategieseis.webp)
+  ![](kakerlakenstrategieseisplot.webp)
 {{% /image-gallery %}}
 
 Nou, dat lijkt me duidelijk. Hieruit gaan we de vijf beste strategieën halen, en die als laatste simulatie tegen elkaar opzetten om de winnaar te bepalen!
@@ -155,8 +155,8 @@ Na de plots aandachtig bestudeerd te hebben, zijn de beste strategieën geworden
   * Speler 5: 3 + 7
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieSiete.png)
-  ![](/uploads/2017/08/KakerlakenStrategieSietePlot.png)
+  ![](kakerlakenstrategiesiete.webp)
+  ![](kakerlakenstrategiesieteplot.webp)
 {{% /image-gallery %}}
 
 De winnaar is ... strategie 3 + 7! Je hanteert altijd dezelfde kansen (50% de waarheid spreken, en 50% liegen), en als iemand een kaart aanbiedt die je nog niet veel hebt, moet je diegene niet geloven.
@@ -175,8 +175,8 @@ Dus we gaan helemaal los!
   * Speler 6: 4 + 4,7
 
 {{% image-gallery %}}
-  ![](/uploads/2017/08/KakerlakenStrategieOcho.png)
-  ![](/uploads/2017/08/KakerlakenStrategieOchoPlot.png)
+  ![](kakerlakenstrategieocho.webp)
+  ![](kakerlakenstrategieochoplot.webp)
 {{% /image-gallery %}}
 
 Tja, het wordt zo toch pijnlijk duidelijk. Strategie 3 + 7 verslaat al het andere. Er kan niks tegenop. Als je er extra strategieën bij gooit, verschilt het nog steeds weinig (de eerste 4 spelers hebben allemaal nagenoeg hetzelfde aantal potjes verloren). Dus je moet maar hopen dat de rest niet deze optimale strategie kent :p

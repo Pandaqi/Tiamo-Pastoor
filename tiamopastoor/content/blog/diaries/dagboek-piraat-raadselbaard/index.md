@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-09-16T19:32:05+00:00
 language: nl
 categories: ["Diary"]
-thumb: piraat_raadselbaard-header
+thumb: piraat-raadselbaard-header.webp
 layout: horizontal
 
 ---

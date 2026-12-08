@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2021/08/skyward_cover_result.webp
+thumb: skyward-cover-result.webp
 ---
 
 Onlangs heb ik de eerste twee boeken van de _Skyward_ serie gelezen: **Skyward (#1)** en **Starsight (#2)**.

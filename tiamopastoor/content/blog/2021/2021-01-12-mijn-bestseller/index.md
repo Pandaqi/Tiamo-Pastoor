@@ -56,13 +56,13 @@ Als je iets goed hebt afgerond, krijg je een vinkje. Als er nog iets mis is, kri
 
 Let op! Je kan ook een uitroepteken krijgen als je iets _anders_ verandert. In dit geval had ik net de "reclametekst" van mijn boek aangepast (door één woordje te veranderen) en werd ik ineens verrast met een error bij mijn omslag!
 
-![](/uploads/2021/09/bestseller-1_result.webp) 
+![](bestseller-1-result.webp) 
 
 ### Algemeen
 
 Dit deel heeft twee secties: _Algemeen_ en _Boekspecificaties_.
 
-![](/uploads/2021/09/bestseller-2_result.webp) 
+![](bestseller-2-result.webp) 
 
 De algemene informatie vraagt om je **Boektitel**. De Ondertitel, Auteur en Taal zijn optioneel. Toch raad ik aan om die allemaal zo goed mogelijk in te vullen, want je weet maar nooit wat mensen (of zoekmachines) gebruiken.
 
@@ -70,7 +70,7 @@ De algemene informatie vraagt om je **Boektitel**. De Ondertitel, Auteur en Taal
 Ik was in eerste instantie minder serieus en schreef bij mijn auteursprofiel slechts "Tiamo vind het raar om stukjes over zichzelf te schrijven, dus hij doet het lekker niet" Tja, toen stond dat ineens overal op het internet, dus ik heb het toch maar aangepast.
 {{% /remark %}}
 
-![](/uploads/2021/09/bestseller-3_result.webp) 
+![](bestseller-3-result.webp) 
 
 De boekspecificatie is het belangrijkere deel, waarbij alle onderdelen verplicht zijn.
 
@@ -96,7 +96,7 @@ Als je denkt "hé, mijn interface ziet er ietsje groter uit", dan heb je gelijk.
 
 ### ISBN
 
-![](/uploads/2021/09/bestseller-4_result.webp) 
+![](bestseller-4-result.webp) 
 
 Doet wat het zegt: koop hier een ISBN voor je boek. Dit is _verplicht_ als je het boek wilt verkopen via iets anders dan hun eigen webwinkel.
 
@@ -112,7 +112,7 @@ Iedereen die dit getal opzoekt, zal vinden dat Mijn Bestseller de _publisher_ is
 
 ### Manuscript
 
-![](/uploads/2021/09/bestseller-5_result.webp) 
+![](bestseller-5-result.webp) 
 
 Klik op één van die vierkanten bovenaan voor advies over opmaak en bestandsformaten.
 
@@ -124,13 +124,13 @@ In mijn geval klik ik steeds op het laatste vierkant, want die vertelt mij de in
 
 Upload je bestand, wacht een minuutje, en deze interface gaat naar "stap 2: controleer je drukproef"
 
-![](/uploads/2021/09/bestseller-6_result.webp) 
+![](bestseller-6-result.webp) 
 
 Hier laat hij zien hoeveel pagina's en kleurenpagina's het systeem heeft ontdekt! Klik op de rode knop om en PDF te krijgen van hoe _zij_ denken dat het geprint moet worden. Controleer dit altijd, van de eerste versie tot de laatste.
 
 ### Informatie
 
-![](/uploads/2021/09/bestseller-7_result.webp) 
+![](bestseller-7-result.webp) 
 
 Ook dit spreekt voor zich.
 
@@ -144,7 +144,7 @@ En _trefwoorden_ ... tja, ik weet nooit wat je daarmee moet :p (Ik heb hetzelfde
 
 ### Omslag maken
 
-![](/uploads/2021/09/bestseller-8_result.webp) 
+![](bestseller-8-result.webp) 
 
 Ze leveren een "omslagprogramma". Dan krijg je een aantal sjablonen, die je gedeeltelijk kunt aanpassen, waarin jouw beschrijving automatisch wordt ingevuld.
 
@@ -169,7 +169,7 @@ Als laatste moet je niet de _barcode_ vergeten. Je wilt natuurlijk geen belangri
 
 ### Prijs
 
-![](/uploads/2021/09/bestseller-9_result.webp) 
+![](bestseller-9-result.webp) 
 
 Wederom spreekt het voor zich: stel een prijs in, klik op "Bereken", en je krijgt te zien wat het oplevert.
 
@@ -193,7 +193,7 @@ Dit is ook de plek om **je eigen proefexemplaar te bestellen**. Dat is véél go
 
 En dat is het!
 
-![](/uploads/2021/09/bestseller-10_result.webp) 
+![](bestseller-10-result.webp) 
 
 Onderaan staan twee dingen die je moet accepteren en dan klik je op de knop! Je hebt een boek gepubliceerd!
 
@@ -368,16 +368,16 @@ Je moet het zo zien: begin dit jaar had ik één boek gemaakt in mijn hele leven
  [2]: /books/de-konijnenklas
  [3]: /books/vierkante-ogre/
  [4]: https://mijnbestseller.nl
- [5]: /uploads/2021/09/bestseller-1_result.webp
- [6]: /uploads/2021/09/bestseller-2_result.webp
- [7]: /uploads/2021/09/bestseller-3_result.webp
- [8]: /uploads/2021/09/bestseller-4_result.webp
- [9]: /uploads/2021/09/bestseller-5_result.webp
- [10]: /uploads/2021/09/bestseller-6_result.webp
- [11]: /uploads/2021/09/bestseller-7_result.webp
- [12]: /uploads/2021/09/bestseller-8_result.webp
+ [5]: bestseller-1-result.webp
+ [6]: bestseller-2-result.webp
+ [7]: bestseller-3-result.webp
+ [8]: bestseller-4-result.webp
+ [9]: bestseller-5-result.webp
+ [10]: bestseller-6-result.webp
+ [11]: bestseller-7-result.webp
+ [12]: bestseller-8-result.webp
  [13]: https://fonts.google.com
  [14]: https://coolors.co
- [15]: /uploads/2021/09/bestseller-9_result.webp
- [16]: /uploads/2021/09/bestseller-10_result.webp
+ [15]: bestseller-9-result.webp
+ [16]: bestseller-10-result.webp
  [17]: /blog/2021/2021-01-12-self-publishing-zwart-wit/

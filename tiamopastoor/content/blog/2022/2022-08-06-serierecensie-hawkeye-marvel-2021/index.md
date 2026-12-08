@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/hawkeye_series_cover.webp
+thumb: hawkeye-series-cover.webp
 ---
 
 Na [Loki](/blog/2022/2022-07-13-serierecensie-loki-marvel-2021/) was het tijd voor de volgende serie van Marvel: **Hawkeye**.

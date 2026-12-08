@@ -3,7 +3,7 @@ title: Pirate Riddlebeard
 author: tiamopastoor
 date: 2022-07-17T14:00:00+00:00
 language: nl
-thumb: /uploads/2022/07/pirate_riddlebeard_header.webp
+thumb: pirate-riddlebeard-header.webp
 categories:
   - Games
 
@@ -16,7 +16,7 @@ Het begon met een interesse in iets dat ik "logische puzzelspellen met unieke hi
 
 Je krijgt een gezamenlijke kaart. Je doel is om als eerste één speciaal vakje te vinden. In dit geval is het natuurlijk de **locatie van de schat.**
 
-![](/uploads/2022/07/NDHU-Riddlebeard-Map.png) 
+![](ndhu-riddlebeard-map.webp) 
 
 Hoe doe je dat? Elke speler krijgt ook een _geheim_ kaartje met _hints_. Bijvoorbeeld: 
 
@@ -101,7 +101,7 @@ Ja, dat lees je goed: de website genereert ter plekke een PDF met het _materiaal
 
 In dit geval is het heel simpel: het plaatst de achtergrond voor hintkaartjes ( = een plaatje dat ik met de hand heb getekend), plakt er de tekst overheen ( = de hints zelf), en zet het in een nieuwe pagina in de PDF.
 
-![](/uploads/2022/07/NDHU-Riddlebeard-Hints.png) 
+![](ndhu-riddlebeard-hints.webp) 
 
 Maar zie je de potentie? Zie je wat je hiermee kunt? 
 

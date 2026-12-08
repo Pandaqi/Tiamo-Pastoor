@@ -69,7 +69,7 @@ Prentenboeken hebben doorgaans grotere pagina's. Dat is makkelijker vast te pakk
 
 Het liefst een lekker groot en leesbaar lettertype. Het is heel verleidelijk om een meer "bijzonder" lettertype te pakken, of om het kleiner te maken zodat er meer op de pagina past, maar doe het niet. Leesbaarheid staat voorop, voor zowel de ouder als het kind dat misschien nog niet alle letters even machtig is.
 
-![](/uploads/2021/09/prentenboek-maak-1_result.webp)
+![](prentenboek-maak-1-result.webp)
 
 ### Invulling van de pagina
 
@@ -79,7 +79,7 @@ Je hebt ook een soort "tussenvorm" van prentenboeken (die ik even _prentenromans
 
 Zowel prentenboeken (10-30 pagina's) als prentenromans zijn prima ... maar je moet wel weten welke van de twee je aan het maken bent.
 
-![](/uploads/2021/09/prentenboek-maak-2_result.webp)
+![](prentenboek-maak-2-result.webp)
 
 ### Poëzie of Proza?
 
@@ -235,7 +235,7 @@ Uiteindelijk besloot ik dus om die twee stappen te splitsen. Dat ziet er als vol
   * Ga terug naar **Krita.** Maak de nodige aanpassingen in het lijnwerk en kleur dan alles in.
   * Als dit af is, plak je de gekleurde pagina's weer achter de tekst in Designer, en je bent klaar! (Designer kan, net als andere programma's van diens soort, direct alles exporteren als een PDF met de juiste pagina's op de juiste grootte.)
 
-![](/uploads/2021/09/prentenboek-maak-3_result.webp) 
+![](prentenboek-maak-3-result.webp) 
 
 {{% example %}}
 *Zo kom je erachter dat sommige tekst te dicht bij de rand staat, of dat het in de praktijk makkelijk is om over een bepaalde zin heen te lezen.
@@ -277,7 +277,7 @@ Het liefst wil je plaatjes die iets van _actie_ weergeven. Iets dat spannend is,
 De tekst zegt misschien simpelweg "Eva liep de enge kamer in". Het is dan aan de _tekening_ om dit kracht bij te zetten, door allerlei enge dingen in de kamer te plaatsen, het bange gezicht van Eva te laten zien, en een cliffhanger toe te voegen (zoals twee mysterieuze ogen die ineens achter haar opduiken).
 {{% /example %}}
 
-![](/uploads/2021/09/prentenboek-maak-4_result.webp) 
+![](prentenboek-maak-4-result.webp) 
 
 Ik moet toegeven dat dit lastig is. Sommige dingen die ik in dit artikel schrijf, heb ik pas echt geleerd ná het maken van deze prentenboeken. En dat is oké. Ik stel voor dat je eerst überhaupt leert tekenen en plaatjes produceren. Pas _daarna_ kan je bezig gaan met deze tekeningen zo _effectief_ mogelijk maken.
 
@@ -312,7 +312,7 @@ Maar het kan nooit kwaad om die identeit vast te leggen. Denk aan:
 
 Vind een identiteit die je leuk lijkt en houd je daar te allen tijde aan. Dit voelt misschien als een onnodige restrictie, maar het zorgt _juist_ voor meer creativiteit en meer zekerheid in de plaatjes.
 
-![](/uploads/2021/09/prentenboek-maak-5_result.webp) 
+![](prentenboek-maak-5-result.webp) 
 
 ### Wat maakt dit medium uniek?
 
@@ -340,7 +340,7 @@ In Vierkante Ogre is de eerste pagina van elk hoofdstuk opgebouwd uit _veelhoeke
 Waarom? Nou, omdat je op die pagina's kijkt _vanuit de ogen van de Ogre_ en hij ziet de wereld wazig en hoekig. Maar tijdens het verhaal verbetert zijn zicht langzaamaan. Door de plaatjes hierop aan te passen, ga je extra mee in de belevingswereld van de hoofdpersoon.
 {{% /example %}}
 
-![](/uploads/2021/09/prentenboek-maak-6_result.webp) 
+![](prentenboek-maak-6-result.webp) 
 
 ### Een praktijkvoorbeeld
 
@@ -362,7 +362,7 @@ Uiteindelijk heb ik de voorkant van het boek als allerlaatste getekend. Ook dat 
 
 Toen al het lijnwerk af was, heb ik het geprint en daarna even laten rusten. Zo kan je nieuwe ideeën opdoen en even later met een frisse blik beginnen met het inkleuren. (Anders raak je al snel in een sleur en ben je niet zo creatief meer, is mijn ervaring.) Het inkleuren duurde significant langer dan het lijnwerk tekenen, maar dat komt ook omdat ik daar minder ervaring mee heb.
 
-![](/uploads/2021/09/prentenboek-maak-7_result.webp) 
+![](prentenboek-maak-7-result.webp) 
 
 ### Praktische tips
 
@@ -416,7 +416,7 @@ Ik denk dat het tijd is dat meer mensen opstaan om kinderboeken te maken. Mensen
 
 Tot zover mijn opwindende speech. Zoals ik al zei: ga dat boek maken!
 
- [1]: /uploads/2021/09/prentenboek-maak-1_result.webp
- [2]: /uploads/2021/09/prentenboek-maak-2_result.webp
+ [1]: prentenboek-maak-1-result.webp
+ [2]: prentenboek-maak-2-result.webp
  [3]: /blog/2018/2018-10-14-brave-new-books/
  [4]: /blog/2021/2021-01-12-mijn-bestseller/

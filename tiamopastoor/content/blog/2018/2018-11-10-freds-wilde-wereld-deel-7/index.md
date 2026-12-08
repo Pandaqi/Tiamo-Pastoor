@@ -8,7 +8,7 @@ categories:
 
 ---
 
-![](freds_wilde_wereld_7.webp)
+![](freds-wilde-wereld-7.webp)
 
 Deze tekening heb ik gemaakt in een rijdende en vooral wiebelende auto :p Daarom zijn veel lijnen wat wiebeliger. (Dat schijnt geen woord te zijn, maar ik vind van wel.)
 

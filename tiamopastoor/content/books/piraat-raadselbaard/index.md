@@ -3,7 +3,7 @@ title: Piraat Raadselbaard
 author: tiamopastoor
 date: 2022-08-10T10:39:00+00:00
 dateReleased: 2023-05-12
-thumb: piraat_raadselbaard-header
+thumb: piraat-raadselbaard-header.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -93,8 +93,8 @@ Het staat ook op zo'n beetje alle andere muziekstreamingsdiensten. Zoek op "Pira
 Hieronder staan plaatjes van een fysiek exemplaar (mijn eigen proefdruk). De pagina's in het boek zijn compleet willekeurig uitgezocht. Als je de kaarten wilt zien, raad ik dus de link bovenaan de pagina aan waar je de kleurenexemplaren kan downloaden.
 
 {{% image-gallery %}}
-![](piraat_raadselbaard_cover.webp)
-![](piraat_raadselbaard_back.webp)
-![](piraat_raadselbaard_binnenkant_1.webp)
-![](piraat_raadselbaard_binnenkant_2.webp)
+![](piraat-raadselbaard-cover.webp)
+![](piraat-raadselbaard-back.webp)
+![](piraat-raadselbaard-binnenkant-1.webp)
+![](piraat-raadselbaard-binnenkant-2.webp)
 {{% /image-gallery %}}

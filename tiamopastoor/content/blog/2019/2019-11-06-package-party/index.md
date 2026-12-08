@@ -3,7 +3,7 @@ title: Package Party!
 author: tiamopastoor
 date: 2019-11-06T10:22:00+00:00
 language: nl
-thumb: /uploads/2019/11/cover_itch_result.webp
+thumb: cover-itch-result.webp
 categories:
   - Games
 
@@ -13,9 +13,9 @@ Jaja, het is weer die tijd van het jaar: ik ben druk bezig geweest met een groot
 Deze keer is het een gezellig computerspel genaamd **Package Party**. (Hoewel die naam eventueel nog gaat veranderen.)
 
 {{% image-gallery %}}
-![](/uploads/2019/11/for_NDHU_result.webp)
-![](/uploads/2019/11/for_NDHU_2_result.webp)
-![](/uploads/2019/11/for_NDHU_3_result.webp)
+![](for-ndhu-result.webp)
+![](for-ndhu-2-result.webp)
+![](for-ndhu-3-result.webp)
 {{% /image-gallery %}}
 
 Het is een **couch co-op** spel, wat betekent dat

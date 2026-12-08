@@ -42,8 +42,8 @@ Dus, wat doen we? De exponentiële verdeling! Deze wordt vrijwel altijd gebruikt
 We spelen met drie spelers.
 
 {{% image-gallery %}}
-  ![](/uploads/2017/09/CheckWiskunde.png)
-  ![](/uploads/2017/09/CheckWiskundePlot.png)
+  ![](checkwiskunde.webp)
+  ![](checkwiskundeplot.webp)
 {{% /image-gallery %}}
 
 Speler 1 gaat het best, speler 2 en 4 minder goed, en speler 3 wint gewoon helemaal niks.
@@ -53,8 +53,8 @@ _Opmerking_: in de grafiek lijkt het alsof spelers terugkomen uit de dood. De re
 Ik heb hem nog een keer gedaan, voor de zekerheid:
 
 {{% image-gallery %}}
-  ![](/uploads/2017/09/MetFlauwStrategie.png)
-  ![](/uploads/2017/09/CheckFlauwStrategiePlot.png)
+  ![](metflauwstrategie.webp)
+  ![](checkflauwstrategieplot.webp)
 {{% /image-gallery %}}
 
 En dat geeft hetzelfde beeld. Zoals je ziet gaat onze flauwe speler 4 de hele tijd op en neer in het spelverloop (grafiek rechts)---maar in dit specifieke potje komt hij daarmee wel als winnaar uit de bus!
@@ -65,8 +65,8 @@ Hoe dan ook, speler 1 blijft de overduidelijke winnaar. Dat moet veranderen.
   * We verwisselen speler 2 met een flauwe speler die om de vijf rondes op de bel slaat, alleen wanneer de stapel 11 of meer kaarten bevat.
 
 {{% image-gallery %}}
-  ![](/uploads/2017/09/FlauweSpelerHogeStapel.png)
-  ![](/uploads/2017/09/FlauweSpelerHogeStapelPlot-1.png)
+  ![](flauwespelerhogestapel.webp)
+  ![](flauwespelerhogestapelplot-1.webp)
 {{% /image-gallery %}}
 
 Zoals je ziet, speler 3 is niet bepaald succesvol, maar speler 2 wel degelijk! Ze slaat alleen op de bel als de stapel groot is, maar ze spreid haar kansen, en slaat alleen eens in de vijf beurten. Dat lijkt te werken. In het spelverloop zien we waarom: speler 3 gaat vrij snel ten onder, terwijl speler 2 steeds en grote slag slaat en het lang volhoudt. (De potjes worden wel lang zeg.)
@@ -94,8 +94,8 @@ Anderzijds, als de vorige drie kaarten 2 aardbeien, 1 framboos en 2 bananen ware
 Dit is een doorslaand succes:
 
 {{% image-gallery %}}
-  ![](/uploads/2017/09/FlauweMaarSlimmeSPeler.png)
-  ![](/uploads/2017/09/FlauweMaarSlimmeSpelerPlot.png)
+  ![](flauwemaarslimmespeler.webp)
+  ![](flauwemaarslimmespelerplot.webp)
 {{% /image-gallery %}}
 
 Speler 3 degradeert de rest tot amateuristische dwergen!

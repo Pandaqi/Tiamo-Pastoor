@@ -9,7 +9,7 @@ categories:
 ---
 Het is laat op de avond. Wat zeg ik, het is al middernacht geweest. In gedachten loop ik naar het toilet, totdat ik in mijn ooghoek iets raars zie. Er slingert iets langs mijn voeten. Iets wat daar niet hoort te zijn. Gelukkig ben ik een fatsoenlijke detective en heb ik meteen bewijsmateriaal vastgelegd:
 
-![](/uploads/2021/09/WhatsApp-Image-2018-09-23-at-01.25.15_result.webp)
+![](whatsapp-image-2018-09-23-at-01-25-15-result.webp)
 
 Beduusd en verward ruim ik de rommel op en ga zo snel mogelijk naar bed. Ik had dus écht geen zin in toiletpapiergeesten.
 

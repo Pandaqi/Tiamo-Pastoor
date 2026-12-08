@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H7-NapoleonHypothetisch_result.webp) 
+![](h7-napoleonhypothetisch-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -19,5 +19,5 @@ In plaats daarvan mocht ik een bizarre hypothetische situatie bedenken en uittek
 
 (Credits gaan naar het YouTube kanaal _OverSimplified_ voor de tekening van Napoleon. Ik keek toevallig diens laatste video vlak voordat ik deze cartoon tekende, dus dat inspireerde me. Sowieso een leuk kanaal.)
 
- [1]: /uploads/2021/07/H7-NapoleonHypothetisch.jpg
+ [1]: h7-napoleonhypothetisch-result.webp
  [2]: /books/het-boek-tegen-school/

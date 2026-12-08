@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H1-GevaarlijkeSituatie_result.webp) 
+![](h1-gevaarlijkesituatie-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -15,5 +15,5 @@ Hij staat bij een stukje, helemaal aan het begin, dat vertelt dat je altijd _zel
 
 Maar hoewel het leuk is om zo'n duidelijk principe te geven ... ligt de realiteit natuurlijk genuanceerder. In levensbedreigende of urgente situaties moet je maar even direct aannemen wat mensen zeggen. Vandaar de cartoon 🙂
 
- [1]: /uploads/2021/07/H1-GevaarlijkeSituatie_result.webp
+ [1]: h1-gevaarlijkesituatie-result.webp
  [2]: /books/het-boek-tegen-school/

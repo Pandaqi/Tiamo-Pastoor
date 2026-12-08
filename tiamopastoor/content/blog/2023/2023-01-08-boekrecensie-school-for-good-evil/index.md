@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2022/11/school_for_good_and_evil-1.webp
+thumb: school-for-good-and-evil-1.webp
 ---
 
 Ik ga deze recensie kort houden. Korter dan dit onnodige lange boek, in ieder geval.

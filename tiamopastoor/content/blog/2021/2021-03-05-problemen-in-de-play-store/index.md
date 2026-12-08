@@ -3,7 +3,7 @@ title: Problemen in de Play Store
 author: tiamopastoor
 date: 2021-03-05T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/02/WebsiteAssets-WideLogo_result.webp
+thumb: websiteassets-widelogo-result.webp
 categories:
   - Games
 

@@ -3,7 +3,7 @@ title: Own Goals Not Allowed
 author: tiamopastoor
 date: 2022-10-25T14:00:00+00:00
 language: nl
-thumb: /uploads/2022/07/banner_wide.webp
+thumb: banner-wide.webp
 categories:
   - Games
 

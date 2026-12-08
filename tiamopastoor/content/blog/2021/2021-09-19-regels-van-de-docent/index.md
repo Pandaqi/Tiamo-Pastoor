@@ -6,7 +6,7 @@ language: nl
 categories:
   - Cartoons
 
-thumb: /uploads/2021/07/H2-RareRegeltjes_result.webp
+thumb: h2-rareregeltjes-result.webp
 ---
 
 Deze cartoon komt uit [Het Boek Tegen School][1]!

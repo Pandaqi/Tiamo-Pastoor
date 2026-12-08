@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/loki_banner-1.webp
+thumb: loki-banner-1.webp
 ---
 
 Na het (eindelijk) kijken van [WandaVision](/blog/2022/2022-07-09-serierecensie-wandavision-marvel-2021/) was het natuurlijk tijd voor de volgende serie van deze Marvelfase: Loki. (Je snapt wel dat je de komende tijd ook dingen over de andere series en films van de laatste jaren kan verwachten.)

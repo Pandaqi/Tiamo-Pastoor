@@ -41,7 +41,7 @@ Met behulp van **neurale netwerken** en **evolutie**!
 
 Elke computerspeler maakt zijn beslissingen aan de hand van zijn persoonlijke neurale netwerk. Het heet een neuraal netwerk omdat het een simpele weergave is van het menselijk brein, en het helpt ook om er zo over na te denken. Net als in ons brein, maken we een stel neuronen, waartussen signalen worden afgevuurd (of juist niet). (We zeggen ook wel dat een neuron _activeert_ of _oplicht_ als deze een signaal afvuurt.)
 
-![](/uploads/2018/04/Machine-Learning-Transparent-01-1.png) 
+![](machine-learning-transparent-01-1.webp) 
 
 Oftewel, zo'n netwerk is gevuld met computerversies van "neuronen". Deze krijgen de signalen binnen, voeren een berekening uit, en sturen vervolgens een nieuw signaal verder. Dit is machine learning in een notendop: de computer leert zichzelf _welke berekening hij moet uitvoeren bij elke neuron._
 
@@ -92,7 +92,7 @@ Het voortplanten zelf gaat dan als volgt:
 
 Nu heb je een geheel nieuw netwerk (de "baby" van de twee ouders) om de populatie mee aan te vullen.
 
-![](/uploads/2018/04/Machine-Learning-Voortplanting-02.png) 
+![](machine-learning-voortplanting-02.webp) 
 
 **Opmerking:** in eerdere code betekende een mutatie dat ik één getal _compleet veranderde_. Ik verving een gewicht of bias door een willekeurig nieuw getal. Zoals je verwacht: dat werkte niet. Het is ook niet realistisch. Als een kind een bepaalde mutatie heeft, dan is niet ineens de helft van zijn DNA compleet anders dan dat van de ouders. Nee, dan is één specifiek gen veranderd.
 
@@ -140,19 +140,19 @@ Linksboven kun je het hele neurale netwerk van de speler zien, inclusief de geta
 
 Laten we beginnen.
 
-{{% video src="machine_learning_1.mp4" %}}
+{{% video src="machine-learning-1.mp4" %}}
 
 Zoals verwacht doen de eerste paar generaties het verschrikkelijk slecht. De netwerken zijn zo goed als willekeurig, en de gemiddelde tijd dat een speler op het scherm blijft is zo'n 3 seconden.
 
-{{% video src="machine_learning_2.mp4" %}}
+{{% video src="machine-learning-2.mp4" %}}
 
 Pas vanaf generatie 4 of 5 begint dit getal omhoog te schieten. Nog steeds zijn veel spelers té willekeurig om het goed te doen, maar enkele spelers zijn al in staat om goed lang te overleven.
 
-{{% video src="machine_learning_3.mp4" %}}
+{{% video src="machine-learning-3.mp4" %}}
 
 Vanaf nu springt de kwaliteit van de spelers een beetje heen en weer, maar vanaf generatie 30 is de gemiddelde tijd bijna de volle 20 seconden. Sommige spelers zijn toevallig slecht gemuteerd, maar de meeste spelers overleven lang. Hoe doen ze dit? Weg gaan van de kant ... en dan stilstaan.
 
-{{% video src="machine_learning_4.mp4" %}}
+{{% video src="machine-learning-4.mp4" %}}
 
 Hieronder een video van het hele proces, versneld, van generatie 0 tot wanneer ik het genoeg vind geweest. Eens in de zoveel tijd stop ik even om te kijken hoe de huidige spelers bewegen.
 
@@ -162,5 +162,5 @@ Dat stilstaan maakt me een beetje verdrietig. Het is saai. Maar, dit eerste expe
 
 Dus, voor het volgende experiment zal ik zeggen dat de speler _altijd_ vooruit blijft bewegen, en dat de computer slechts kan _sturen_. (Als dat experiment komt. Ik wil dit blog eigenlijk vooral houden voor schrijfwerk en weggaan van wiskunde/programmeren.)
 
- [1]: /uploads/2018/04/Machine-Learning-Transparent-01-1.png
- [2]: /uploads/2018/04/Machine-Learning-Voortplanting-02.png
+ [1]: machine-learning-transparent-01-1.webp
+ [2]: machine-learning-voortplanting-02.webp

@@ -11,7 +11,7 @@ Wie is de Mol is weer begonnen! En ook dit jaar zit er een app bij waarmee je pu
 
 Als wiskundige voel ik dan ook de verplichting om deze app te simuleren, en zo uit te vogelen wat (gemiddeld genomen) de beste strategie is om toe te passen. Ga ik op twee mensen stemmen? Ga ik altijd op drie mensen stemmen? Stem ik altijd op vier mensen, behalve voor de finale? We zullen het zien.
 
-![](/uploads/2020/08/Naamlogo-verkleind_result.webp)
+![](naamlogo-verkleind-result.webp)
 
 {{% update %}}
 Dit artikel is inmiddels enkele jaren oud. De app is ietsje anders inmiddels, dus dit onderzoek zal niet helemaal juist meer zijn.
@@ -37,7 +37,7 @@ Dus, strategie 1 is dat je altijd één persoon kiest, strategie 2 als je altijd
 
 De resultaten zijn als volgt:
 
-![](/uploads/2018/01/WIDM-Eerste-Poging.png)
+![](widm-eerste-poging.webp)
 
 _Wat is dit?_
 
@@ -60,9 +60,9 @@ Dus, we beginnen nu met dezelfde strategieën, maar in de finale doet men iets a
 Dit zijn respectievelijk de resultaten:
 
 {{% image-gallery %}}
-![](/uploads/2018/01/WIDM-Tweede-Poging-1.png)
-![](/uploads/2018/01/WIDM-Tweede-Poging-2.png)
-![](/uploads/2018/01/WIDM-Tweede-Poging-3.png)
+![](widm-tweede-poging-1.webp)
+![](widm-tweede-poging-2.webp)
+![](widm-tweede-poging-3.webp)
 {{% /image-gallery %}}
 
 Het maakt eigenlijk nauwelijks verschil, waarom ik een beetje treurig ben 🙁
@@ -77,7 +77,7 @@ Ik stelde in dat de computer altijd vlak voor de finale zijn keuzes moet herover
 
 **Belangrijke opmerking!** Het was op dit moment dat ik besefte dat ik een ronde teveel deed in mijn simulatie. Dus, alle voorgaande resultaten moeten gedeeld door 2.
 
-![Derde poging WIDM simulatie.](/uploads/2018/01/WIDM-Ik-haat-mezelf.png)
+![Derde poging WIDM simulatie.](widm-ik-haat-mezelf.webp)
 
 Zoals je ziet zijn alle strategieën nu ineens (ongeveer) even goed. Blijkbaar is het niet verstandig om te wisselen voor de finale, als je het tot dan toe steeds (of meestal) goed had.
 
@@ -131,7 +131,7 @@ Als laatste wil ik dus de Monty Hall-strategie proberen. Als géén van jouw gek
 
 Zo! Dan nu eindelijk de resultaten van de Monty-Hall methode:
 
-![](/uploads/2018/01/WIDM-Poging-4.png)
+![](widm-poging-4.webp)
 
 Jup, dat werkt :p Veel beter dan dit gaat het niet worden ben ik bang.
 

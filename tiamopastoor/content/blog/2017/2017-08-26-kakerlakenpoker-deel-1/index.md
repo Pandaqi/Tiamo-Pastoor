@@ -73,11 +73,11 @@ We introduceren drie imaginaire spelers:
 
 We gaan ervan uit dat spelers even graag naar beide andere spelers geven. (Dus 50% kans dat A aan B geeft, en 50% dat A aan C geeft.) Als we voor elke speler kijken wat de kans is dat ze een kaart succesvol bij een andere speler krijgen, ziet de Markovketen er zo uit:
 
-![](kakerlaken_markovketen.webp)
+![](kakerlaken-markovketen.webp)
 
 _Top! En nu?_ Nu kunnen we volgens een formule die ik niet helemaal ga uitleggen de _limietverdeling_ berekenen. Ofwel: stel we zouden oneindig veel rondes spelen, welke fractie van de tijd zal een kaart bij een speler belanden? Ook al doen we nu of onze neus bloedt qua enkele regels en restricties, de uitkomst zou een goede benadering moeten zijn.
 
-![](kakerlaken_markovketen_uitkomst.webp)
+![](kakerlaken-markovketen-uitkomst.webp)
 
 Zoals je ziet gaat speler C waarschijnlijk verliezen, en heeft speler A het goed voor elkaar. Teveel doorgeven is een slechte zaak, en consistent hetzelfde doen is te voorspelbaar. Wat we hiervan leren is dat ons vermoeden wordt bevestigd: evenwichtig spelen is goed. (En dat Markovketens veel rekenwerk zijn, en ik daarom het voorbeeld niet ga uitbreiden voor meer dan 3 spelers.)
 

@@ -1,0 +1,21 @@
+{{- $src := .Params.thumb -}}
+{{- if and (not $src) .IsPage (in (slice "blog" "books") .Type) -}}
+  {{- $src = partial "func/get-default-thumbnail.html" . -}}
+{{- end -}}
+{{- $url := "" -}}
+{{- if $src -}}
+  {{- if not (in $src ".") -}}
+    {{- $src = printf "%s.webp" $src -}}
+  {{- end -}}
+  {{- if or (hasPrefix $src "http") (hasPrefix $src "/") -}}
+    {{- $url = $src -}}
+  {{- else -}}
+    {{- $candidate := printf "content%s%s" .RelPermalink $src -}}
+    {{- if fileExists $candidate -}}
+      {{- $url = printf "%s%s" .RelPermalink $src -}}
+    {{- else if fileExists (printf "static%s" $src) -}}
+      {{- $url = printf "/%s" $src -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $url -}}

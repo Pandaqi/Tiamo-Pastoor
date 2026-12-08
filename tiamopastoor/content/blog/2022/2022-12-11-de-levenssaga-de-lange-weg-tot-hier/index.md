@@ -2,7 +2,7 @@
 title: 'De Levenssaga: de lange weg tot hier'
 author: tiamopastoor
 date: 2022-12-11T15:00:00+00:00
-thumb: /uploads/2022/11/levenssaga_portrait_logo
+thumb: levenssaga-portrait-logo.webp
 layout: horizontal
 language: nl
 categories:
@@ -34,9 +34,9 @@ Deze allereerste verhalen waren geschreven in een tijd vóórdat de hele wereld 
 De eerste verhalen hadden een _slechte opmaak_ (lelijk lettertype, een muur van tekst, onduidelijke kopjes) en _veel te lange kronkelende zinnen_. De verhalen hieronder zijn "De Muzikale Musketiers", "De Uilen van Cora" en "De Pluizenaars"
 
 {{% image-gallery %}}
-![](/uploads/2022/08/NDHU_muzikale_musketiers_oud.webp)
-![](/uploads/2022/08/NDHU_pluizenaars_oud.webp)
-![](/uploads/2022/08/NDHU_uilen_van_cora_oud.webp)
+![](ndhu-muzikale-musketiers-oud.webp)
+![](ndhu-pluizenaars-oud.webp)
+![](ndhu-uilen-van-cora-oud.webp)
 {{% /image-gallery %}}
 
 Het is werkelijk waar een _wonder_ dat ik dit zelf kon lezen én dat enkele vrienden/familie het lazen.
@@ -44,9 +44,9 @@ Het is werkelijk waar een _wonder_ dat ik dit zelf kon lezen én dat enkele vrie
 Toen leerde ik het belang van verhalen _editen_ en kreeg feedback (hoewel zeer weinig en zeer cryptisch). Hieronder staan notities rondom "De Pluizenaars" en een verbeterd eerste hoofdstuk voor "De Uilen van Cora" en "De Kanskeerders". Je ziet dat ik de tekst al meer opbreek, kortere zinnen schrijf, het verhaal op een meer interessante plek laat beginnen. Maar het is verder nog niet geweldig.
 
 {{% image-gallery %}}
-![](/uploads/2022/08/NDHU_kanskeerders_nieuw.webp)
-![](/uploads/2022/08/NDHU_pluizenaars_nieuw.webp)
-![](/uploads/2022/08/NDHU_uilen_van_cora_nieuw.webp)
+![](ndhu-kanskeerders-nieuw.webp)
+![](ndhu-pluizenaars-nieuw.webp)
+![](ndhu-uilen-van-cora-nieuw.webp)
 {{% /image-gallery %}}
 
 Ik vond de blanco voorkanten van de verhalen wat saai en eentonig. (Alleen de _naam_ van het verhaal, verder helemaal leeg.) Zeker als de saga groter werd, wilde ik de verhalen meer differentiëren, meer unieke voorkanten geven.
@@ -54,8 +54,8 @@ Ik vond de blanco voorkanten van de verhalen wat saai en eentonig. (Alleen de _n
 Dus ik besloot elk verhaal een kort _gedicht_ te geven. Dit vertelt dan ongeveer waar het verhaal over gaat en wat je kunt verwachten. (Paste ook in het idee van een soort sprookjes of mythes.) Op hetzelfde moment leerde ik weer meer over goed schrijven en lay-out. Hieronder de voorkant en eerste pagina van de "Muzikale Musketiers" op dit punt.
 
 {{% image-gallery %}}
-![](/uploads/2022/08/NDHU_muzikale_musketiers_nieuw.webp)
-![](/uploads/2022/08/NDHU_muzikale_musketiers_nieuw_voorkant.webp)
+![](ndhu-muzikale-musketiers-nieuw.webp)
+![](ndhu-muzikale-musketiers-nieuw-voorkant.webp)
 {{% /image-gallery %}}
 
 Oké, we komen in de buurt van iets professioneels. Hier zit een idee achter. Dit is "leesbaar". 
@@ -67,8 +67,8 @@ En toen besefte ik eindelijk dat echte boeken natuurlijk (bijna) nooit A4 formaa
 Dit is de voorkant en het eerste hoofdstuk van "De Verbannen Familie", wat uiteindelijk het eerste verhaal van de hele saga werd.
 
 {{% image-gallery %}}
-![](/uploads/2022/08/NDHU_verbannen_familie.webp)
-![](/uploads/2022/08/NDHU_verbannen_familie_voorkant.webp)
+![](ndhu-verbannen-familie.webp)
+![](ndhu-verbannen-familie-voorkant.webp)
 {{% /image-gallery %}}
 
 En zo werden de verhalen dus steeds beter, professioneler, makkelijker te lezen. De latere papieren versies, zeker van latere verhalen, heb ik niet meer ... want die heb ik aan anderen gegeven en nooit teruggekregen. Dus die moeten enigszins goed zijn geweest.

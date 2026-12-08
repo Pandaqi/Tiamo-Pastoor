@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2021/09/shadow-and-bone_result.webp
+thumb: shadow-and-bone-result.webp
 ---
 
 Vandaag wil ik even kort mijn gedachten geven over _Shadow & Bone_ (seizoen 1), de Netflix-adaptatie van zowel de Grishatrilogie als de Kraaienduologie. 

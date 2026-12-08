@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-08-03T10:04:58+00:00
 language: nl
 categories: ["Diary"]
-thumb: levenssaga_portrait_logo.webp
+thumb: levenssaga-portrait-logo.webp
 layout: horizontal
 
 ---

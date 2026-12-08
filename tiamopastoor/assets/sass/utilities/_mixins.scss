@@ -1,0 +1,46 @@
+@use "../tokens/tokens" as *;
+
+@mixin flex-center() {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+@mixin remove-standard-list-style() {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        margin: $s-6;
+        padding: 0;
+        display: inline-block;
+    }
+}
+
+@mixin heading-font() {
+    font-family: $font-heading;
+}
+
+@mixin body-font() {
+    font-family: $font-body;
+}
+
+@mixin transition-surface() {
+    transition: filter $duration-base, transform $duration-base;
+}
+
+@mixin card-hover() {
+    filter: drop-shadow($shadow-card-hover) brightness($brightness-card-hover);
+    transform: scale($scale-card-hover);
+    z-index: 10000;
+}
+
+@mixin inline-link() {
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: $border-link-strong;
+    transition: color $duration-base;
+}

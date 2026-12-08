@@ -45,11 +45,11 @@ Het fijne aan Pumbo is dat ze een algemene drukker zijn, dus je kunt je project 
 
 Aangezien ik géén zekerheid heb dat mijn boek veel zal verkopen, en géén bak geld om risico's mee te nemen, koos ik voor POD.
 
-![](/uploads/2022/07/Pumbo-NieuwProject-1.webp) 
+![](pumbo-nieuwproject-1.webp) 
 
 Daarna moet je wat basisinformatie invullen: grootte, papiersoort, afwerking en natuurlijk de titel.
 
-![](/uploads/2022/07/Pumbo-NieuwProject-2.webp) 
+![](pumbo-nieuwproject-2.webp) 
 
 ## Stap 1: De rest van de informatie 
 
@@ -57,13 +57,13 @@ Gefeliciteerd, je nieuwe project is definitief toegevoegd aan je "beheer" pagina
 
 Ik kan me voorstellen, echter, dat dit _overweldigend_ wordt zodra je 5+ boeken hebt uitgegeven.
 
-![](/uploads/2022/07/Pumbo-Artikel-BeheerOverzicht.webp) 
+![](pumbo-artikel-beheeroverzicht.webp) 
 
 De eerste stap "Gegevens" is ingevuld ... maar dat betekent niet dat deze helemaal klaar is.
 
 Als je erop klikt, zal je zien dat er nog véél meer informatie over je boek te vertellen is. (Subtitel, omschrijving, auteur, genre, etcetera.) Ik stel voor om dat nu maar meteen in te vullen.
 
-![](/uploads/2022/07/Pumbo-Artikel-Gegevens1.webp) 
+![](pumbo-artikel-gegevens1.webp) 
 
 Dit kan enigszins overweldigend zijn. Maar lees rustig wat alles betekent, gebruik de vraagtekentjes voor opheldering, en het valt allemaal mee.
 
@@ -113,7 +113,7 @@ Het produceren van deze dingen is natuurlijk geheel aan jou.
 
 Onder de omslag staat een knopje waarop je kan drukken om de gewenste _afmetingen_ te krijgen. Ik vond dit een duidelijk overzicht, inclusief het plaatje, dat je vrij snel zal begrijpen.
 
-![](/uploads/2022/07/Pumbo-Artikel-OmslagAfmetingen.webp) 
+![](pumbo-artikel-omslagafmetingen.webp) 
 
 (Er moet altijd een _bleed_ rondom je ontwerp zitten vanwege de onnauwkeurigheid van printen en snijden. Wat in de bleed staat, kan je kwijtraken. Daarna moet je een _margin_ hebben voordat je belangrijke elementen plaatst, want tekst of plaatjes die precies tegen de rand van een boek aanhikken, zijn lelijk en onprofessioneel. Daarbinnen heb je vrij spel. Maak iets moois!)
 
@@ -133,7 +133,7 @@ Hier komen we bij een groot pijnpunt.
 
 Die controle van binnenwerk/cover duurt eventjes. In die periode kan je niet verder: je moet wachten tot de vorige stap is geüpload, gecontroleerd, en volledig geaccepteerd en ingevoerd.
 
-![](/uploads/2022/07/Pumbo-Artikel-ControleBestanden.webp) 
+![](pumbo-artikel-controlebestanden.webp) 
 
 Natuurlijk geeft dit _veiligheid_. Je moet echt zeker zijn dat alles klopt, voordat je überhaupt verder mag. Ik mocht pas een cover _uploaden_ toen ik compleet, 100%, sowieso zeker was van mijn binnenwerk.
 
@@ -145,7 +145,7 @@ Misschien ben ik de enige, misschien ben ik te gehaast, maar ik vond het vervele
 
 En zelfs dan ben je niet klaar. _Ze controleren het geheel nog eens, zodra je hebt afgetekend op je binnenwerk en cover._ (Bij mij duurde het tot de volgende ochtend voordat dit klaar was. Terwijl het nog steeds automatische controle was, niet handmatig! Waarom zoveel tijd ertussen?)
 
-![](/uploads/2022/07/Pumbo-Artikel-Bestelklaar.webp) 
+![](pumbo-artikel-bestelklaar.webp) 
 
 Wederom een fijne service, goed voor de veiligheid, voorkomt vast wel eens fouten en problemen. Maar het zorgt dat je nog meer moet wachten, uitstellen, verversen, totdat je eindelijk weer door mag.
 
@@ -186,8 +186,8 @@ Het laat duidelijk zien hoeveel winst je overhoudt bij elke prijs. Vanzelfspreke
 Als de prijs 20 euro is, geeft Bol.com je €-1,99. Dus je hoogt het op met twee euro om op z'n minst niet meer negatief te zijn. Maar bij 22 euro ... geeft Bol.com je €-1,40? Ik heb allerlei prijzen geprobeerd, maar ik kon er geen touw aan vastknopen. 
 
 {{% image-gallery %}}
-![](/uploads/2022/07/Pumbo-Artikel-Prijs1.webp)
-![](/uploads/2022/07/Pumbo-Artikel-Prijs2.webp)
+![](pumbo-artikel-prijs1.webp)
+![](pumbo-artikel-prijs2.webp)
 {{% /image-gallery %}}
 
 Het is schandalig om niet aan de gebruiker bekend te maken _hoe_ de prijs is opgebouwd of _waarom_ het op die manier verandert. De hoogte van de prijs is ook schokkend. Mijn boek---een jongerenroman met 360 zwart-wit pagina's---moet 25 euro kosten.
@@ -213,8 +213,8 @@ Toen ik de prijs berekende voor mijn boek, voordat ik dit avontuur begon, stond 
 Toen het boek helemaal bestelklaar en af was, bleek het ineens bijna 19 euro te kosten.
 
 {{% image-gallery %}}
-![](/uploads/2022/07/Pumbo-Prijsrekenen-LagereZelfprijs.webp)
-![](/uploads/2022/07/Pumbo-Prijsrekenen-HogeZelfprijs.webp)
+![](pumbo-prijsrekenen-lagerezelfprijs.webp)
+![](pumbo-prijsrekenen-hogezelfprijs.webp)
 {{% /image-gallery %}}
 
 Wederom een schandalig verschil. Er zal vast een reden voor zijn, maar die wordt mij niet verteld, en ik kan hem niet vinden.
@@ -277,7 +277,7 @@ Ik besloot het maar te zien als een groot leermoment en op z'n minst deze ene ui
 
 Hier krijg je drie opties voor publicatie: **publiek beschikbaar**, **privé beschikbaar** en **niet publiceren**.
 
-![](/uploads/2022/07/Pumbo-Artikel-Publiceren.webp) 
+![](pumbo-artikel-publiceren.webp) 
 
 Deze opties zijn dus niet helemaal wat ze lijken. 
 
@@ -297,7 +297,7 @@ Dit betekent dat mijn fout dus een "kleine" was. Dit betekent tevens dat ik waar
 
 Deze stap bevat slechts een paar links naar artikelen over boeken promoten (hun blog, een gids). En een knop die je op je website kan zetten waarmee mensen meteen het boek kunnen kopen.
 
-![](/uploads/2022/07/Pumbo-Artikel-Promotie.webp) 
+![](pumbo-artikel-promotie.webp) 
 
 Op zich handig, niet wereldschokkend. Heb hier verder weinig over te zeggen.
 
@@ -356,10 +356,10 @@ Mijn bestelde proefdruk arriveerde in **4 dagen**. Dat is enkele dagen sneller d
 De kwaliteit ervan vind ik **hartstikke prima**. Ik kan geen plekken vinden die scheef zijn gedrukt, of vlekken bevatten, of wegvallen. 
 
 {{% image-gallery %}}
-![](/uploads/2022/07/IMG_20220720_124157_963.webp)
-![](/uploads/2022/07/IMG_20220720_124148_327.webp)
-![](/uploads/2022/07/IMG_20220720_124135_668.webp)
-![](/uploads/2022/07/IMG_20220720_124111_752.webp)
+![](IMG_20220720_124157_963.webp)
+![](IMG_20220720_124148_327.webp)
+![](IMG_20220720_124135_668.webp)
+![](IMG_20220720_124111_752.webp)
 {{% /image-gallery %}}
 
 Ik heb het vergeleken met de kwaliteit van mijn vorige boeken. Ik kan geen noemenswaardige verschillen vinden. Merk op dat, _met_ die mysterieuze korting, een proefdruk bestellen bij Pumbo wél _goedkoper_ is dan op alle andere plekken die ik heb gebruikt.

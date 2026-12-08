@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H6-OnnodigVeelSchrijven_result.webp) 
+![](h6-onnodigveelschrijven-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -29,5 +29,5 @@ Bij het online zetten van de cartoons, heb ik steeds afgewisseld tussen een _eer
 Als je de introductie leest, begrijp je dat de cartoons met elk hoofdstuk "beter" werden, dus de kwaliteit van bovenstaande cartoon is niet perse zoals _alle_ cartoons eruit zien.
 {{% /remark %}}
 
- [1]: /uploads/2021/07/H6-OnnodigVeelSchrijven.jpg
+ [1]: h6-onnodigveelschrijven-result.webp
  [2]: /books/het-boek-tegen-school/

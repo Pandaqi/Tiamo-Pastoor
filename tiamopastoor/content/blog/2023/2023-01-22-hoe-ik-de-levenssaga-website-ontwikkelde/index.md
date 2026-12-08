@@ -3,7 +3,7 @@ title: Hoe ik de Levenssaga website ontwikkelde
 author: tiamopastoor
 date: 2023-01-22T15:00:00+00:00
 language: nl
-thumb: /uploads/2022/10/levenssaga_website_header-1.webp
+thumb: levenssaga-website-header-1.webp
 categories:
   - Miscellaneous
 
@@ -124,7 +124,7 @@ Vandaar dat ik zeg "makkelijk het _gewenste_ verhaal vinden". Dit is met grote k
 
 Dus de thuispagina sorteert de verhalen aflopend (nieuwste eerst). Maar daarboven staat een tekstje van twee regels (want meer lezen mensen echt niet).
 
-> "Welkom bij _De Levenssaga_ <span style="text-decoration: underline;">(?)</span> Begin bij het <span style="text-decoration: underline;">eerste verhaal</span>, of lees een van de laatste verhalen hieronder, of <span style="text-decoration: underline;">zoek een specifiek verhaal</span>."
+> "Welkom bij _De Levenssaga_ <span class="text-underline">(?)</span> Begin bij het <span class="text-underline">eerste verhaal</span>, of lees een van de laatste verhalen hieronder, of <span class="text-underline">zoek een specifiek verhaal</span>."
 
 Je weet waar je bent en wat alles voorstelt. Je hebt links naar de pagina over de levenssaga, het eerste verhaal, de laatste paar verhalen, en een manier om specifieker te zoeken.
 

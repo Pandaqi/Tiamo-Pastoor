@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2022-07-23
 dateReleased: 2022-11-01
 ongoing: true
-thumb: levenssaga_portrait_logo
+thumb: levenssaga-portrait-logo.webp
 
 progress: 50
 phase: "cycle 4" # ongoing projects are more specific; for Saga of Life, we indicate which cycle we're on

@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2020/10/de-ballade-van-slangen-en-zangvogels_result.webp
+thumb: de-ballade-van-slangen-en-zangvogels-result.webp
 ---
 
 Na mijn zeer positieve aanvaring met de _Hunger Games_ boeken, was ik blij verrast toen het nieuws voorbijkwam dat er een _prequel_ was uitgekomen. Die moest ik lezen!

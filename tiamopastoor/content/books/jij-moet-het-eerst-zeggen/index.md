@@ -3,7 +3,7 @@ title: Jij moet het eerst zeggen
 author: tiamopastoor
 date: 2023-03-06T19:46:42+00:00
 dateReleased: 2023-06-06
-thumb: "jmhez_voorkant"
+thumb: "jmhez-voorkant.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

@@ -3,7 +3,7 @@ title: Onverslaanbaar
 author: tiamopastoor
 date: 2023-08-10T19:46:42+00:00
 dateReleased: 2023-10-10
-thumb: "onverslaanbaar_cover"
+thumb: "onverslaanbaar-cover.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

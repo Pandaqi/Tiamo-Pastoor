@@ -3,7 +3,7 @@ title: Totems of Tag!
 author: tiamopastoor
 date: 2021-07-27T17:26:56+00:00
 language: nl
-thumb: /uploads/2021/07/ItchioIcon_result.webp
+thumb: itchioicon-result.webp
 categories:
   - Miscellaneous
 

@@ -1,0 +1,33 @@
+# Support links rendered in the footer. `icon-small: true` is for square
+# icons that need a little less visual weight.
+links:
+  - id: patreon
+    intro: footer.supportPatreonIntro
+    label: footer.supportPatreon
+    url: https://patreon.com/tiamopastoor
+    icon: /css/patreon-logo.webp
+    alt: Patreon
+  - id: kofi
+    intro: footer.supportKofiIntro
+    label: footer.supportKofi
+    url: https://ko-fi.com/tiamopastoor
+    icon: /css/kofi-logo.webp
+    alt: Ko-fi
+  - id: bmac
+    intro: footer.supportBmacIntro
+    label: footer.supportBmac
+    url: https://www.buymeacoffee.com/tiamopastoor
+    icon: /css/bmac-logo.webp
+    alt: Buy Me a Coffee
+    icon-small: true
+sites:
+  - label: footer.websiteStore
+    url: https://thewaywardmelody.com
+  - label: footer.websiteGames
+    url: https://pandaqi.com
+  - label: footer.websiteTutorials
+    url: https://pandaqi.com/tutorials/
+  - label: footer.websiteMusic
+    url: https://music.tiamopastoor.com
+  - label: footer.websitePortfolio
+    url: https://portfolio.tiamopastoor.com

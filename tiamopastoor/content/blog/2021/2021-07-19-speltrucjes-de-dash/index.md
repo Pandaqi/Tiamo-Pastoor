@@ -19,7 +19,7 @@ Stel je hebt een poppetje waarmee je rondloopt op een "normale" snelheid. Maar d
 
 In dat geval druk je op het "dash" knopje (meestal is dit de "B" knop op een XboX controller, of één van de grote schouderknoppen) en **maakt ineens een flinke sprong vooruit.** 
 
-{{% video src="celeste_dash_example.webm" alt="Video niet van mij. De dash is natuurlijk het moment dat ze ineens naar links schiet. En haar kapsel blauw wordt." %}}
+{{% video src="celeste-dash-example.webm" alt="Video niet van mij. De dash is natuurlijk het moment dat ze ineens naar links schiet. En haar kapsel blauw wordt." %}}
 
 Na die grote sprong voorwaarts, rem je snel af, totdat je weer op normale snelheid loopt. Om ervoor te zorgen dat je dit niet _altijd_ gebruikt, hebben dit soort dingen altijd een _timer_: je kunt pas opnieuw dashen als je huidige dash (bijna) compleet is.
 

@@ -19,7 +19,7 @@ De shakers zijn _superklein_. Zo'n standaard is _supergroot_.
 
 Dus ik had geen klein pakket verwacht, maar wat er aan mijn deur verscheen was toch wel het grootste (en meest langwerpige) pakket dat ik ooit had gehad.
 
-![](/uploads/2022/05/Shakers-afleverdoos-verkleind.webp) 
+![](shakers-afleverdoos-verkleind.webp) 
 
 (Bak yoghurt en bordspellen in de achtergrond voor schaal. Onze tafel is echt groot, want een groot gezien betekent vaak 8+ mensen eromheen, maar deze doos blokkeert het volledig.)
 

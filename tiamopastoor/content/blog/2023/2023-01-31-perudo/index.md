@@ -7,7 +7,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2023/01/perudo-1.webp
+thumb: perudo-1.webp
 ---
 
 **Perudo** is een simpel dobbelspel ook wel bekend als **Liar's Dice** (van die _Pirates of the Caribbean_ film). Laatst speelde ik dit toevallig en dacht achteraf: "hé, kunnen we dit niet _simuleren_?"
@@ -101,7 +101,7 @@ Je kan zien dat ik ben gegroeid sinds de simulaties jaren geleden :p Ik heb daar
 
 Wat willen we zien? Als alle spelers exact dezelfde strategie volgen, moeten ze _ongeveer_ even vaak verliezen (als we even snel duizenden potjes simuleren). 
 
-![](/uploads/2023/01/sanity_check.webp)
+![](sanity-check.webp)
 
 Ook zou je verwachten dat elke _willekeurige_ strategie slechter is dan (de meeste) andere strategieën. Bij dit spel is dat niet helemaal waar, omdat er veel geluk / toeval / onzekerheid meespeelt. Maar in het algemeen lijkt dit inderdaad het geval te zijn.
 
@@ -246,7 +246,7 @@ We testen dus wat _in alle gevallen_, _gemiddeld genomen, ongeacht tegenstander_
 We zoeken de _laagste_ grafiek: minste aantal potjes verloren. Klik op plaatjes om ze op volledige grootte te zien.
 
 {{% image-gallery %}}
- ![](/uploads/2023/01/final_bluff.webp) ![](/uploads/2023/01/final_chall_offset.webp) ![](/uploads/2023/01/final_guess.webp) ![](/uploads/2023/01/final_init.webp) ![](/uploads/2023/01/final_next_player.webp) ![](/uploads/2023/01/final_prev_player.webp) 
+ ![](final-bluff.webp) ![](final-chall-offset.webp) ![](final-guess.webp) ![](final-init.webp) ![](final-next-player.webp) ![](final-prev-player.webp) 
 {{% /image-gallery %}} 
 
 Wat zien we hier?
@@ -272,7 +272,7 @@ Hopelijk zien we dan dat deze speler het meeste wint.
 
 Is dat ook zo? Jazeker! Speler 0 verpulvert de rest met deze strategieën gecombineerd.
 
-![](/uploads/2023/01/per_player_per_player_check.webp)
+![](per-player-per-player-check.webp)
 
 _Huh, maar waar komt dat verschil bij de andere spelers vandaan? Zouden ze niet gelijk moeten zijn?_ Hier zien we hoe ongelofelijk interactief dit spel is. Omdat 0 goed uitdaagt en ophoogt, hebben de spelers rondom die speler (1 en 3) daar enorm veel last of enorm veel profijt van.
 
@@ -285,7 +285,7 @@ Die optie was niet zo moeilijk om toe te voegen aan de simulatie. Verandert het 
 Dit maakte de simulatie tevens een stuk langzamer. (Want ja, je speelt nu door tot iedereen z'n dobbelstenen kwijt is, dus dat duurt al snel 4 tot 5 keer langer.)
 
 {{% image-gallery %}}
- ![](/uploads/2023/01/until_winner_bluff.webp) ![](/uploads/2023/01/until_winner_chall_offset.webp) ![](/uploads/2023/01/until_winner_guess.webp) ![](/uploads/2023/01/until_winner_init.webp) ![](/uploads/2023/01/until_winner_next_player.webp) ![](/uploads/2023/01/until_winner_prev_player.webp) 
+ ![](until-winner-bluff.webp) ![](until-winner-chall-offset.webp) ![](until-winner-guess.webp) ![](until-winner-init.webp) ![](until-winner-next-player.webp) ![](until-winner-prev-player.webp) 
 {{% /image-gallery %}} 
 
 Veel blijft hetzelfde, vooral de gok- en blufstrategie. Toch enkele grote veranderingen:

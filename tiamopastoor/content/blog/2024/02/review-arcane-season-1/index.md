@@ -5,7 +5,7 @@ date: 2024-02-18
 language: en
 layout: "horizontal"
 categories: ["Reviews", "Series Reviews"]
-thumb: "arcane_season_1.webp"
+thumb: "arcane-season-1.webp"
 ---
 
 This is not necessarily a review, but merely my thoughts and lessons learned from watching Arcane (season 1). Because I started writing a review, but there really isn't much to say. The story is fantastic, the animation fantastic, the music fantastic---the review would just be a list of things that were all good. Or at least good enough that I have nothing substantial to critique.

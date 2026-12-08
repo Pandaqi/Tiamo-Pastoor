@@ -17,29 +17,29 @@ Nu je die context weet ...
 
 ### Aardrijkskunde
 
-![](/uploads/2021/07/H5-Samenvatting-Aardrijkskunde_result.webp) 
+![](h5-samenvatting-aardrijkskunde-result.webp) 
 
 ### Engels
 
-![](/uploads/2021/07/H5-Samenvatting-Engels-NIET-GEBRUIKT_result.webp) 
+![](h5-samenvatting-engels-niet-gebruikt-result.webp) 
 
 ### Filosofie
 
-![](/uploads/2021/07/H5-Samenvatting-Filosofie_result.webp) 
+![](h5-samenvatting-filosofie-result.webp) 
 
 ### Geschiedenis
 
-![](/uploads/2021/07/H5-Samenvatting-Geschiedenis_result.webp) 
+![](h5-samenvatting-geschiedenis-result.webp) 
 
 ### Natuurkunde
 
-![](/uploads/2021/07/H5-Samenvatting-Natuurkunde_result.webp) 
+![](h5-samenvatting-natuurkunde-result.webp) 
 
 In de boek worden deze meer verspreid, met tekst ertussen, die de volledige anekdote over mijn samenvattingen vertelt.
 
  [1]: /books/het-boek-tegen-school/
- [2]: /uploads/2021/07/H5-Samenvatting-Aardrijkskunde_result.webp
- [3]: /uploads/2021/07/H5-Samenvatting-Engels-NIET-GEBRUIKT_result.webp
- [4]: /uploads/2021/07/H5-Samenvatting-Filosofie_result.webp
- [5]: /uploads/2021/07/H5-Samenvatting-Geschiedenis_result.webp
- [6]: /uploads/2021/07/H5-Samenvatting-Natuurkunde_result.webp
+ [2]: h5-samenvatting-aardrijkskunde-result.webp
+ [3]: h5-samenvatting-engels-niet-gebruikt-result.webp
+ [4]: h5-samenvatting-filosofie-result.webp
+ [5]: h5-samenvatting-geschiedenis-result.webp
+ [6]: h5-samenvatting-natuurkunde-result.webp

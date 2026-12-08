@@ -1,0 +1,25 @@
+@use "../tokens/tokens" as *;
+
+.related-posts {
+	margin-top: $s-18;
+
+	.related-posts-list {
+		display: grid;
+		grid-template-columns: auto auto auto;
+		
+		.minimal-grid-item {
+			max-width: $width-related-card;
+		}
+		
+		@media all and (max-width: $width-tiny)
+		{
+			display: flex;
+			flex-wrap: wrap;
+
+			.minimal-grid-item {
+				max-width: 100%;
+				width: 100%;
+			}
+		}
+	}
+}

@@ -3,7 +3,7 @@ title: De Konijnenklas
 author: tiamopastoor
 date: 2021-01-02T12:00:01+00:00
 dateReleased: 2021-01-01
-thumb: de_konijnenklas_cover.webp
+thumb: de-konijnenklas-cover.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -50,10 +50,10 @@ Het verhaal bestaat uit 20 volledige geïllustreerde (full-color) pagina's, met 
 De automatische "inkijkexemplaren" van webwinkels zijn niet echt toereikend voor prentenboeken, omdat ze dan slechts de eerste paar pagina's laten zien, die dikwijls de titel bevatten en verder leeg zijn. Dus hieronder vind je een paar pagina's uit het boek (die zo min mogelijk van het verhaal weggeven).
 
 {{% image-gallery %}}
-![](konijnenklas-1_result.webp)
-![](konijnenklas-2_result.webp)
-![](konijnenklas-3_result.webp)
-![](konijnenklas-4_result.webp)
+![](konijnenklas-1-result.webp)
+![](konijnenklas-2-result.webp)
+![](konijnenklas-3-result.webp)
+![](konijnenklas-4-result.webp)
 {{% /image-gallery %}}
 
 ### Veelgestelde vragen 
@@ -78,7 +78,7 @@ Dit heeft twee redenen.
 Ik vind het altijd fijn om een paar snelle foto's te geven van het fysieke boekje "in het wild". Hieronder zie je dat het een vrij dun boek is (zeker als hij naast de stapel papieren ligt), maar dat is te verwachten bij een _paperback prentenboek_. Ook zie je dat pagina's behoorlijk vol staan, iets dat ik bespreek in de artikelen hierboven. (En concludeer dat ik de volgende keer grotere pagina's en méér pagina's neem, ondanks de bijkomende kosten voor de koper.)
 
 {{% image-gallery %}}
-![](konijnenklas-6_result.webp)
-![](konijnenklas-7_result.webp)
-![](konijnenklas-8_result.webp)
+![](konijnenklas-6-result.webp)
+![](konijnenklas-7-result.webp)
+![](konijnenklas-8-result.webp)
 {{% /image-gallery %}}

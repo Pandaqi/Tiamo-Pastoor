@@ -84,7 +84,7 @@ Zo'n keuze kan je het beste weergeven in een _beslisboom_ (of _keuzeboom_). Die 
 
 Hieronder staat de boom die ik maakte voor Wingspan:
 
-![](/uploads/2021/04/beslisboom-wingspan_result.webp) 
+![](beslisboom-wingspan-result.webp) 
 
 Dit is praktisch het hele spel. (De _details_ van vogels activeren enzo staan op de kaarten zelf, en worden vanzelf duidelijker na een paar rondes.)
 

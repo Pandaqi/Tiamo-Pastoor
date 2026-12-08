@@ -3,7 +3,7 @@ title: Mission Uncontrollable!
 author: tiamopastoor
 date: 2020-07-17T14:21:27+00:00
 language: nl
-thumb: /uploads/2020/07/name_logo_result.webp
+thumb: name-logo-result.webp
 categories:
   - Games
 

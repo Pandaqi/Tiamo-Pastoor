@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H11-PestenUitproberen_result.webp) 
+![](h11-pestenuitproberen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -24,5 +24,5 @@ Fun fact: ik had een hele lijst met rare hobby's, maar de meeste dingen waren ve
 
 De rest ben ik kwijt. Als jij iets leuks bedenkt, laat het maar weten in de comments.
 
- [1]: /uploads/2021/07/H11-PestenUitproberen_result.webp
+ [1]: h11-pestenuitproberen-result.webp
  [2]: /books/het-boek-tegen-school/

@@ -8,4 +8,4 @@ categories:
 
 ---
 
-![](freds_wilde_wereld_6.webp)
+![](freds-wilde-wereld-6.webp)

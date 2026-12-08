@@ -3,7 +3,7 @@ title: 'De Levenssaga: nu meertalig'
 author: tiamopastoor
 date: 2023-07-05T14:00:00+00:00
 language: nl
-thumb: /uploads/2022/10/levenssaga_website_header-1.webp
+thumb: levenssaga-website-header-1.webp
 categories:
   - Miscellaneous
   - Updates

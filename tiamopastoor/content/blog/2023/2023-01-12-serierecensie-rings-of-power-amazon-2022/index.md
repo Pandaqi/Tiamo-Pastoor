@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/12/rings-of-power-cover-1.webp
+thumb: rings-of-power-cover-1.webp
 ---
 
 Er is niks zo interessant als een reeks waarover de helft van de wereld laaiend enthousiast is en de andere helft niks goeds te zeggen heeft.

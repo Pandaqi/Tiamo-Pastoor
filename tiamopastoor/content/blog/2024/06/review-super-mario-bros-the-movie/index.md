@@ -5,7 +5,7 @@ date: 2024-06-25
 language: en
 categories: ["Reviews", "Film Reviews"]
 layout: "horizontal"
-thumb: "super_mario_bros_poster.webp"
+thumb: "super-mario-bros-poster.webp"
 ---
 
 This is a short review about the Super Mario Bros movie. Yes, I am late to the party, as always. I only got to watch it because I was sick for nearly a month and had to force myself to stop working and go relax.

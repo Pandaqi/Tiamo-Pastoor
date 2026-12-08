@@ -7,11 +7,11 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H7-Zelfstudie-2_result.webp) 
+![](h7-zelfstudie-2-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
 (Natuurlijk, het ligt genuanceerder dan dit. Het is nog steeds waardevol om snel te kunnen hoofdrekenen, ongeacht of je een mobiel bij hebt, in de meeste situaties. Maar nuance heeft nooit een goede cartoon opgeleverd :p)
 
- [1]: /uploads/2021/07/H7-Zelfstudie-2.jpg
+ [1]: h7-zelfstudie-2-result.webp
  [2]: /books/het-boek-tegen-school/

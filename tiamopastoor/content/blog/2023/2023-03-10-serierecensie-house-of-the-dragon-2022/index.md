@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/12/house_of_the_dragon_season_1.webp
+thumb: house-of-the-dragon-season-1.webp
 ---
 
 Tegen het einde van de zomer kwamen twee fantasyseries ongeveer tegelijkertijd uit: _House of the Dragon_ en _Rings of Power_. Vanzelfsprekend keek ik ze allebei en begon ze automatisch te vergelijken, net zoals praktisch het hele internet. Dit deed ik ook omdat ik zelf een schrijver ben en graag leer hoe ik betere verhalen schrijf.

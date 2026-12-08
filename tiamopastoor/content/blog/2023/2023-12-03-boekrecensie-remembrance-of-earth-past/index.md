@@ -3,7 +3,7 @@ title: 'Boekrecensie: Remembrance of Earth Past'
 author: tiamopastoor
 date: 2023-12-03T15:00:00+00:00
 language: nl
-thumb: three_body_problem_header.webp
+thumb: three-body-problem-header.webp
 layout: "vertical"
 categories: ["Reviews", "Book Reviews"]
 ---

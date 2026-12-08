@@ -1,0 +1,22 @@
+@use "../tokens/tokens" as *;
+
+.pagination {
+	text-align: center;
+	width: 100%;
+	font-family: $font-heading;
+	margin-top: $s-19;
+
+	.flex-inline {
+		margin-top: 0;
+
+		li, a {
+			display: inline-block;
+			width: initial;
+		}
+	}
+
+	h3 {
+		max-width: $width-pagination-heading;
+		margin: auto;
+	}
+}

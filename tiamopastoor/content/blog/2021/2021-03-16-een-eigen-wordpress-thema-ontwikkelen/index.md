@@ -124,7 +124,7 @@ Ook zal dit bestand vrij _lang_ worden na verloop van tijd, dus zorg voor een go
 
 De meeste webpagina's hebben de volgende structuur: een **header**, **footer, sidebar** en natuurlijk de inhoud.
 
-![](/uploads/2021/03/HeaderFooterStructuur_result.webp) 
+![](headerfooterstructuur-result.webp) 
 
 De _header_ zal helemaal bovenaan elke pagina verschijnen. Het bevat doorgaans de websitenaam en het menu. Misschien een logo en een mooi plaatje, misschien _social media_ knopjes of iets anders dat je op elke pagina prominent wilt laten zien.
 
@@ -187,7 +187,7 @@ Voor een **volledig overzicht** van alle pagina's (en in welke volgorde WP probe
 
 Om je een idee te geven, dit is de structuur van het huidige thema van deze website:
 
-![Negeer de inhoud van de "php" folder, dat leg ik later uit. Ook zijn alle "assets" verkleind met behulp van TinyPNG, origineel zijn ze groter.](/uploads/2021/09/wordpress-thema-1_result.webp)
+![Negeer de inhoud van de "php" folder, dat leg ik later uit. Ook zijn alle "assets" verkleind met behulp van TinyPNG, origineel zijn ze groter.](wordpress-thema-1-result.webp)
 
 ## Je eerste functies
 
@@ -239,7 +239,7 @@ Zo. Neem even een pauze, reflecteer op wat je hebt geleerd en nu al hebt bereikt
 
 ... en dan gaan we verder in deel 2: [Een wordpress thema ontwikkelen---deel 2][4]
 
- [1]: /uploads/2021/03/HeaderFooterStructuur_result.webp
+ [1]: headerfooterstructuur-result.webp
  [2]: https://developer.wordpress.org/themes/basics/template-hierarchy/
- [3]: /uploads/2021/09/wordpress-thema-1_result.webp
+ [3]: wordpress-thema-1-result.webp
  [4]: /blog/2021/2021-03-16-een-eigen-wordpress-thema-ontwikkelen-deel-2/

@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H8-ArtistiekeExpressie_result.webp) 
+![](h8-artistiekeexpressie-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -19,5 +19,5 @@ Maar in het boek wordt deze cartoon omringd met een tekstje over het idee dat er
 
 Het zijn kinderen. Ze willen spelen, rennen, hun interesses achterna gaan, sociaal zijn, creatief zijn---werkelijk _alles_ wat niet mag van school en wat onderdrukt wordt.
 
- [1]: /uploads/2021/07/H8-ArtistiekeExpressie.jpg
+ [1]: h8-artistiekeexpressie-result.webp
  [2]: /books/het-boek-tegen-school/

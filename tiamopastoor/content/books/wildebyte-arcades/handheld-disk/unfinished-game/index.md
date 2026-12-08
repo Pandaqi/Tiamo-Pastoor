@@ -3,7 +3,7 @@ title: Unfinished Game
 author: tiamopastoor
 date: 2023-11-09
 dateReleased: 2024-01-12
-thumb: "wildebyte_unfinished_game"
+thumb: "wildebyte-unfinished-game.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

@@ -12,7 +12,7 @@ Kijk, dit is dus wat er gebeurd als _niemand_ in een bedrijf even een stapje naa
 
 Dan krijg je een magazine over _gezond leven_ die héél duidelijk een bepaalde boodschap lijkt te vertellen:
 
-![](/uploads/2021/07/IMAG00171_result.webp)
+![](imag00171-result.webp)
 
 EET JEZELF!
 

@@ -3,7 +3,7 @@ title: Naïvigatie
 author: tiamopastoor
 date: 2019-02-24T16:00:50+00:00
 language: nl
-thumb: /uploads/2019/02/Naivigation-LOGO-v4-01_result.webp
+thumb: naivigation-logo-v4-01-result.webp
 categories:
   - Games
 

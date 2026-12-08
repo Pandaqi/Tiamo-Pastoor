@@ -1,0 +1,99 @@
+@use "../tokens/tokens" as *;
+
+// Little movements: a reveal on scroll, slightly tilted cards, and a popping
+// logo. Everything is opt-out via the user's reduced-motion preference.
+@media (prefers-reduced-motion: no-preference) {
+	[data-reveal] {
+		opacity: 0;
+		translate: 0 0.8em;
+		transition: opacity 0.45s ease, translate 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+		transition-delay: var(--reveal-delay, 0ms);
+	}
+
+	[data-reveal].is-visible {
+		opacity: 1;
+		translate: 0 0;
+	}
+
+	// Cards sit a hair off the baseline and straighten when touched.
+	.entry-grid-item,
+	.minimal-grid-item {
+		rotate: var(--tilt, 0deg);
+	}
+
+	.entry-grid-item:nth-child(4n + 1),
+	.minimal-grid-item:nth-child(4n + 1) { --tilt: -0.35deg; }
+
+	.entry-grid-item:nth-child(4n + 2),
+	.minimal-grid-item:nth-child(4n + 2) { --tilt: 0.25deg; }
+
+	.entry-grid-item:nth-child(4n + 3),
+	.minimal-grid-item:nth-child(4n + 3) { --tilt: -0.2deg; }
+
+	.entry-grid-item:nth-child(4n + 4),
+	.minimal-grid-item:nth-child(4n + 4) { --tilt: 0.35deg; }
+
+	.entry-grid-item:hover,
+	.minimal-grid-item:hover {
+		rotate: 0deg;
+	}
+
+	// Tags and small banners get the same treatment, even more subtly.
+	a.banner-link,
+	button.banner-link {
+		rotate: var(--tag-tilt, 0deg);
+	}
+
+	a.banner-link:nth-of-type(3n + 1) { --tag-tilt: -0.7deg; }
+	a.banner-link:nth-of-type(3n + 2) { --tag-tilt: 0.6deg; }
+
+	a.banner-link:hover,
+	button.banner-link:hover {
+		rotate: 0deg;
+	}
+
+	.search-result {
+		animation: search-rise 0.35s ease both;
+	}
+
+	.center-logo {
+		animation: logo-pop 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+	}
+
+	.striped-link:active,
+	.toc-button:active {
+		scale: 0.98;
+	}
+
+	@keyframes search-rise {
+		from {
+			opacity: 0;
+			translate: 0 0.6em;
+		}
+		to {
+			opacity: 1;
+			translate: 0 0;
+		}
+	}
+
+	@keyframes logo-pop {
+		from {
+			opacity: 0;
+			scale: 0.9;
+		}
+		to {
+			opacity: 1;
+			scale: 1;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}

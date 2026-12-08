@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2024-06-12
 language: en
 categories: ["Reviews", "Book Reviews"]
-thumb: "skyward_series_covers.webp"
+thumb: "skyward-series-covers.webp"
 ---
 
 Some years ago, I wrote a [quick update](https://tiamopastoor.com/blog/2021/2021-08-26-tussendoortje-skyward-brandon-sanderson/) about finishing the first two books of the Skyward series. This update was in _Dutch_, because back then my entire blog was in Dutch. Sorry.

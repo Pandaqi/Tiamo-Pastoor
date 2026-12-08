@@ -3,7 +3,7 @@ title: 'Levenssaga: hoe ik de algemene tijdlijn maakte'
 author: tiamopastoor
 date: 2023-02-02T15:00:00+00:00
 language: nl
-thumb: /uploads/2022/10/levenssaga_website_header-1.webp
+thumb: levenssaga-website-header-1.webp
 categories:
   - Miscellaneous
 

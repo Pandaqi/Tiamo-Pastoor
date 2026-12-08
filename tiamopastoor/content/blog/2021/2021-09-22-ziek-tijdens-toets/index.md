@@ -7,9 +7,9 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H9-HeleKlasZiek_result.webp) 
+![](h9-heleklasziek-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
- [1]: /uploads/2021/07/H9-HeleKlasZiek_result.webp
+ [1]: h9-heleklasziek-result.webp
  [2]: /books/het-boek-tegen-school/

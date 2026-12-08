@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2021/08/black_widow_front_result.webp
+thumb: black-widow-front-result.webp
 ---
 
 Normaal gesproken schrijf ik geen recensies over blockbusters of superheldenfilms, maar voor deze keer maak ik een uitzondering. (De recensie is wel héél kort als gevolg.)

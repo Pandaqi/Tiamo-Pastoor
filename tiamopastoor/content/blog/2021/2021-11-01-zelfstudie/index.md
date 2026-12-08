@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H7-Zelfstudie-1_result.webp) 
+![](h7-zelfstudie-1-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -17,5 +17,5 @@ Dus wacht niet tot school je iets leert. Het gaat niet gebeuren. Ontwikkel jezel
 
 Natuurlijk is dit slechts een samenvatting van het stukje tekst rondom deze cartoon. Lees het boek voor het gehele verhaal!
 
- [1]: /uploads/2021/07/H7-Zelfstudie-1.jpg
+ [1]: h7-zelfstudie-1-result.webp
  [2]: /books/het-boek-tegen-school/

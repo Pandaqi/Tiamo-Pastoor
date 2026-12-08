@@ -3,7 +3,7 @@ title: 'Leren van je eigen oude spel: deel 3'
 author: tiamopastoor
 date: 2023-05-09T14:00:00+00:00
 language: nl
-thumb: /uploads/2020/08/starry_skylines_naamlogo_result.webp
+thumb: starry-skylines-naamlogo-result.webp
 categories:
   - Games
 
@@ -43,7 +43,7 @@ Daarnaast zijn die speelborden (die de computer maakt) behoorlijk lelijk, want i
 
 (Hmm. Nu ik ermee bezig ben, kom ik erachter hoeveel specifieke, negatieve herinneringen ik heb aan dit project ...)
 
-![](/uploads/2023/04/starry_skylines_old_boards-1.webp)
+![](starry-skylines-old-boards-1.webp)
 
 ## De oplossing
 
@@ -102,7 +102,7 @@ Het was een fijne oefening in kwaliteit van schrijven.
 Ten slotte een plaatje van de nieuwe versie.
 
 {{% image-gallery %}}
- ![](/uploads/2023/04/starry_skylines_new_boards.webp) ![](/uploads/2023/04/starry_skylines_new_interface.webp) 
+ ![](starry-skylines-new-boards.webp) ![](starry-skylines-new-interface.webp) 
 {{% /image-gallery %}} 
 
 Ja, de borden zijn niet héél veel "mooier" geworden. Ik wist niet hoe en het was al middernacht geweest, en ik wilde niet langer dan één hele dag aan deze update werken. Maar de planeten rechtsonder (waarmee je speelt) zijn leuk, de resolutie is veel hoger, en het lettertype klopt nu.

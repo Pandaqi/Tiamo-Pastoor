@@ -94,7 +94,7 @@ En nee, er is geen manier waarop zij konden weten dat ik hiermee bezig was, want
 
 Mijn spellenwebsite heeft een leuk trucje. De _kleuren_ per spel (de tekst, de achtergrond, etcetera) worden _ter plekke bepaald_. Ik heb een stukje code dat het logo van het spel leest, de meest voorkomende kleuren pakt, en daar willekeurig drie kleuren uit neemt (die contrasteren).
 
-![](/uploads/2021/09/pandaqi-website-1_result.webp) 
+![](pandaqi-website-1-result.webp) 
 
 Het werkt ... grotendeels. Soms is de combinatie niet zo mooi of slecht te lezen. Soms past het perfect en ziet het er geweldig uit. Het idee is leuk, de variatie is interessant, maar ... dit gaat weg.
 
@@ -130,7 +130,7 @@ Daarnaast is het algehele idee van een voorpagina om een _overzicht_ te geven. I
 
 Dit is het grid op mijn nieuwe portfolio:
 
-![](/uploads/2021/09/rodepanda_grid1.webp) 
+![](rodepanda-grid1.webp) 
 
 Ja, het is ietsje drukker en voller dan mijn vorige (zeer kalme/minimalistische) websites. Maar het geeft wél meteen een overzicht van mijn werk. Je hebt meteen dingen die je ziet en waar je makkelijk op klikt als het is wat je zoekt. 
 

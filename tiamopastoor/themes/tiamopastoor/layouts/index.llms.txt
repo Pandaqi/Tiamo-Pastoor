@@ -1,0 +1,28 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+The site is written in English and Dutch. Each article declares its language on the page.
+
+## Main pages
+
+- [Home]({{ site.BaseURL }})
+- [About]({{ "/info/about/" | absURL }})
+- [Books]({{ "/books/" | absURL }})
+- [Blog]({{ "/blog/" | absURL }})
+{{- if eq (partial "func/search-enabled.html" .) "true" }}
+- [Search]({{ "/search/" | absURL }})
+{{- end }}
+
+## Books
+
+{{ range where site.RegularPages "Type" "books" -}}
+{{- $summary := or .Params.blurb .Summary -}}
+- [{{ .Title }}]({{ .Permalink }}): {{ $summary | plainify | replaceRE "\\s+" " " | truncate 140 | strings.TrimSpace }}
+{{ end -}}
+
+## Recent articles
+
+{{ range first 100 (where site.RegularPages "Type" "blog") -}}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }})
+{{ end }}

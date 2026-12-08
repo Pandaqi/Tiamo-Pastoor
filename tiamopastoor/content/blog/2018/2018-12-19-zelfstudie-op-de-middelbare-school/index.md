@@ -17,7 +17,7 @@ Het eerste jaar van de bovenbouw (4e klas) kon ik met passen en meten nog naar d
 
 Was dat een probleem? Nou, laat mij een foto tentoonstellen van wat ik zojuist heb teruggevonden:
 
-![](/uploads/2018/12/ECONOMIEDICTATEN.jpg)
+![](economiedictaten-scaled-result.webp)
 
 Zie jij wat ik zie? Allebei de dictaten zitten nog in het plastic. Ik heb ze nooit opengemaakt.
 

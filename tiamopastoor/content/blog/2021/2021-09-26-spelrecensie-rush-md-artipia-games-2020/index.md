@@ -9,7 +9,7 @@ categories:
   - Games
 
 layout: horizontal
-thumb: /uploads/2021/08/rush_md_cover_result.webp
+thumb: rush-md-cover-result.webp
 ---
 
 Een tijd geleden schreef ik een (grotendeels) lovende recensie over het spel [Kitchen Rush](/blog/2021/2021-03-09-spelrecensie-kitchen-rush-revised-edition/). Het spel zag er prachtig uit, was makkelijk te leren en spelen, en maakte iedereen wild enthousiast.
@@ -40,7 +40,7 @@ Zo heb je de ingang van het ziekenhuis, waar je patiënten moet binnenlaten, en 
 
 Voor elke patiënt die precies de juiste behandeling heeft gekregen, krijg je punten. Maar voor elke patiënt die de verkeerde behandeling krijgt, of aan het einde van de ronde nog ligt te wachten op hulp, verslechtert diens situatie en gaat je reputatie eraan. (En als die persoon al "critical" was ... gaat hij dood. Wat, eh, ook niet best is voor je reputatie.)
 
-![](/uploads/2021/08/rush_md_in_action_result.webp) 
+![](rush-md-in-action-result.webp) 
 
 ## Wat maakt het goed?
 
@@ -281,4 +281,4 @@ Maar er zijn zoveel gemiste kansen, zoveel dingen die gestroomlijnder en simpele
 
 Maar zelfs dan zou ik niet het hele spel in één keer uitleggen. Ik zou mijn campagnesysteem van hierboven gebruiken, of zelf een onderscheid maken. Want alle regels en systemen in één keer ... dat is gewoon te veel en gaat problemen opleveren. Zeker bij (jonge) kinderen.
 
- [1]: /uploads/2021/08/rush_md_in_action_result.webp
+ [1]: rush-md-in-action-result.webp

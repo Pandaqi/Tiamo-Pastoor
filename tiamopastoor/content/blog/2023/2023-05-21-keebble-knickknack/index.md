@@ -3,7 +3,7 @@ title: 'Keebble: Knickknack'
 author: tiamopastoor
 date: 2023-05-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/03/keebble_knickknack_header.webp
+thumb: keebble-knickknack-header.webp
 categories:
   - Games
 

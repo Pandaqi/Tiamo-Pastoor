@@ -24,15 +24,15 @@ Dus, om dit probleem op te lossen, moest ik op zoek naar de optimale verdeling v
 
 Gelukkig ken ik hiervoor een simpele wiskundige aanpak, die ik nu ga proberen uit te leggen. Wiskunde doet veel met functies, en in dit geval gaan we dingen doen met _machtreeksen_. Een machtreeks is niets anders dan heel veel verschillende machten van een getal opgeteld:
 
-![](/uploads/2021/09/latex-image-6.png)
+![](latex-image-6.webp)
 
 Nou kunnen wij die machten gebruiken, om verschillende waardes van geldbriefjes weer te geven! Dus, bijvoorbeeld, voor het geldbriefje met waarde 5 wordt de machtreeks
 
-![](/uploads/2021/09/latex-image-7.png)
+![](latex-image-7.webp)
 
 _Wat is blabla? Dat klinkt niet wiskundig!_ Klopt, het staat in dit geval voor "dit gaat oneindig lang door". En dat is vaak ook wat je wil, zij het niet dat ik geen oneindig aantal briefjes heb. Stel ik heb maar vier briefjes van vijf, dan moet ik de machtreeks na 4 termen afkappen:
 
-![](/uploads/2021/09/latex-image-8.png)
+![](latex-image-8.webp)
 
 In dit geval heet het een _formele machtreeks_, just so you know. En, die 1 aan het begin van de machtreeks is wat er gebeurt als je 0 briefjes van 5 gebruikt, want elk getal tot de macht 0 is 1.
 
@@ -42,15 +42,15 @@ Nu we dit weten, kunnen we iets heel leuks gebruiken om ons probleem in één kl
 
 _Waarom zouden we dat doen?_ Oké, stel je hebt twee briefjes van één, en twee briefjes van twee. Als we hun machtreeksen vermenigvuldigen, krijgen we
 
-![](/uploads/2021/09/latex-image-9.png)
+![](latex-image-9.webp)
 
 Versimpel:
 
-![](/uploads/2021/09/latex-image-10.png)
+![](latex-image-10.webp)
 
 Versimpel nog een keer:
 
-![](/uploads/2021/09/latex-image-11.png)
+![](latex-image-11.webp)
 
 Ofwel, we kunnen de waardes 0, 1, 2, 3, 4, 5 en 6 maken met deze briefjes. Bovendien kunnen we de waardes 2 en 4 op twee manieren maken, want er staat een 2 voor.
 

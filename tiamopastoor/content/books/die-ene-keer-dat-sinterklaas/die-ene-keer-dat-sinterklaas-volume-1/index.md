@@ -8,7 +8,7 @@ progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
 
 booktype: "fiction"
-series: "Die ene keer dat Sinterklaas..."
+series: "Die ene keer dat Sinterklaas…"
 age: ["kids"]
 genre: "fantasy"
 tags: ["puzzelverhaal", "Sinterklaas", "Pieten", "fantasie", "korte-verhalen", "bundel", "feestdagen"]

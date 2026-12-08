@@ -1,0 +1,84 @@
+@use "../tokens/tokens" as *;
+
+h1,h2,h3,h4,h5,h6 {
+	text-align: center;
+	font-family: $font-heading;
+	word-break: break-word;
+
+	clear: both;
+	width: 100%;
+	line-height: $line-height-flat;
+	margin: auto;
+	margin-bottom: -$s-7;
+	padding: $s-7;
+	padding-bottom: $s-11;
+
+	color: var(--color-banners-foreground);
+	border-image-source: var(--img-banner);
+	border-image-slice: 26 31 22 36 fill;
+	border-image-width: 20px;
+	border-image-outset: 0px;
+	border-image-repeat: stretch;
+	filter: drop-shadow($shadow-heading);
+
+	&:first-child {
+		margin-top: 0;
+	}
+}
+
+h1 {
+	font-size: 3em;
+}
+
+h2 {
+	font-size: 2em;
+	margin-top: $s-18;
+}
+
+h3 {
+	font-size: $s-15;
+	margin-top: $s-18;
+}
+
+h4 {
+	font-size: $font-size-s;
+	margin-bottom: -$font-size-s;
+	padding-bottom: $s-14;
+}
+
+/* in case two headings are right after each other, separate them a bit */
+h1 + h2, h2 + h3 {
+	margin-top: $s-9;
+}
+
+@font-face {
+  font-family: $font-body-raw;
+  src: url($font-path + 'alegreya-regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: $font-body-raw;
+  src: url($font-path + 'alegreya-black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: $font-body-raw;
+  src: url($font-path + 'alegreya-italic.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: $font-heading-raw;
+  src: url($font-path + 'truculenta-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

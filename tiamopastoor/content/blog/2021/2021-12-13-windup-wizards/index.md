@@ -3,7 +3,7 @@ title: Windup Wizards
 author: tiamopastoor
 date: 2021-12-13T15:00:00+00:00
 language: nl
-thumb: /uploads/2021/12/windup_wizards-header.webp
+thumb: windup-wizards-header.webp
 categories:
   - Games
 

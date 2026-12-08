@@ -1,0 +1,37 @@
+# Header navigation. priority: 1 is always visible, 2 hides below 720px,
+# 3 hides below 960px.
+header:
+  - label: nav.books
+    url: /books/
+    priority: 1
+  - label: nav.blog
+    url: /blog/
+    priority: 1
+  - label: nav.about
+    url: /info/about/
+    priority: 1
+  - label: nav.menu
+    action: footer
+    priority: 1
+  - action: logo
+  - label: nav.search
+    url: /search/
+    priority: 2
+  - label: nav.saga
+    url: /books/the-saga-of-life/
+    priority: 2
+  - label: nav.wildebyte
+    url: /series/wildebyte-arcades/
+    priority: 3
+
+footer:
+  - label: footer.aboutMe
+    url: /info/about/
+  - label: nav.search
+    url: /search/
+  - label: footer.randomPage
+    action: random
+  - label: footer.theme
+    action: theme
+  - label: footer.goToTop
+    action: top

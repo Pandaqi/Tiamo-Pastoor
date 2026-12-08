@@ -7,7 +7,7 @@ categories:
   - Cartoons
 
 ---
-![](/uploads/2021/07/H4-SinaasappelenKopen_result.webp) 
+![](h4-sinaasappelenkopen-result.webp) 
 
 Deze cartoon komt uit [Het Boek Tegen School][2]!
 
@@ -23,5 +23,5 @@ Toen ik achteraf mijn vrienden daarover vertelde, lachten ze me keihard uit en z
 
 Gelukkig kreeg ik nog 2/3 van de punten.
 
- [1]: /uploads/2021/07/H4-SinaasappelenKopen.jpg
+ [1]: h4-sinaasappelenkopen-result.webp
  [2]: /books/het-boek-tegen-school/

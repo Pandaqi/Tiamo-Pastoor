@@ -8,7 +8,7 @@ categories:
 
 ---
 
-![](henk_de_tijdreiziger_8.webp)
+![](henk-de-tijdreiziger-8.webp)
 
 Als je denkt "Henks hoofd lijkt dikker dan alle andere lijnen", dat klopt, want ik heb die achteraf groter gemaakt. Ik probeer Henk consistent te tekenen in al zijn cartoons, maar het is lastig.
 

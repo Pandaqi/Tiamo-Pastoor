@@ -8,7 +8,7 @@ categories:
   - Book Reviews
 
 layout: horizontal
-thumb: /uploads/2021/09/de-orisha-legacy_result.webp
+thumb: de-orisha-legacy-result.webp
 ---
 
 Omdat ik moeite heb met keuzes maken, laat ik die keuzes graag voor mij maken door "top 10" lijsten op het internet. Op die manier kwamen deze boeken (_The Orïsha Legacy_) op mijn radar, omdat ze nieuw waren, hip, iedereen enthousiast maakten, en blijkbaar nu al een filmdeal binnen hadden.

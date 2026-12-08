@@ -75,7 +75,7 @@ Als conclusie voor dit artikel---en om te laten zien hoeveel vergeten verkeersre
 
 **De juiste antwoorden** (ondersteboven gedraaid om spoilers te voorkomen):
 
-<div style="-webkit-transform: rotate(-180deg); -moz-transform: rotate(-180deg); -ms-transform: rotate(-180deg);">
+<div class="rotate-flip">
   1: B; 2: C; 3: B; 4: A; 5: C; 6: ?;
 </div>
 

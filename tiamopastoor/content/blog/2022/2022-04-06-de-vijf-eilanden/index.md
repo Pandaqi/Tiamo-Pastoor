@@ -7,7 +7,7 @@ categories:
   - Miscellaneous
 
 layout: horizontal
-thumb: de_vijf_eilanden-header.webp
+thumb: de-vijf-eilanden-header.webp
 ---
 
 De afgelopen twee maanden refereerde ik steeds naar een mysterieus boek dat ik schreef voor een schrijfwedstrijd.
@@ -19,9 +19,9 @@ Maar ik kan natuurlijk wel even foto's maken van de proefdruk en er ietsje meer 
 (In eerste instantie had ik deze foto's via WhatsApp naar mezelf gestuurd. Maar die comprimeren de foto's zo agressief dat het gewoon niet eens meer léék op het echte exemplaar. Dus nu heb ik het naar mezelf gemaild, _like the old days_ :p)
 
 {{% image-gallery %}}
-![](/uploads/2022/04/IMG_20220404_114835_970.jpg)
-![](/uploads/2022/04/IMG_20220404_114844_084.jpg)
-![](/uploads/2022/04/IMG_20220404_114934_419.jpg)
+![](img-20220404-114835-970.webp)
+![](img-20220404-114844-084.webp)
+![](img-20220404-114934-419.webp)
 {{% /image-gallery %}}
 
 Op de achterkant kan je lezen (in één of twee zinnen) wat het idee van elk eiland is en daarmee het idee van het boek. Ik denk dat de marketing nog een stuk sterker kan, maar dit is al behoorlijk kort maar krachtig voor zo'n groot boek. 

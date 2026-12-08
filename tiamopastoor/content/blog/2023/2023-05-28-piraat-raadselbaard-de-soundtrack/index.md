@@ -3,7 +3,7 @@ title: 'Piraat Raadselbaard: de soundtrack'
 author: tiamopastoor
 date: 2023-05-28T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/03/piraat_raadselbaard-header.webp
+thumb: piraat-raadselbaard-header.webp
 layout: horizontal
 categories:
   - Miscellaneous

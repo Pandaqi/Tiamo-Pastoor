@@ -3,7 +3,7 @@ title: Starry Skylines!
 author: tiamopastoor
 date: 2020-08-31T16:00:47+00:00
 language: nl
-thumb: /uploads/2020/08/starry_skylines_naamlogo_result.webp
+thumb: starry-skylines-naamlogo-result.webp
 categories:
   - Games
 
@@ -16,13 +16,13 @@ Deze heet [Starry Skylines][1] (klik om de officiële pagina te bezoeken) en dra
 
 Hier is een GIF die (bijna) alle regels uitlegt:
 
-![](/uploads/2021/09/starry-skylines-explainer.webp)
+![](starry-skylines-explainer.webp)
 
 Ik raad je ten zeerste aan om de officiële pagina te bezoeken en het spel uit te proberen! Enkele mensen waarmee ik het heb gespeeld noemden dit als hun favoriet (uit alle spellen die ik tot nog toe heb gemaakt), en ik ben vrij zeker dat dit de mooiste website is voor een spel die ik ooit heb gemaakt.
 
 Hier is een plaatje van enkele potjes en hoe het papier er aan het einde uitzag:
 
-![](/uploads/2021/09/starry-skylines-1_result.webp)
+![](starry-skylines-1-result.webp)
 
 Het is uiteindelijk een heel simpel en toegankelijk spel geworden (de video hierboven legt letterlijk bijna alles uit), dat toch uitdagend is en altijd anders.
 
@@ -59,5 +59,5 @@ Hierboven is slechts een summiere samenvatting van het hele proces en mijn gedac
 Hoe dan ook, speel dit spel, laat me weten wat je vindt (of als er iets niet klopt, niet duidelijk is, of gewoon lelijk is)!
 
  [1]: https://pandaqi.com/starry-skylines
- [2]: /uploads/2021/09/starry-skylines-explainer.webp
- [3]: /uploads/2021/09/starry-skylines-1_result-scaled.webp
+ [2]: starry-skylines-explainer.webp
+ [3]: starry-skylines-1-result.webp

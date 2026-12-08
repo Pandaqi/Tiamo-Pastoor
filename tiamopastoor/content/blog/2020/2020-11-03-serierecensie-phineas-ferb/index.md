@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2020/11/HEADER_result.webp
+thumb: header-result.webp
 ---
 
 De cartoonserie _Phineas & Ferb_ (2007-2015) heeft een bijzondere plek in de harten van mijn generatiegenoten. 
@@ -313,13 +313,13 @@ Maar dan wil ik nu graag de aandacht brengen naar hoe _slim_ de visuele kant is.
 
 En vervolgens hebben ze hieruit hun hele visuele identiteit opgebouwd, door werkelijk _overal_ driehoeken en rechthoeken te gebruiken bij het tekenen van licht en schaduw. Zie mijn screenshots hieronder:
 
-![](/uploads/2021/09/phineas-and-ferb-1_result.webp) ![](/uploads/2021/09/phineas-and-ferb-2_result.webp) ![](/uploads/2021/09/phineas-and-ferb-3_result.webp) ![](/uploads/2021/09/phineas-and-ferb-4_result.webp) 
+![](phineas-and-ferb-1-result.webp) ![](phineas-and-ferb-2-result.webp) ![](phineas-and-ferb-3-result.webp) ![](phineas-and-ferb-4-result.webp) 
 
 Dat was een Eureka-moment voor mij. Dat verklaart hoe deze serie er uniek uitziet, maar tegelijkertijd een simpele en samenhangende _look_ heeft.
 
 Maar het gaat nog verder. Wanneer het kan, gebruiken ze losse schetsen en strepen om voorwerpen te "suggereren". Zo heeft de achtertuin van Phineas en Ferb geen gedetailleerd gras, maar is het ook niet een uniforme groene vlakte. Nee, ze gooien er een soort reeks van krullende A's neer, en het ziet er ineens goed uit:
 
-![](/uploads/2021/09/phineas-and-ferb-5_result.webp) 
+![](phineas-and-ferb-5-result.webp) 
 
 Maar dan heb ik het nog niet eens over de kers op de taart! 
 
@@ -327,7 +327,7 @@ Deze serie heeft ... _**textuur**_.
 
 De achtergronden in de serie hebben zijn geen verzameling platte kleuren, zoals vaak bij cartoons (of simpele ontwerpen). Ze hebben altijd variatie, iets wat laat zien van welk materiaal het is gemaakt, iets dat het beeld meer glans en afwerking geeft. Ik weet uit ervaring hoe moeilijk het is om textuur goed te gebruiken, al helemáál als de rest een cartoon is. Hopelijk geven de screenshots hieronder goed weer wat ik bedoel:
 
-![](/uploads/2021/09/phineas-and-ferb-6_result.webp) ![](/uploads/2021/09/phineas-and-ferb-7_result.webp) ![](/uploads/2021/09/phineas-and-ferb-8_result.webp) 
+![](phineas-and-ferb-6-result.webp) ![](phineas-and-ferb-7-result.webp) ![](phineas-and-ferb-8-result.webp) 
 
 Oftewel, niet alleen is de serie altijd fijn om naar te kijken, het is zelfs een geweldig leermoment voor iedereen geïnteresseerd in de visuele kunsten.
 
@@ -421,11 +421,11 @@ Ik weet zeker dat, als deze serie niet had bestaan, ik niet de kunstenaar was ge
 
 Tja, wat kan je nog meer vragen van een cartoonserie?
 
- [1]: /uploads/2021/09/phineas-and-ferb-1_result.webp
- [2]: /uploads/2021/09/phineas-and-ferb-2_result.webp
- [3]: /uploads/2021/09/phineas-and-ferb-3_result.webp
- [4]: /uploads/2021/09/phineas-and-ferb-4_result.webp
- [5]: /uploads/2021/09/phineas-and-ferb-5_result.webp
- [6]: /uploads/2021/09/phineas-and-ferb-6_result.webp
- [7]: /uploads/2021/09/phineas-and-ferb-7_result.webp
- [8]: /uploads/2021/09/phineas-and-ferb-8_result.webp
+ [1]: phineas-and-ferb-1-result.webp
+ [2]: phineas-and-ferb-2-result.webp
+ [3]: phineas-and-ferb-3-result.webp
+ [4]: phineas-and-ferb-4-result.webp
+ [5]: phineas-and-ferb-5-result.webp
+ [6]: phineas-and-ferb-6-result.webp
+ [7]: phineas-and-ferb-7-result.webp
+ [8]: phineas-and-ferb-8-result.webp

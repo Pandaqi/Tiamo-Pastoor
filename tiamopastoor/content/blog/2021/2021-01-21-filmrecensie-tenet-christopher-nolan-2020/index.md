@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2021/09/tenet-small-scaled_result.webp
+thumb: tenet-small-scaled-result.webp
 ---
 
 Ik ben een fan van Christopher Nolan.

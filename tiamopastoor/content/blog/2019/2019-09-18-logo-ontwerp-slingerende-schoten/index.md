@@ -54,9 +54,9 @@ Dus ik had twee opties:
 
 Zo ontstonden deze twee ruwe schetsen:
 
-![Idee 1. Mocht het niet duidelijk zijn: die twee bulten bovenop stellen "grotten" voor. In het spel kan je kogel door een grot vliegen, waardoor hij bij de andere grottegel op het veld weer bovenkomt.](naamlogo_idee_1.webp)
+![Idee 1. Mocht het niet duidelijk zijn: die twee bulten bovenop stellen "grotten" voor. In het spel kan je kogel door een grot vliegen, waardoor hij bij de andere grottegel op het veld weer bovenkomt.](naamlogo-idee-1.webp)
 
-![Idee 2. Hier probeer ik die slingerende route van de kogel helemaal door de letters te weven. De grijze kleur hier is slecht gekozen, maar ik had geen zin om de schets aan te passen. Ik twijfel hier vooral over of het nog leesbaar blijft.](naamlogo_idee_2.webp)
+![Idee 2. Hier probeer ik die slingerende route van de kogel helemaal door de letters te weven. De grijze kleur hier is slecht gekozen, maar ik had geen zin om de schets aan te passen. Ik twijfel hier vooral over of het nog leesbaar blijft.](naamlogo-idee-2.webp)
 
 ## Een keuze maken
 
@@ -91,7 +91,7 @@ Ik ben er nog niet helemaal tevreden over, maar het is de beste windvlaag die ik
 
 Dit is het eindresultaat:
 
-![](slingerende_schoten_naamlogo.webp)
+![](slingerende-schoten-naamlogo.webp)
 
 Waarom is de tekst ineens roze? Nou, die wilde ik eerst donkerbruin maken (zoals typisch is bij Western spellen), maar door een fout maakte ik hem roze, en toen dacht ik: "hé, dat staat ook wel leuk"
 

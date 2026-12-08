@@ -8,7 +8,7 @@ categories:
   - Reviews
   - Film Reviews
 
-thumb: /uploads/2021/09/shadow-and-bone_result.webp
+thumb: shadow-and-bone-result.webp
 ---
 
 Een jaar of twee geleden schreef ik een recensie voor het [eerste seizoen van Shadow & Bone](/blog/2021/2021-06-10-serierecensie-shadow-bone-seizoen-1/). Ik vond het best een redelijke adaptatie, maar niet geweldig. 

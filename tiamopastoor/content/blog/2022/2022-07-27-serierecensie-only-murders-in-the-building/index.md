@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/Only-Murders-in-the-building-1.webp
+thumb: only-murders-in-the-building-1.webp
 ---
 
 Ik weet eigenlijk niet hoe ik op deze serie ben gekomen. Volgens mij zocht ik op Selena Gomez, want ik hoorde die naam al jaren maar had eigenlijk geen idee wie ze was of wat ze had gedaan. En toen zag ik dat ze deze serie had gedaan samen met Steve Martin, die ik altijd wel leuk vond.

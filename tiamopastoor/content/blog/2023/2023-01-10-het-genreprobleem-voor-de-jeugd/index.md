@@ -179,7 +179,7 @@ Zodoende hoef ik nu, als ik de genres van mijn verhalen zoek, alleen deze catego
 
 Dit is dat plaatje. (Als vergroten niet werkt, dan rechtermuisknop > download/open in nieuw tabblad > en je krijgt de volledige resolutie die véél groter is.) 
 
-![](/uploads/2022/11/Levenssaga-Genres-1.webp) 
+![](levenssaga-genres-1.webp) 
 
 Uiteindelijk heb ik iets vaags als "actie/spanning/thriller" geheel weggelaten. Elk verhaal heeft spanning, elk verhaal heeft dingen die gebeuren, _dat maakt het nou juist een (goed) verhaal_. Ik keek naar alles dat ik ooit had geschreven en kon niks vinden waarbij deze tags _niet_ zouden passen. (Het enige verschil is dat sommige verhalen meer focussen op _actie_ en dingen die _gebeuren_, en andere meer op dialoog of rustigere scenes. Dus daarvoor heb ik wel een tag.)
 

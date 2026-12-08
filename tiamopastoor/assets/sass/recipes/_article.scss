@@ -1,0 +1,41 @@
+@use "../tokens/tokens" as *;
+
+.article-content {
+  padding-left: $s-10;
+  padding-right: $s-10;
+}
+
+.double-view.vertical {
+
+  .article-content {
+    max-width: $width-content;
+    padding-left: $size-article-padding;
+    padding-right: $size-article-padding;
+    margin: auto;
+  
+    @media all and (max-width: $width-content)
+    {
+      padding-left: $size-article-padding-medium;
+      padding-right: $size-article-padding-medium;
+    }
+
+    @media all and (max-width: $width-small)
+    {
+      padding-left: $s-10;
+      padding-right: $s-10;
+    }
+  }
+}
+
+.single-post {
+  .article-content > p:first-child:first-letter {
+    float: left;
+    font-family: $font-body;
+    font-size: 3em;
+    line-height: $line-height-flat;
+    padding: 0;
+    padding-right: $s-1;
+  
+    	color: var(--color-banners-foreground); // #903;
+  }
+}

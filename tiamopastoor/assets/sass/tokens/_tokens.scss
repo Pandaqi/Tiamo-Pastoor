@@ -1,0 +1,111 @@
+// Design tokens. Every number the stylesheet uses comes from here.
+
+// Typography
+$font-body-raw: 'Alegreya';
+$font-heading-raw: 'Truculenta';
+$font-body: $font-body-raw, Georgia, serif;
+$font-heading: $font-heading-raw, Arial, sans-serif;
+$font-code: 'Inconsolata', Courier, monospace;
+$font-path: "fonts/";
+
+$font-size-base: calc(15px + 0.390625vw);
+$font-size-s: 0.85em;
+$font-size-xs: 0.75em;
+$font-size-xl: 1.5em;
+$line-height-base: 1.45em;
+$line-height-tight: 1.2em;
+$line-height-flat: 1em;
+
+// Spacing scale (em)
+$s-0: 0;
+$s-1: 0.05em;
+$s-2: 0.1em;
+$s-3: 0.125em;
+$s-4: 0.15em;
+$s-5: 0.2em;
+$s-6: 0.25em;
+$s-7: 0.33em;
+$s-8: 0.4em;
+$s-9: 0.5em;
+$s-10: 0.6em;
+$s-11: 0.66em;
+$s-12: 0.75em;
+$s-13: 0.8em;
+$s-14: 1em;
+$s-15: 1.25em;
+$s-16: 1.33em;
+$s-17: 1.5em;
+$s-18: 2em;
+$s-19: 2.5em;
+$s-20: 3em;
+$s-21: 4em;
+$s-22: 5em;
+$s-23: 7em;
+$s-24: 8em;
+
+// Layout
+$width-page: 1340px;
+$width-content: 960px;
+$width-medium: 960px;
+$width-small: 720px;
+$width-tiny: 450px;
+$width-prose: 15em;
+$width-pagination-heading: 15em;
+$width-related-card: 20em;
+$width-reading: 60em;
+
+// Component sizes
+$size-grid-min: 12em;
+$size-grid-max: 16em;
+$size-grid-image-min: 10em;
+$size-grid-image-max: 20em;
+$size-portrait-min: 13em;
+$size-image-float: 15em;
+$size-logo: 8em;
+$logo-overlap: 6em;
+$size-header-icon: 20px;
+$size-icon: 2.25em;
+$size-icon-small: 1.25em;
+$size-progress-height: 1em;
+$size-article-padding: 7em;
+$size-article-padding-medium: 3.5em;
+$size-footer-min-height: min(35vw, 280px);
+$size-footer-icon-column: 300px;
+$size-footer-icon-min: 100px;
+$size-poki-badge: 4em;
+
+// Radii
+$radius-xs: 0.2em;
+$radius-s: 0.25em;
+$radius-m: 0.33em;
+$radius-l: 0.4em;
+$radius-xl: 0.5em;
+
+// Motion
+$duration-base: 0.3s;
+$scale-image-hover: 1.025;
+$scale-card-hover: 1.05;
+$scale-link-hover: 1.02;
+$scale-banner-hover: 1.05;
+
+// Borders
+$border-thin: 0.05em;
+$border-link: 0.1em;
+$border-link-strong: 0.135em;
+$border-strong: 0.2em;
+$border-button: 0.125em;
+
+// Effects
+$shadow-card-hover: 0 4px 8px #000;
+$shadow-heading: 0 2px 4px #000;
+$shadow-box: 0 0 3px #666;
+$shadow-image-hover: 0 0 0.2em #333;
+$shadow-button-hover: 0 0 2px #000;
+$shadow-progress: 0 0 0.25em black;
+$brightness-card-hover: 108%;
+$brightness-button-hover: 110%;
+
+// Opacity
+$opacity-muted: 0.7;
+$opacity-metadata: 0.775;
+$opacity-caption: 0.75;

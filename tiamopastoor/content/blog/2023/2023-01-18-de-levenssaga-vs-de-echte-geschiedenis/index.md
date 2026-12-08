@@ -3,7 +3,7 @@ title: De levenssaga vs de échte geschiedenis
 author: tiamopastoor
 date: 2023-01-18T03:00:00+00:00
 language: nl
-thumb: /uploads/2022/11/levenssaga_portrait_logo
+thumb: levenssaga-portrait-logo.webp
 layout: horizontal
 categories:
   - Miscellaneous

@@ -11,7 +11,7 @@ Eens in de zoveel tijd ga ik op ontdekkingsreis door prentenboekenland. Ik maak 
 
 Op alle websites, op alle lijstjes, staat één boek steevast tussen de bestsellers:
 
-![](molpoeper_boek.webp)
+![](molpoeper-boek.webp)
 
 Ik herinner dit boek nog van toen ik zelf een kleuter was, zo lang bestaat het al. (Bij nader onderzoek: het kwam in 2002 uit in Nederland, in 1989 in Duitsland.) En nog steeds is het een bestseller met gloeiende 5-sterren reviews.
 

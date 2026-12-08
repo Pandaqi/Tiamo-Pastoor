@@ -3,7 +3,7 @@ title: Het Rijk van Wondersteboven
 author: tiamopastoor
 date: 2021-05-15T10:07:00+00:00
 dateReleased: 2021-05-15
-thumb: rijk_van_wondersteboven_cover
+thumb: rijk-van-wondersteboven-cover.webp
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished
@@ -57,10 +57,10 @@ Dit prentenboek is eigenlijk geïnspireerd door een **computerspelletje** dat ik
 Zoals altijd, hieronder een paar plaatjes van het echte boek, in het wild, gemaakt met mijn mobiel.
 
 {{% image-gallery %}}
-![](wondersteboven_1.webp)
-![](wondersteboven_2.webp)
-![](wondersteboven_3.webp)
-![](wondersteboven_4.webp)
+![](wondersteboven-1.webp)
+![](wondersteboven-2.webp)
+![](wondersteboven-3.webp)
+![](wondersteboven-4.webp)
 {{% /image-gallery %}}
 
 _Waarom wazige foto's met een mobiel?_ Nou, prentenboeken zijn kort. Je kunt de eerste 10% online altijd inzien. Als ik daar nog meer voorbeeldplaatjes bij doe, heb je de helft van het boek al. Bovendien zorgt de automatische compressie van webshops dat de plaatjes soms worden vervormd.

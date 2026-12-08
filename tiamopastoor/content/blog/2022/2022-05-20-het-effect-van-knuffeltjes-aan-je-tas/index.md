@@ -18,9 +18,9 @@ In de jaren daarna breidde deze verzameling zich flink uit. Met regelmaat was ik
 Dus dit is hoe de tas er nu uitziet:
 
 {{% image-gallery %}}
-![](/uploads/2022/05/IMG_20220517_094758_412.webp)
-![](/uploads/2022/05/IMG_20220517_094807_189.webp)
-![](/uploads/2022/05/IMG_20220517_094825_406.webp)
+![](img-20220517-094758-412.webp)
+![](img-20220517-094807-189.webp)
+![](img-20220517-094825-406.webp)
 {{% /image-gallery %}}
 
 Waar ik ook naartoe ga, ik heb deze tas mee, inclusief al dat extra gewicht van de knuffels. (Dat valt natuurlijk hartstikke mee, want het zijn kleine stukjes stof, het is niet alsof er een stuk metaal in hun buik schuilt.)

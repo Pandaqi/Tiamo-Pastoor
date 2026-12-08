@@ -3,7 +3,7 @@ title: "No Dinosaurs Here"
 author: tiamopastoor
 date: 2024-01-30
 dateReleased: 2025-05-12
-thumb: "wildebyte_no_dinosaurs_here"
+thumb: "wildebyte-no-dinosaurs-here.webp"
 
 progress: 100
 phase: "finished" # preparation, first draft, revisions, finished

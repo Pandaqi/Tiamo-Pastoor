@@ -3,7 +3,7 @@ title: The Peerful Project
 author: tiamopastoor
 date: 2020-04-29T16:00:05+00:00
 language: nl
-thumb: /uploads/2020/04/peerfulProject-fullLogo.png
+thumb: peerfulproject-fulllogo.webp
 categories:
   - Games
 

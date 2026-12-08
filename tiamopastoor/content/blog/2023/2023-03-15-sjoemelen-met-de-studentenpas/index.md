@@ -32,7 +32,7 @@ Erg leerzaam. Ook erg risicovol. Zij eisen een professionele, legale foto voor z
 
 Maar ik stuur het in. Een paar dagen later haal ik mijn pasje op. De assistente kijkt me even aan, kijkt even naar het pasje ... en ze knikt dat alles oké is.
 
-![](/uploads/2022/11/Pages-from-C_Pastoor_TE_exam2WA80-1.webp) 
+![](pages-from-c-pastoor-te-exam2wa80-1.webp) 
 
 Ik heb mijn hele studentenleven een gephotoshopte foto van mezelf gebruikt. Bij al mijn opgaves, bij al mijn tentamens, bij alles.
 

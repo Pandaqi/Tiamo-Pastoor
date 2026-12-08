@@ -1,3 +1,4 @@
+{{- $t := partial "func/translations.html" . -}}
 {{ if not .Site.Params.testOnlyCriticalStyle }}
     {{ $style := partialCached "func/get-stylesheet.html" . }}
     <script async defer>
@@ -12,7 +13,7 @@
 	</script>
 {{ end }}
 
-{{- $all_pages := .Site.RegularPages | shuffle | first 75 -}}
+{{- $all_pages := .Site.RegularPages | shuffle | first (site.Params.randomPageCount | default 75) -}}
 {{- $list := slice }}
 {{- range $all_pages -}}
     {{- $list = $list | append .RelPermalink -}}
@@ -23,7 +24,9 @@
 {{ $res := resources.Get "js/functionality/main.ts" | js.Build "js/lib-functionality.js" | minify }}
 <script async defer src="{{ $res.RelPermalink }}"></script>
 
+{{ if ne .Site.Params.features.imageOverlay false }}
 <div id="overlay-image" style="display: none;">
-	<img id="overlay-image-src">
-	<div class="overlay-image-instruction">(click anywhere to close)</div>
+	<img id="overlay-image-src" alt="">
+	<div class="overlay-image-instruction">({{ index $t "imageOverlay.close" }})</div>
 </div>
+{{ end }}

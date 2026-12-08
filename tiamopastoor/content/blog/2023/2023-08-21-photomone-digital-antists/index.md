@@ -3,7 +3,7 @@ title: 'Photomone: Digital Antists'
 author: tiamopastoor
 date: 2023-08-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/08/photomone_digital_antists_header.webp
+thumb: photomone-digital-antists-header.webp
 categories:
   - Games
 

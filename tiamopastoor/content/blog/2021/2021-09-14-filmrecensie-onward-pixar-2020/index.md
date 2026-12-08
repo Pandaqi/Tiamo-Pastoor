@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2021/08/onward_result.webp
+thumb: onward-result.webp
 ---
 
 Ik probeer altijd de films van Pixar bij te houden, omdat ze vaak toch bijzondere ideeën en werelden hebben. Iets "extras" tegenover andere animatiefilms. 

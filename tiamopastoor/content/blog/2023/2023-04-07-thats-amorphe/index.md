@@ -3,7 +3,7 @@ title: That’s Amorphe!
 author: tiamopastoor
 date: 2023-04-07T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/02/thats_amorphe_header.webp
+thumb: thats-amorphe-header.webp
 categories:
   - Games
 

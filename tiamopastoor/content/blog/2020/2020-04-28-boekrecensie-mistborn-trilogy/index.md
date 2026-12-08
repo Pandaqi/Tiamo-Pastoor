@@ -3,7 +3,7 @@ title: 'Boekrecensie: Mistborn (Trilogy)'
 author: tiamopastoor
 date: 2020-04-28T14:00:38+00:00
 language: nl
-thumb: mistborn_cover
+thumb: mistborn-cover.webp
 layout: horizontal
 categories:
   - Reviews

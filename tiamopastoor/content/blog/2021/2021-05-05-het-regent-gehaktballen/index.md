@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2021/05/cloud_with_a_chance_Verkleind_result.webp
+thumb: cloud-with-a-chance-verkleind-result.webp
 ---
 
 Er zijn een aantal films uit mijn jeugd waaraan ik regelmatig terugdenk met goede herinneringen.
@@ -89,7 +89,7 @@ Natuurlijk is niet alles perfect. Deel 2 is duidelijk iets minder dan deel 1.
   * Een heel aantal "voedselwoordgrappen" is niet geweldig. Daar hadden ze echt wel iets beters mee kunnen doen.
   * Het _hoofdlettertype_ van de film ... wat dachten ze daar!? Past totaal niet bij de sfeer, het thema, het verhaal. Ziet eruit als iets dat _ik_ zou kiezen op mijn tiende, voor een PowerPoint, voor een gehaast schoolproject.
 
-![](/uploads/2021/05/cloudy_title_wide_Verkleind_result.webp) 
+![](cloudy-title-wide-verkleind-result.webp) 
 
   * Waar deel 1 héél compact is, met altijd actie, alle verhaallijnen met elkaar verweven, alles is belangrijk en gaat dezelfde kant op ... is deel 2 wat losser. Sommige dingen gaan echt nergens heen. Andere dingen gaan te lang door.
   * Bovendien is deel 2 inconsistent. De hoofdboodschap is "het levende voedsel op het eiland is _goed_ en _wil gewoon leven_ en _doet niemand kwaad_" Hartstikke leuk, maar vervolgens gaan ze wel _vissen_ (wat, zeg maar, ook dieren zijn), en ze blijven _vlees eten_, en dat soort dingen.
@@ -106,4 +106,4 @@ En hoe ouder ik word, hoe meer ik merk dat die _inspiratiefactor_ misschien wel 
 De credits van animatiefilms hebben altijd de leukste plaatjes, om de een of andere reden? Vaak hebben ze dan prachtig geverfde, of gestileerde, of geschetste plaatjes van de hoofdpersonages en scenes uit de film. Ik heb inmiddels de gewoonte om daar screenshots (of foto's met de mobiel) van te maken, want soms zijn ze mooier dan de film zelf! Ook inspirerend. Wel raar dat ze dit dan op het einde wegmoffelen.
 {{% /remark %}}
 
- [1]: /uploads/2021/05/cloudy_title_wide_Verkleind_result.webp
+ [1]: cloudy-title-wide-verkleind-result.webp

@@ -8,7 +8,7 @@ categories:
   - Film Reviews
 
 layout: horizontal
-thumb: /uploads/2022/07/shang-chi-1.webp
+thumb: shang-chi-1.webp
 ---
 
 Hèhè, eindelijk heb ik deze film gezien. De helft van de recensies die ik hoorde was laaiend enthousiast (zowel online als offline), de andere helft vond het echt zeventien keer niks. Dus ik wist van tevoren niet wat ik moest verwachten.

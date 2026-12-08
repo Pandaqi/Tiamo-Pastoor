@@ -3,7 +3,7 @@ title: Photomone
 author: tiamopastoor
 date: 2023-07-21T14:00:00+00:00
 language: nl
-thumb: /uploads/2023/03/photomone_header.webp
+thumb: photomone-header.webp
 categories:
   - Games
 
