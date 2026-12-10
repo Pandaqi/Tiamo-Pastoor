@@ -3,10 +3,11 @@
 code {
 	background-color: var(--color-tags-foreground);
 	color: var(--color-tags-background);
-	padding: $s-7;
-	border-radius: $radius-m;
+	padding: $s-5;
+	border-radius: $radius-xs;
 	white-space: nowrap;
 
 	font-family: $font-code;
 	font-weight: 500;
+	font-size: $font-size-xs;
 }

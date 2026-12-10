@@ -21,7 +21,7 @@
 					<!-- The blurb given in frontmatter (required) -->
 					<section class="sketchy-box" lang="{{ $language }}">
 						<h1>{{ .Title }}</h1>
-						<div class="article-content" data-pagefind-body>
+						                    <div class="article-content">
 							{{ partial "metadata.html" (dict "context" . "notags" true) }}
 							{{ .Params.blurb | markdownify }}
 							{{ if $show_progress_bar }}

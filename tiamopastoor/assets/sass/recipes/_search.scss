@@ -68,6 +68,8 @@
 	align-items: flex-start;
 	gap: $s-14;
 	padding: $s-12;
+	border: $border-button solid var(--def-near-black);
+	border-radius: $radius-m;
 }
 
 .search-result-media {

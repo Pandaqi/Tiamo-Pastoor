@@ -83,6 +83,15 @@ phase = "phase"
     excerptLength = 28
     resultsPerPage = 8
 
+[search]
+  enable = true
+
+  [[search.includes]]
+    kind = "page"
+
+  [[search.excludes]]
+    path = "/search/**"
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.extensions]

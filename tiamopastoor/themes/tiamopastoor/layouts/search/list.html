@@ -1,35 +1,41 @@
 {{ define "main" }}
-  <main id="main">
-    <div class="search-page reading-width padding-14" data-search-page data-page-size="{{ site.Params.search.resultsPerPage | default 8 }}" data-excerpt-length="{{ site.Params.search.excerptLength | default 28 }}"
-      data-label-loading="{{ i18n "search.loading" }}"
-      data-label-result="{{ i18n "search.result" }}"
-      data-label-results="{{ i18n "search.results" }}"
-      data-label-none="{{ i18n "search.none" }}"
-      data-label-unavailable="{{ i18n "search.unavailable" }}"
-      data-label-language-en="{{ i18n "search.languageEnglish" }}"
-      data-label-language-nl="{{ i18n "search.languageDutch" }}">
-      <h1>{{ i18n "search.title" }}</h1>
-      <p class="text-center">{{ i18n "search.intro" }}</p>
+  {{ with site.SearchClient }}
+    {{ $client := . }}
+    {{ if not hugo.IsDevelopment }}{{ $client = $client | minify | fingerprint }}{{ end }}
+    <main id="main">
+      <div class="search-page reading-width padding-14" data-search-page
+        data-search-client="{{ $client.RelPermalink }}"
+        data-page-size="{{ site.Params.search.resultsPerPage | default 8 }}"
+        data-label-loading="{{ i18n "search.loading" }}"
+        data-label-result="{{ i18n "search.result" }}"
+        data-label-results="{{ i18n "search.results" }}"
+        data-label-none="{{ i18n "search.none" }}"
+        data-label-unavailable="{{ i18n "search.unavailable" }}">
+        <h1>{{ i18n "search.title" }}</h1>
+        <p class="text-center">{{ i18n "search.intro" }}</p>
 
-      <form class="search-form" role="search" data-search-form>
-        <label class="visually-hidden" for="search-input">{{ i18n "search.placeholder" }}</label>
-        <input class="search-input width-full" id="search-input" name="q" type="search" placeholder="{{ i18n "search.placeholder" }}" autocomplete="off" spellcheck="false" data-search-input>
+        <form class="search-form" role="search" data-search-form>
+          <label class="visually-hidden" for="search-input">{{ i18n "search.placeholder" }}</label>
+          <input class="search-input width-full" id="search-input" name="q" type="search" placeholder="{{ i18n "search.placeholder" }}" autocomplete="off" spellcheck="false" data-search-input>
 
-        <div class="search-filters" role="group" aria-label="{{ i18n "search.filterLabel" }}">
-          <button class="striped-link search-filter" type="submit"><span>{{ i18n "search.submit" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="all" aria-pressed="true"><span>{{ i18n "search.all" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="en" aria-pressed="false"><span>{{ i18n "search.languageEnglish" }}</span></button>
-          <button type="button" class="striped-link search-filter" data-search-language="nl" aria-pressed="false"><span>{{ i18n "search.languageDutch" }}</span></button>
-        </div>
-      </form>
+          <div class="search-filters">
+            <button class="striped-link search-filter" type="submit"><span>{{ i18n "search.submit" }}</span></button>
+          </div>
+        </form>
 
-      <p class="search-status" role="status" aria-live="polite" data-search-status></p>
-      <ol class="search-results" data-search-results></ol>
-      <button type="button" class="striped-link search-more" data-search-more hidden><span>{{ i18n "search.loadMore" }}</span></button>
+        <p class="search-status" role="status" aria-live="polite" data-search-status></p>
+        <ol class="search-results" data-search-results></ol>
+        <button type="button" class="striped-link search-more" data-search-more hidden><span>{{ i18n "search.loadMore" }}</span></button>
 
-      <noscript>
-        <p class="text-center">{{ i18n "search.unavailable" }}</p>
-      </noscript>
-    </div>
-  </main>
+        <noscript>
+          <p class="text-center">{{ i18n "search.unavailable" }}</p>
+        </noscript>
+      </div>
+    </main>
+  {{ end }}
+
+  {{ with resources.Get "js/search.js" }}
+    {{ $js := . | js.Build (dict "minify" true "target" "es2020") | fingerprint }}
+    <script src="{{ $js.RelPermalink }}" defer></script>
+  {{ end }}
 {{ end }}

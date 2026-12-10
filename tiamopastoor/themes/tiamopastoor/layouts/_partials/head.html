@@ -123,13 +123,4 @@
     <link rel="stylesheet" type="text/css" href="{{ $style.RelPermalink }}">
 </noscript>
 
-{{- if and .IsPage (in (slice "blog" "books") .Type) }}
-<meta data-pagefind-meta="title[content]" content="{{ .Title }}">
-<meta data-pagefind-filter="language[content]" content="{{ $language }}">
-<meta data-pagefind-meta="date[content]" content="{{ or (.Params.dateReleased) (.Date.Format "2006-01-02") }}">
-{{- with $image }}
-<meta data-pagefind-meta="image[content]" content="{{ . }}">
-{{- end }}
-{{- end }}
-
 {{ partial "schema.html" . }}
