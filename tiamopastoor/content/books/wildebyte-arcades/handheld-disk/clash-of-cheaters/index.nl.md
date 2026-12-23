@@ -3,10 +3,10 @@ title: Clash van valsspelers
 author: tiamopastoor
 date: 2025-09-12
 dateReleased: 2026-03-12
-thumb: "wildebyte_clash_of_cheaters"
+thumb: "wildebyte-clash-of-cheaters"
 
-progress: 25
-phase: "revisions" # preparation, first draft, revisions, finished
+progress: 100
+phase: "finished" # preparation, first draft, revisions, finished
 
 booktype: "fiction"
 series: "Wildebyte Arcades"
@@ -19,9 +19,11 @@ textLanguage: nl
 pages: 250
 price:
   - key: ebook
-    value: 3.99
+    value: 4.99
   - key: paperback
-    value: 11.99
+    value: 14.99
+  - key: hardcover
+    value: 19.99
 
 links: ""
 

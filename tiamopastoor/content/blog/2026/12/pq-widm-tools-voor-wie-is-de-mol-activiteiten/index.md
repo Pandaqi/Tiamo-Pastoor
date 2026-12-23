@@ -119,6 +119,38 @@ Nog een paar grappige dingen:
 * Ik heb wel tien keer tegen AI moeten zeggen dat dit een leuke tool voor feestjes met familie en vrienden is. Hij _bleef_ maar zaniken over eindeloze privacyregels, en alles mocht niet, en niks mocht opgeslagen, en eigenlijk wilde hij gewoon niet dat de hele tool bestond. Hij had zelfs opgeschreven dat _chats_ tussen spelers (dat "Portofoon" gedeelte van mij) automatisch na twee minuten moesten worden verwijderd. Alsof het geen feestje met bekenden is maar een of andere superserieuze zaak waar staatsgeheimen worden uitgewisseld. Als ik hier niet tegenin was gegaan, dan had hij gewoon 90% van mijn plan niet gebouwd---en er 10 dagen langer over gedaan.
 * Ergens heeft mijn naam in al die documenten van mij gestaan. Want AI had opgepikt dat ik Tiamo heet én dat mijn pseudoniem voor games Pandaqi is, dus die twee namen worden in _alle_ voorbeelden, documentatie, en demos gebruikt. (Naast namen zoals "Noor" en "Ada", wat natuurlijk de eerste twee namen zijn waar ik aan denk. Lekker op alfabetische volgorde ook.)
 
+## Neee! Geen AIiiii!
+
+Ik ga het kort houden en even mijn specifieke ervaring met dit project vertellen.
+
+Als ik geen hulp had gehad van AI codeeragenten, dan was dit hele framework er nooit gekomen. Die ~5 handmatige tools die ik over de jaren had geschreven waren echt duizend mijl verwijderd van een bruikbaar product voor anderen. Zoiets maken en dan gratis weggeven zou maanden full-time werk zijn geweest zonder beloning. 
+
+En nu denk je misschien dat het allemaal regenbogen en zonneschijn was. Ik had een strak plan, ik had al een begin aan de code/tools, en AI maakte dat mooi af.
+
+Nou, nee. Het was best wel een nachtmerrie. 
+
+Het hebben van een strak plan betekent niet dat AI zin heeft om het op te volgen. Na wekenlang gebruik ben ik nog steeds compleet verbaasd over welke beslissingen die modellen maken. Soms leveren ze geweldig werk in een mum van tijd. En soms zeg je expliciet "Doe X, Nooit Y" ... en wat denk je? AI doet vol overgave Y en absoluut geen X.
+
+Mijn grootste les van dit project was dat AI geen mens is en dus letterlijk niet begrijpt hoe mensen denken. Het begrijpt echt niet wat praktisch is. Het voert heel letterlijk een deel van je instructie uit en stopt daar, zelfs als het een compleet onbruikbaar extreem onhandig programma oplevert.
+
+Bijvoorbeeld, de eerste versie van AI had "technisch gezien" alle functionaliteit. Top! Maar toen ik het checkte ... 
+
+* ... was de interface een gigantische chaos. Twintig panelen die allemaal tegelijkertijd open stonden, en driekwart daarvan zei "Dit hulpmiddel is niet in gebruik. Laadt een ander pakket!" Ik mocht AI gaan uitleggen dat het extreem zinloos is om twintig keer te herhalen dat iets _niet_ in de huidige activiteit zat.
+* Nadat je een pakket/activiteit had geladen moest je héél goed zoeken om je opdrachten terug te vinden. Zo goed dat, zeg maar, _niet_ te vinden waren. AI had gewoon _nergens_ een knop of zelfs maar verwijzing naar de opdrachten die je had voorbereid. Dus het was letterlijk onmogelijk om iets te spelen. 
+* Vrij cruciale onderdelen, zoals de pot of het kiezen van de mol, waren weggemoffeld in een optioneel hoekje ergens. Een spelleider zou de hele tijd vier knoppen moeten indrukken om opnieuw te ontdekken hoeveel geld er ook alweer in de pot zat, of wie ook alweer de mol was. Als je ook maar iets verkeerd deed, werd er überhaupt geen mol gekozen! (Dan kwam er weer z'n geweldig behulpzame tekst als "De Mol-tool zit niet in dit pakket." en dat was het.)
+
+Ik had AI net dagenlang mijn hele plan laten inbouwen. Ik had alle "best practices" gevolgd om de kwaliteit van de code te garanderen, en zelf regelmatig gekeken of hij wel het juiste deed en de code er goed uitzag, en uiteindelijk een andere AI gevraagd om een kritische review te doen. Al die AIs waren heel blij met zichzelf. Die zeiden dat ze _alle_ taken hadden gedaan, en dat _alle_ tests groen waren, en dat de screenshots die ze hadden gemaakt er goed uitzagen. En _technisch gezien_ hebben ze gelijk.
+
+Maar een mens (ik!) kijkt drie seconden naar het resultaat en weet al meteen dat het super onpraktisch en onbruikbaar is.
+
+Ik heb meermaals een halve roman geschreven met alle fouten die moesten worden opgelost. Een eindeloze lijst aan dingen die AI had ingebouwd, maar op zo'n onhandige manier dat het er beter niet had kunnen zijn. Eindeloze voorbeelden om AI te "leren" wat praktisch is voor een mens, en dat mensen lui zijn en dus de belangrijkste dingen als eerste willen kunnen klikken, en dat mensen de pagina snel scannen en dus een duidelijke visuele hiërarchie nodig hebben.
+
+Al die data gaat vast en zeker naar China ofzo. Soms vroeg ik me af of de AI _mij_ niet moest gaan betalen :p
+
+Het was erg veel werk en erg frustrerend soms. Het was ook erg leerzaam: hoe design je goede praktische interfaces, en hoe communiceer je jouw ideeën/visie met een domme robot die maar niet begrijpt dat mensen niet gewoon even de code van de website uitlezen om de juiste knop te vinden.
+
+Ja, AI maakte dit framework mogelijk, en veel sneller dan als ik het zelf had gedaan. Maar dagenlang AI bijsturen en boos toespreken alsof het een losgeslagen kind is dat wil losbreken, _hopen_ dat elke verandering de code weer wat dichter bij een werkbaar product krijgt, is niet heel plezant. Dat proces wil ik zeker niet voor elk project gebruiken.
+
 ## Opmerkingen & Toekomst
 
 Het **nadeel** van dat AI het grootste deel heeft geprogrammeerd is dat niet alles getest is in een echt feest. Ik heb zoveel gebouwd en zelfs de dingen die getest waren zijn ingrijpend veranderd.

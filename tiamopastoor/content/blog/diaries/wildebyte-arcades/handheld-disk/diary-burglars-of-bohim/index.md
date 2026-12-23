@@ -4,7 +4,7 @@ author: tiamopastoor
 date: 2026-12-26
 language: en
 layout: horizontal
-thumb: "wildebyte_burglars_of_bohim" 
+thumb: "wildebyte-burglars-of-bohim" 
 categories: ["Diary"]
 ---
 

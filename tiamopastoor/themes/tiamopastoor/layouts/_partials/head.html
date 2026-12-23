@@ -15,13 +15,17 @@
 	{{- end -}}
 {{- end -}}
 {{- $is_article := and .IsPage (ne .Type "info") (ne .Type "search") -}}
-{{- $noindex := or (eq .Type "search") (eq .Kind "404") (.Params.private) -}}
+{{- $noindex := or (eq .Type "search") (eq .Kind "404") (.Params.private) (and (or (eq .Kind "term") (eq .Kind "taxonomy")) (lt (len .Pages) 2)) -}}
 {{- $paginator := .Scratch.Get "paginator" -}}
 {{- $canonical := .Permalink -}}
 {{- $page_number := 1 -}}
 {{- if $paginator -}}
 	{{- $canonical = $paginator.URL | absURL -}}
 	{{- $page_number = $paginator.PageNumber -}}
+{{- end -}}
+{{- if gt $page_number 1 -}}
+	{{- $page_word := cond (eq $language "nl") "Pagina" "Page" -}}
+	{{- $description = printf "%s %d. %s" $page_word $page_number $description -}}
 {{- end -}}
 {{- $section := .Section -}}
 {{- $archive_paginated := and (gt $page_number 1) (in (slice "blog" "books") $section) -}}

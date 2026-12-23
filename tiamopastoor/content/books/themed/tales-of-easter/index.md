@@ -40,7 +40,7 @@ This is a bundle of Easter-related stories. The first few stories are an adaptat
 
 Each story is _short_ and written in relatively _simple language_, which means it can be read to young children, and slightly older children can read it themselves. The language used can teach them a few new words, but should otherwise be no problem. The deeper themes of Easter, however---including faith, life and death, betrayal, and more---might take younger readers several reads to grasp.
 
-This is **not** a 100% accurate retelling of what's in the Bible. It's a loose adaptation bordering on parody. These stories are spin-off stories ("Type B") for the larger [The Saga of Life](https://thesagaoflife.com) universe, bundled because they all relate to Easter.
+This is **not** a 100% accurate retelling of what's in the Bible. It's a loose adaptation bordering on parody. These stories are spin-off stories ("Harmonies") for the larger [The Saga of Life](https://thesagaoflife.com) universe, bundled because they all relate to Easter.
 
 Why do this?
 

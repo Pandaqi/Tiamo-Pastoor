@@ -3,10 +3,10 @@ title: "Burglars of Bohim"
 author: tiamopastoor
 date: 2026-03-12
 dateReleased: 2026-09-12
-thumb: "wildebyte_burglars_of_bohim"
+thumb: "wildebyte-burglars-of-bohim"
 
-progress: 25
-phase: "revisions" # preparation, first draft, revisions, finished
+progress: 100
+phase: "finished" # preparation, first draft, revisions, finished
 
 booktype: "fiction"
 series: "Wildebyte Arcades"
@@ -17,9 +17,11 @@ language: en
 pages: 200
 price:
   - key: ebook
-    value: 3.99
+    value: 4.99
   - key: paperback
-    value: 11.99
+    value: 14.99
+  - key: hardcover
+    value: 19.99
 
 links: ""
 

@@ -303,7 +303,7 @@ I mostly created it for two main purposes:
 
 * Yes, even I become artsy-fartsy from time to time. Some random abstract painting I felt like making, some random song idea recording, it might just appear.
 * An alternative venue for selling small-scale stories and songs, too small for actual books or albums. (In other words: "not really possible to release through the usual sales channels")
-  * "Type B" stories for Saga of Life. (As explained on there, or at least it should be explained by now, these stories are tiny spin-offs that don't adhere to the Saga's structure and thus don't fit on the website.)
+  * "Harmony" stories for Saga of Life. (As explained on there, or at least it should be explained by now, these stories are tiny spin-offs that don't adhere to the Saga's structure and thus don't fit on the website.)
   * Any extra material for other writing work, tiny standalone stories, other (ebook) versions of stuff.
   * Song snippets, sound effects, anything else that streaming can't really do.
 

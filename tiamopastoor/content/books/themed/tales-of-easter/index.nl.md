@@ -41,7 +41,7 @@ Dit is een bundel paasverhalen. De eerste paar verhalen zijn een bewerking van h
 
 Elk verhaal is _kort_ en geschreven in relatief _eenvoudige taal_, waardoor het aan jonge kinderen kan worden voorgelezen en iets oudere kinderen het zelf kunnen lezen. De taal leert ze een paar nieuwe woorden, maar zou verder geen probleem moeten zijn. De diepere thema's van Pasen, waaronder geloof, leven en dood, verraad en meer, vragen bij jongere lezers misschien meerdere keren lezen voordat ze ze bevatten.
 
-Dit is **geen** 100% accurate vertelling van wat in de Bijbel staat. Het is een losse bewerking die tegen parodie aanleunt. Deze verhalen zijn spin-offverhalen ("Type B") voor het grotere [The Saga of Life](https://thesagaoflife.com) universum, gebundeld omdat ze allemaal met Pasen te maken hebben.
+Dit is **geen** 100% accurate vertelling van wat in de Bijbel staat. Het is een losse bewerking die tegen parodie aanleunt. Deze verhalen zijn spin-offverhalen ("Harmonieën") voor het grotere [The Saga of Life](https://thesagaoflife.com) universum, gebundeld omdat ze allemaal met Pasen te maken hebben.
 
 Waarom dit doen?
 
