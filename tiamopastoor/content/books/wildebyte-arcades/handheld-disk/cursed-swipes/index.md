@@ -24,10 +24,14 @@ price:
   - key: hardcover
     value: 14.99
 
-links: 
-  - key: Ebook / Paperback / Hardcover (Amazon)
+links:
+  - key: "Ebook (Amazon)"
     value: https://www.amazon.com/dp/B0CXSGJXSD
-  - key: Ebook / Paperback (Other major stores)
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0DMJN8CD2
+  - key: "Hardcover (Amazon)"
+    value: https://www.amazon.com/dp/B0DMJ99677
+  - key: "Ebook (Other major stores)"
     value: https://books2read.com/u/mY5yyV
 
 logline: |

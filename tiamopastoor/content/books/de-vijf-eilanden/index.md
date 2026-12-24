@@ -28,8 +28,8 @@ links:
     value: https://www.bruna.nl/boeken/de-vijf-eilanden-en-andere-rekenfouten-9789403692418
   - key: Bol.com
     value: https://www.bol.com/nl/nl/p/de-vijf-eilanden/9300000146602969/
-  - key: MijnBestseller
-    value: https://www.mijnbestseller.nl/shop/index.php/catalog/product/view/id/730636/s/de-vijf-eilanden-en-andere-rekenfouten-292135-www-mijnbestseller-nl/
+  - key: Bookmundo
+    value: https://shop.bookmundo.com/book/292135/de-vijf-eilanden-en-andere-rekenfouten/PB
 
 logline: |
   Five islands, separated by mysterious magical differences, where babies are wise or monsters rule, desperately search for a way to work together against an all-destroying danger.

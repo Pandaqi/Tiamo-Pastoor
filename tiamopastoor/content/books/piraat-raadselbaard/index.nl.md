@@ -17,17 +17,17 @@ diary: "/blog/diaries/dagboek-piraat-raadselbaard/"
 tags: ["mystery", "treasure", "pirates", "sea", "islands", "battle", "magic", "curse", "interactive", "map"]
 language: "nl"
 pages: 250
-price: 
-  - key: paperback
-    value: 17.95
+price:
+  - key: "paperback"
+    value: 17.99
 
 links:
   - key: Ebook + Originele Bestanden (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/piraat-raadselbaard/
   - key: Bruna
     value: https://www.bruna.nl/boeken/piraat-raadselbaard-9789403674223
-  - key: MijnBestseller
-    value: https://www.mijnbestseller.nl/books/307397
+  - key: Bookmundo
+    value: https://shop.bookmundo.com/book/307397/piraat-raadselbaard/PB
   - key: Bol.com
     value: https://www.bol.com/nl/nl/p/piraat-raadselbaard/9300000147575684/
 

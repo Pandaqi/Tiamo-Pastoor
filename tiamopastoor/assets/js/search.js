@@ -73,7 +73,7 @@
     heading.append(link);
 
     const card = document.createElement("div");
-    card.className = "search-result-card";
+    card.className = "search-result-card sketchy-box";
 
     const body = document.createElement("div");
     body.className = "search-result-body";

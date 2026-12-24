@@ -24,8 +24,8 @@ price:
 links:
   - key: Ebook + Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/het-boek-tegen-school/
-  - key: MijnBestseller
-    value: https://www.mijnbestseller.nl/shop/index.php/catalog/product/view/id/586394/s/het-boek-tegen-school-tien-tips-voor-iedereen-die-school-wil-negeren-en-daadwerkelijk-iets-leren-248422-www-mijnbestseller-nl/
+  - key: Bookmundo
+    value: https://shop.bookmundo.com/book/248422/het-boek-tegen-school/PB
   - key: Bol.com
     value: https://www.bol.com/nl/nl/p/het-boek-tegen-school/9300000045248803/
 

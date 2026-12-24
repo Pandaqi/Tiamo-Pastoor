@@ -15,8 +15,8 @@ tags: ["cozy-crime", "murder-mystery-puzzle", "word-search"]
 language: en
 pages: 80
 price:
-  - key: paperback
-    value: 17.99
+  - key: "paperback"
+    value: 16.99
 
 links: 
   - key: Ebook / PDF (The Wayward Melody)

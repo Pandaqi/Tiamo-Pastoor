@@ -27,13 +27,37 @@ diary:
 tags: ["short story", "anthology", "education", "science", "history", "folklore", "ongoing", "digital"]
 language: ["nl", "en"]
 pages: ""
-price: ""
+price:
+  - key: "Ebook - Dreamdinos & Animalgods"
+    value: 4.99
+  - key: "Paperback - Dreamdinos & Animalgods"
+    value: 14.99
+  - key: "Ebook - Wings & Traitors"
+    value: 4.99
+  - key: "Paperback - Wings & Traitors"
+    value: 14.99
+  - key: "Ebook - Turtles & Shadowshifters"
+    value: 4.99
+  - key: "Paperback - Turtles & Shadowshifters"
+    value: 14.99
 
 links:
-  - key: Website (Saga of Life)
+  - key: "Website (Saga of Life)"
     value: https://thesagaoflife.com/en/
-  - key: Website (Levenssaga; Dutch)
+  - key: "Website (Levenssaga; Dutch)"
     value: https://thesagaoflife.com/nl/
+  - key: "Dreamdinos & Animalgods - Ebook (Apple Books)"
+    value: https://books.apple.com/us/book/dreamdinos-animalgods/id6847274318
+  - key: "Dreamdinos & Animalgods - Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HWJG54VD
+  - key: "Wings & Traitors - Ebook (Apple Books)"
+    value: https://books.apple.com/us/book/wings-traitors/id6847328378
+  - key: "Wings & Traitors - Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HWJHM6SZ
+  - key: "Turtles & Shadowshifters - Ebook (Apple Books)"
+    value: https://books.apple.com/us/book/turtles-shadowshifters/id6848371283
+  - key: "Turtles & Shadowshifters - Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HWN381BK
 
 logline: |
   A frame story of legends for all ages, about the birth of life on earth and human history until now (and beyond). A free website designed for fun reading!

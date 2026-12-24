@@ -15,7 +15,19 @@
 				{{ $is_finished := and (eq .Params.phase "finished") $past_release_date }}
 				{{ $show_progress_bar := partial "func/should-show-progress-bar.html" . }}
 				{{ $is_ongoing := eq .Params.ongoing true }}
-				{{ $has_links := .Params.links }}
+				{{/* Links may carry a `lang` tag (en/nl). Untagged links are shared by every
+				       language; tagged links only show on the page in that language. */}}
+				{{ $page_lang := .Language.Lang }}
+				{{ $links := slice }}
+				{{ if reflect.IsSlice .Params.links }}
+					{{ range .Params.links }}
+						{{ $link_lang := .lang | default "" }}
+						{{ if or (eq $link_lang "") (eq $link_lang $page_lang) }}
+							{{ $links = $links | append . }}
+						{{ end }}
+					{{ end }}
+				{{ end }}
+				{{ $has_links := gt (len $links) 0 }}
 
 				<div class="right-side">
 					<!-- The blurb given in frontmatter (required) -->
@@ -53,7 +65,6 @@
 						<div class="article-content">
 							<p>{{ $content | markdownify }}</p>						
 							{{ if $has_links }}
-								{{ $links := .Params.links }}
 								<ul class="no-bullets flex-list banner-link-wide-container">
 									{{ range $links }}
 										<li><a class="banner-link banner-link-wide" href="{{ .value }}">{{ .key }}</a></li>

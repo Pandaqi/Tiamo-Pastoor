@@ -17,10 +17,10 @@ tags: ["Sinterklaas", "Pieten", "fantasie", "korte-verhalen", "bundel", "feestda
 language: "nl"
 textLanguage: nl
 pages: 350
-price: 
-  - key: ebook
-    value: 4.99
-  - key: paperback
+price:
+  - key: "ebook"
+    value: 4.49
+  - key: "paperback"
     value: 16.99
 
 links:

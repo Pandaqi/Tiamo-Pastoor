@@ -24,7 +24,13 @@ price:
   - key: hardcover
     value: 19.99
 
-links: ""
+links:
+  - key: "Ebook (Amazon)"
+    value: https://www.amazon.com/dp/B0HXCW52SX
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HXGD9G9R
+  - key: "Ebook (Apple Books)"
+    value: https://books.apple.com/nl/book/burglars-of-bohim/id6850816278
 
 logline: |
   Een noodsignaal trekt Wildebyte een nieuw spel binnen. Om een moordmysterie op te lossen waarbij de regels steeds veranderen, maar dat altijd eindigt met het neerschieten van de dader. Als de ene na de andere verkeerde klik gebeurt, krijgen ze één kans om hun tegenstander te slim af te zijn, of riskeren ze het leven van hun dierbaren.

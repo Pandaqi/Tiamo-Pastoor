@@ -26,10 +26,10 @@ price:
 links:
   - key: The Wayward Melody (ebook + original files)
     value: https://thewaywardmelody.com/sneakpeeks/books/als-dit-huis-straks-overstroomt/
-  - key: MijnBestseller (paperback)
-    value: https://www.mijnbestseller.nl/books/302216
-  - key: MijnBestseller (ebook)
-    value: https://www.mijnbestseller.nl/books/302168
+  - key: Bookmundo (paperback)
+    value: https://shop.bookmundo.com/book/302216/als-dit-huis-straks-overstroomt/PB
+  - key: Bookmundo (ebook)
+    value: https://shop.bookmundo.com/book/302168/als-dit-huis-straks-overstroomt/EPUB
   - key: Bol.com (paperback)
     value: https://www.bol.com/nl/nl/f/als-dit-huis-straks-overstroomt/9300000116750322/
   - key: Bol.com (ebook)

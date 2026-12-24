@@ -15,10 +15,10 @@ tags: ["educational", "directions", "spatial-awareness"]
 language: en
 pages: 100
 price:
-  - key: ebook
+  - key: "ebook"
     value: 3.99
-  - key: paperback
-    value: 11.99
+  - key: "paperback"
+    value: 10.99
 
 links: 
   - key: Ebook / PDF (The Wayward Melody)

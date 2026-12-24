@@ -23,7 +23,11 @@ price:
   - key: hardcover
     value: 19.99
 
-links: ""
+links:
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HXGB1VMV
+  - key: "Ebook (Apple Books)"
+    value: https://books.apple.com/us/book/one-stroke-wonders/id6850814663
 
 logline: |
   Wildebye enters Guns Drawn and is instantly arrested. As they fight against the strict Pencil Police, they realize a magical way around all the rules and abuse it to get out. But removing all moderation from a game opened the door wide for even worse entities to come in and wreak havoc.

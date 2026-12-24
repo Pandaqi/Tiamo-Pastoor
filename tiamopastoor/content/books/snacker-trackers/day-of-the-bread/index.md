@@ -15,10 +15,10 @@ tags: ["puzzle-story", "halloween", "day-of-the-dead", "educational"]
 language: en
 pages: 110
 price:
-  - key: ebook
+  - key: "ebook"
     value: 4.99
-  - key: paperback
-    value: 17.99
+  - key: "paperback"
+    value: 14.99
 
 links: 
   - key: Ebook / PDF (The Wayward Melody)

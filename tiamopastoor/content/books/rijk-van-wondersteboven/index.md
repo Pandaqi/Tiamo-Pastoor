@@ -24,8 +24,8 @@ price:
 links:
   - key: Ebook + Original Files (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/rijk-van-wondersteboven/
-  - key: MijnBestseller
-    value: https://www.mijnbestseller.nl/shop/index.php/catalog/product/view/id/572185/s/het-rijk-van-wondersteboven-het-allereerste-pixelprentenboek-263522-www-mijnbestseller-nl/
+  - key: Bookmundo
+    value: https://shop.bookmundo.com/book/263522/het-rijk-van-wondersteboven/PB
   - key: Bol.com
     value: https://www.bol.com/nl/p/het-rijk-van-wondersteboven/9300000039565817/
 

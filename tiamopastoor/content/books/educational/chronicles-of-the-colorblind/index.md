@@ -15,10 +15,10 @@ tags: ["educational", "colors", "emotions"]
 language: en
 pages: 200
 price:
-  - key: ebook
+  - key: "ebook"
     value: 3.99
-  - key: paperback
-    value: 11.99
+  - key: "paperback"
+    value: 14.99
 
 links: 
   - key: Ebook / PDF (The Wayward Melody)

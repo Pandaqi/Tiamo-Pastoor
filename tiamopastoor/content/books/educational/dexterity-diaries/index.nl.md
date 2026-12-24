@@ -16,10 +16,10 @@ language: en
 textLanguage: nl
 pages: 100
 price:
-  - key: ebook
+  - key: "ebook"
     value: 3.99
-  - key: paperback
-    value: 11.99
+  - key: "paperback"
+    value: 13.99
 
 links: 
   - key: E-book / PDF (The Wayward Melody)

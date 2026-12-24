@@ -23,7 +23,13 @@ price:
   - key: hardcover
     value: 19.99
 
-links: ""
+links:
+  - key: "Ebook (Amazon)"
+    value: https://www.amazon.com/dp/B0HXCW52SX
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HXGD9G9R
+  - key: "Ebook (Apple Books)"
+    value: https://books.apple.com/us/book/burglars-of-bohim/id6850816278
 
 logline: |
   A distress signal pulls Wildebyte into a new game. To solve a murder mystery where the rules always change---but which always ends by shooting the criminal. When misclick after misclick happens, they have one chance to outsmart their opponent or risk taking out their loved ones instead.

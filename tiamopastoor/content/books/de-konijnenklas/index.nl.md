@@ -26,8 +26,8 @@ links:
     value: https://thewaywardmelody.com/sneakpeeks/books/de-konijnenklas/
   - key: Bol.com
     value: https://www.bol.com/nl/p/de-konijnenklas/9300000021610761/
-  - key: MijnBestseller
-    value: https://www.mijnbestseller.nl/books/248166/
+  - key: Bookmundo
+    value: https://shop.bookmundo.com/book/248166/de-konijnenklas/PB
 
 logline: |
   Od is zijn passie voor lesgeven kwijt. Gelukkig helpt zijn klas hem om op avontuur te gaan, zoekend naar de Passievrucht, maar niets is wat het lijkt ...

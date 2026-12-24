@@ -23,9 +23,11 @@ price:
     value: 11.99
 
 links:
-  - key: Ebook / Paperback (Amazon)
+  - key: "Ebook (Amazon)"
     value: https://www.amazon.co.uk/dp/B0CT1837KB
-  - key: Ebook / Paperback (Other major stores)
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.co.uk/dp/B0CT39JR8D
+  - key: "Ebook (Other major stores)"
     value: https://books2read.com/u/3kDaoL
 
 

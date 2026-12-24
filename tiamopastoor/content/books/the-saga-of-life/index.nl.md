@@ -27,13 +27,37 @@ diary:
 tags: ["short story", "anthology", "education", "science", "history", "folklore", "ongoing", "digital"]
 language: ["nl", "en"]
 pages: ""
-price: ""
+price:
+  - key: "Ebook - Droomdino's & Knuffelgoden"
+    value: 4.99
+  - key: "Paperback - Droomdino's & Knuffelgoden"
+    value: 14.99
+  - key: "Ebook - Vleugels & Verraders"
+    value: 4.99
+  - key: "Paperback - Vleugels & Verraders"
+    value: 17.83
+  - key: "Ebook - Schildpadden & Schaduwsluipers"
+    value: 4.99
+  - key: "Paperback - Schildpadden & Schaduwsluipers"
+    value: 14.99
 
 links:
-  - key: Website (The Saga of Life)
+  - key: "Website (The Saga of Life)"
     value: https://thesagaoflife.com/en/
-  - key: Website (Levenssaga, Nederlands)
+  - key: "Website (Levenssaga, Nederlands)"
     value: https://thesagaoflife.com/nl/
+  - key: "Droomdino's & Knuffelgoden - Ebook (Bol.com)"
+    value: https://www.bol.com/nl/nl/p/de-levenssaga-1-droomdino-s-knuffelgoden-ebook/9300000451987770/
+  - key: "Droomdino's & Knuffelgoden - Paperback (Barnes & Noble)"
+    value: https://www.barnesandnoble.com/w/droomdinos-knuffelgoden-tiamo-pastoor/1152288425?ean=9798237232585
+  - key: "Vleugels & Verraders - Ebook (Apple Books)"
+    value: https://books.apple.com/nl/book/vleugels-verraders/id6848404970
+  - key: "Vleugels & Verraders - Paperback (Amazon)"
+    value: https://www.amazon.nl/dp/B0HWNG1DYY
+  - key: "Schildpadden & Schaduwsluipers - Ebook (Bol.com)"
+    value: https://www.bol.com/nl/nl/p/de-levenssaga-3-schildpadden-schaduwsluipers-ebook/9300000452192905/
+  - key: "Schildpadden & Schaduwsluipers - Paperback (Barnes & Noble)"
+    value: https://www.barnesandnoble.com/w/schildpadden-schaduwsluipers-tiamo-pastoor/1152307785?ean=9798237600209
 
 logline: |
   Een raamvertelling van legendes voor alle leeftijden, over het ontstaan van het leven op aarde en de menselijke geschiedenis tot nu (en daarna). Een gratis website die ontworpen is om met plezier te lezen!

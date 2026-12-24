@@ -18,15 +18,15 @@ diary: "/blog/diaries/devlog-vierkante-ogre/"
 tags: ["interactive", "puzzle", "brainteaser", "journey", "health", "escape", "game", "friendship"]
 language: "nl"
 pages: 100
-price: 
-  - key: paperback
-    value: 19.95
+price:
+  - key: "paperback"
+    value: 19.99
 
 links:
   - key: Ebook + Originele Bestanden (The Wayward Melody)
     value: https://thewaywardmelody.com/sneakpeeks/books/vierkante-ogre/
-  - key: "MijnBestseller"
-    value: "https://www.mijnbestseller.nl/shop/index.php/catalog/product/view/id/553069/s/vierkante-ogre-wilde-de-wereld-zien-254475-www-mijnbestseller-nl/"
+  - key: "Bookmundo"
+    value: "https://shop.bookmundo.com/book/254475/vierkante-ogre/PB"
   - key: Bol.com
     value: https://www.bol.com/nl/p/vierkante-ogre/9300000027828358/
 

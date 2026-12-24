@@ -25,7 +25,15 @@ price:
   - key: hardcover
     value: 19.99
 
-links: ""
+links:
+  - key: "Ebook (Amazon)"
+    value: https://www.amazon.com/dp/B0HX9FZP5G
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HXCFJXFS
+  - key: "Hardcover (Amazon)"
+    value: https://www.amazon.com/dp/B0HXCRDPS3
+  - key: "Ebook (Apple Books)"
+    value: https://books.apple.com/nl/book/clash-of-cheaters/id6850790677
 
 logline: |
   Wildebyte komt terecht in een spel van ongewone oorlogsvoering tussen bijzondere stammen. Maar niet iedereen speelt volgens de regels. Ze voeren oneerlijke aanvallen uit die eigenlijk niet mogelijk zouden moeten zijn, wat het spel en echte levens bedreigt.

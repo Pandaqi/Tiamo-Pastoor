@@ -22,10 +22,12 @@ price:
   - key: paperback
     value: 11.99
 
-links: 
-  - key: Ebook / Paperback (Amazon)
+links:
+  - key: "Ebook (Amazon)"
     value: https://www.amazon.com/dp/B0DHC78ZWB
-  - key: Ebook / Paperback (Other major stores)
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0DHCQVXHL
+  - key: "Ebook (Other major stores)"
     value: https://books2read.com/u/m2alp7
 
 logline: |

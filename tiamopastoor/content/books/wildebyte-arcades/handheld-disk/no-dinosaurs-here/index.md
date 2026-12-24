@@ -17,17 +17,21 @@ tags: ["game", "computer", "coding", "fantastical", "mystery", "technology", "ad
 language: en
 pages: 250
 price:
-  - key: ebook
+  - key: "ebook"
     value: 3.99
-  - key: paperback
-    value: 14.99
-  - key: hardcover
+  - key: "paperback"
+    value: 12.99
+  - key: "hardcover"
     value: 17.99
 
 links:
-  - key: Ebook / Paperback / Hardcover (Amazon)
+  - key: "Ebook (Amazon)"
     value: https://www.amazon.com/dp/B0F1TSKH8B/
-  - key: Ebook / Paperback (Other major stores)
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0F1XQ5G7Q
+  - key: "Hardcover (Amazon)"
+    value: https://www.amazon.com/dp/B0F1XJ3HDB
+  - key: "Ebook (Other major stores)"
     value: https://books2read.com/u/brxpQZ
 
 logline: |

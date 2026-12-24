@@ -24,7 +24,11 @@ price:
   - key: hardcover
     value: 19.99
 
-links: ""
+links:
+  - key: "Paperback (Amazon)"
+    value: https://www.amazon.com/dp/B0HXGB1VMV
+  - key: "Ebook (Apple Books)"
+    value: https://books.apple.com/nl/book/one-stroke-wonders/id6850814663
 
 logline: |
   Wildebyte komt Guns Drawn binnen en wordt meteen gearresteerd. Terwijl ze tegen de strenge Potloodpolitie vechten, ontdekken ze een magische manier om alle regels te omzeilen. Ze misbruiken die om eruit te komen. Maar alle moderatie uit een spel verwijderen zet de deur wagenwijd open voor nog ergere wezens.

@@ -67,9 +67,11 @@
 	display: flex;
 	align-items: flex-start;
 	gap: $s-14;
-	padding: $s-12;
-	border: $border-button solid var(--def-near-black);
-	border-radius: $radius-m;
+	padding: $s-14;
+	// The sketchy-box class supplies the hand-drawn border and paper fill. Keep a
+	// light background underneath so the result text always has a readable base.
+	background-color: var(--def-near-white);
+	color: var(--def-near-black);
 }
 
 .search-result-media {
