@@ -1,7 +1,7 @@
 ---
 title: "Fall 2026 Update!"
 author: tiamopastoor
-date: 2026-12-31
+date: 2026-12-26
 language: en
 categories: ["Updates"]
 ---
@@ -75,9 +75,13 @@ AI agents (at the moment) are great at routine, mechanical, structural tasks. Re
 
 ### Online Store
 
-The biggest change is my **webshop** at [The Wayward Melody](https://thewaywardmelody.com). My initial setup was terrible for marketing and "findability", because _I_ am terrible at marketing and forget about it entirely half the time. Its visual design used placeholders that I never got around to replacing, and more nagging issues like that. AI helped me restyle the design to my sketches and what I wanted it to be all along. 
+The biggest change is my **webshop** at [The Wayward Melody](https://thewaywardmelody.com). 
+
+My initial setup was terrible for marketing and "findability", because _I_ am terrible at marketing and forget about it entirely half the time. Its visual design used placeholders that I never got around to replacing, and more nagging issues like that. AI helped me restyle the design to my sketches and what I wanted it to be all along. 
 
 And then I did the unthinkable: I just replaced the backend with my own custom shop manager, so I don't have to pay another platform to host and sell things anymore. _That_ is where AI shines: coding, systems, cleaning up, refactors, big tasks that would be unthinkable as a solo developer before.
+
+_This process is done. But I'll probably relaunch the website fully near the end of January. I need to take that extra month to make absolutely sure that my own ecommerce system is sound and has no gaps or security issues. Otherwise, knowing myself, I rush into things, release this too soon, have only a half-baked store, and get into trouble later ;)_
 
 ### Online Store++
 
@@ -91,9 +95,9 @@ If I wanted to be efficient and not pay through the nose for my store, I had to 
 
 I combined that research with what I the AI models had just taught me and decided to actually upgrade the online store to have several sections for people to immediately try out the products. A part that hosted the web versions of my games. A part that hosted some of the quizzes for direct usage. I could see an _easy, free way_ to do this now, and it would be incredibly convenient, help with marketing, and solve my storage space issues.
 
-And that's why you can now visit [play.thewaywardmelody.com](https://play.thewaywardmelody.com) and select an educational game to play right in your browser! I made a simple "launcher" that means I only need to store the big 50+ MB game engine _once_ in my system, and you can still buy standalone versions of the games (and completely own/control them). Put them in the launcher and you're done. This saved almost 10 GB, while _keeping support for all platforms_. More importantly, as new games are added in the future, the storage used barely needs to grow.
+And that's why you will soon be able to visit [games.thewaywardmelody.com](https://games.thewaywardmelody.com) and select an educational game to play right in your browser! I made a simple "launcher" that means I only need to store the big 50+ MB game engine _once_ in my system, and you can still buy standalone versions of the games (and completely own/control them). Put them in the launcher and you're done. This saved almost 10 GB, while _keeping support for all platforms_. More importantly, as new games are added in the future, the storage used barely needs to grow.
 
-I'm in the process of adding more such dedicated subdomains to the store for my other types of products, like the quizzes.
+I'm in the process of adding more such dedicated subdomains to the store for my other types of products, like the quizzes and teacher resources.
 
 Speaking of that ...
 
@@ -121,11 +125,19 @@ And, of course, it made me _start too many new projects_. After every positive e
 
 While the AI was working, I kept doing my own projects (100% manually, AI-free). I finished some books. I put more of my educational resources on the popular teacher platforms. I re-illustrated the cover of my short story bundle (about "Sinterklaas", Dutch holiday), removing the old bits of AI that were in the cover, and the book suddenly sold 10x as well.
 
-There are two clear opposing forces here. A growing group of people accepting AI, using it, creating proper tools with it. And a growing group of people rejecting AI, hating it, boycotting anything that smells of it. Whatever happens, I feel I will always keep tagging projects as "100% me, no AI" or "AI allowed", and that distinction must be communicated and stay clear.
+There are two clear opposing forces here. 
 
-I am somehow in both camps at once. I am practical, pragmatic, so I understand technological progress and must care about getting results from work. But I'm also absolutely sick of trying to find anything on the internet and being hit with the same wall of clear AI slop writing, of trying to do find music and being overwhelmed by shitty AI generated stuff, of platforms all raising their prices (or becoming more gated) because they're flooded with AI bullshit.
+* A growing group of people accepting AI, using it, creating proper tools with it. 
+* And a growing group of people rejecting AI, hating it, boycotting anything that smells of it. 
 
-Similarly, there were two opposing forces inside me. My hyperactive brain was so happy to finally finish tasks before getting distracted, to finally polish old work instead of my mind wandering off again. But I also noticed that I **never felt satisfied and barely wrote down any new ideas for 30 days**. Normally I have 30 ideas (for books/songs/games/anything) _a day_, but using AI reduced that to _nothing_. It was honestly quite scary. It felt like losing part of my soul, somehow.
+Whatever happens, I feel I will always keep tagging projects as "100% me, no AI" or "AI allowed", and that distinction must be communicated and stay clear.
+
+I am somehow in both camps at once. I am practical, pragmatic, so I understand technological progress and must care about getting results from work. But I'm also absolutely sick of trying to find anything on the internet and being hit with the same wall of clear AI slop writing, of trying to find music and being overwhelmed by shitty AI generated stuff, of platforms all raising their prices (or becoming more gated) because they're flooded with AI bullshit.
+
+Similarly, there were two opposing forces inside me. 
+
+* My hyperactive brain was **so happy to finally finish tasks before getting distracted**. To finally polish old work instead of my mind wandering off again. 
+* But I also noticed that I **never felt satisfied and barely wrote down any new ideas for 30 days**. Normally I have 30 ideas (for books/songs/games/anything) _a day_, but using AI reduced that to _nothing_. It was honestly quite scary. It felt like losing part of my soul, somehow.
 
 So no, I won't be using AI that much going forward. I will use it sometimes as a tool, when it's most powerful and does not destroy my mental health or creativity. (Or even physical health. There have been days I did not go for a run in the morning, which I always do, because I had to "tell the AI what to do first", and before you know it you've forgotten all about the run and have been prompting an AI for two hours.) It has proven its usefulness for that at least. But I'm back to making all my projects by hand again after this explosion of AI usage/experiments.
 
